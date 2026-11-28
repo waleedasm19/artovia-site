@@ -1,6 +1,106 @@
 {
- "updated": "2026-11-28T10:25:08Z",
+ "updated": "2026-11-28T20:14:00Z",
  "items": [
+  {
+   "field": "space",
+   "title": "اكتشف جيمس ويب مجرة نقية تقريبًا منذ 13 مليار سنة",
+   "summary": "اكتشف علماء الفلك مجرة بدائية غير عادية تعود إلى 13 مليار سنة مضت، قد تحمل البصمات الكيميائية لنجوم الكون الأولى. قد يحل هذا الاكتشاف لغزًا دام عقودًا يحيط بالمجرات القديمة القريبة من درب التبانة.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-28",
+   "orig": "James Webb discovers a nearly pristine galaxy from 13 billion years ago"
+  },
+  {
+   "field": "physics",
+   "title": "توضح التجربة المعملية كيف تكتسب الإلكترونات الطاقة أثناء إعادة الاتصال المغناطيسي",
+   "summary": "داخل البلازما، يمكن أن تنفصل خطوط المجال المغناطيسي وتتحد مرة أخرى في ترتيب جديد، مما يؤدي إلى إطلاق كميات هائلة من الطاقة المغناطيسية المخزنة في هذه العملية. تسمى هذه الظاهرة بإعادة الاتصال المغناطيسي، ومن المعروف أنها تعمل على تشغيل التوهجات الشمسية الهائلة ولها أيضًا…",
+   "url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-11-28",
+   "orig": "Lab experiment shows how electrons gain energy during magnetic reconnection"
+  },
+  {
+   "field": "physics",
+   "title": "يعمل اختصار التناظر على تضييق نطاق البحث عن الأنماط المغناطيسية المخفية",
+   "summary": "في بعض المواد المغناطيسية، تصطف سپينات الذرات الفردية في أنماط مرتبة للغاية، ولكنها تشير في اتجاهات تكاد تلغي تمامًا، مما يترك المادة غير ممغنطة. الترتيب الدقيق لهذه السبينات يمكن أن يؤثر بشدة على كيفية دوران الإلكترونات.",
+   "url": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-11-28",
+   "orig": "Symmetry shortcut narrows the search for hidden magnetic patterns"
+  },
+  {
+   "field": "physics",
+   "title": "لماذا الضغط على صخرة يمكن أن يمزقها",
+   "summary": "عندما يتم ضغط مادة هشة، مثل عينة من السيراميك أو الصخور أو الخرسانة، بين لوحين، فإنها يمكن أن تنقسم طوليًا، حتى لو كانت الصفائح تدفع طرفيها معًا. وحتى الآن، ظل التفسير المادي لهذه الظاهرة غير واضح إلى حد كبير.",
+   "url": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-11-28",
+   "orig": "Why squeezing a rock can pull it apart"
+  },
+  {
+   "field": "biology",
+   "title": "في مواجهة الانقراض، تقوم أكبر سلحفاة بحرية في العالم بخطوة مفاجئة",
+   "summary": "ربما تتكيف أكبر سلحفاة بحرية في العالم مع تغير المناخ من خلال إنشاء مناطق تعشيش جديدة على طول ساحل الإكوادور الأكثر برودة، حيث سجل الباحثون نشاط تعشيش غير مسبوق ومعدلات فقس واعدة. ويقدم هذا الاكتشاف اكتشافًا نادرًا…",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-28",
+   "orig": "Facing extinction, the world’s largest sea turtle is making a surprising move"
+  },
+  {
+   "field": "health",
+   "title": "حبة دواء جديدة تؤخذ مرة واحدة يومياً تخفض الكولسترول \"الضار\" بنسبة تصل إلى 65%",
+   "summary": "يمكن لحبوب منع الحمل التي تمت الموافقة عليها حديثًا والتي يتم تناولها مرة واحدة يوميًا أن تخفض نسبة الكوليسترول \"الضار\" بنسبة تصل إلى 65%، مما يوفر فوائد الأدوية القوية لخفض الكوليسترول عن طريق الحقن بدون إبر. مع آثار جانبية قليلة نسبيًا، يمكن أن يفتح إنليسيتيد إمكانيات علاجية جديدة.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-28",
+   "orig": "New once-daily pill slashes “bad” cholesterol by up to 65%"
+  },
+  {
+   "field": "health",
+   "title": "ربما اكتشف العلماء السبب الجذري الخفي للحساسية",
+   "summary": "يتحدى العلماء عقودًا من التفكير الطبي بفرضية مفاجئة مفادها أن الحساسية قد تبدأ بفشل الطاقة داخل الخلايا العازلة الواقية للجسم بدلاً من فرط نشاط الجهاز المناعي. عندما لا تستطيع هذه الخلايا التعامل مع…",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-28",
+   "orig": "Scientists may have discovered the hidden root cause of allergies"
+  },
+  {
+   "field": "health",
+   "title": "ربما وجد علماء جامعة ييل طريقًا مختصرًا لفوائد مكافحة الشيخوخة المتمثلة في تناول كميات أقل",
+   "summary": "اكتشف باحثون من جامعة ييل أن تقييد السعرات الحرارية بشكل معتدل يقلل من بروتين المناعة المرتبط بالشيخوخة والالتهابات المزمنة، بشكل مستقل على ما يبدو عن فقدان الوزن. يمكن أن يؤدي حظر هذا البروتين إلى محاكاة بعض فوائد تناول كميات أقل من الطعام.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-28",
+   "orig": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less"
+  },
+  {
+   "field": "health",
+   "title": "تم التغاضي عن مادتين كيميائيتين إلى الأبد ترتبطان بما يصل إلى 2.5 مرة من احتمالات الإصابة بسرطان الكبد",
+   "summary": "ربط العلماء مادتين كيميائيتين أقل شهرة \"إلى الأبد\" بما يصل إلى 2.5 مرة من احتمالات الإصابة بسرطان الكبد. تكشف النتائج عن تفاعل خطير محتمل بين التعرض للمواد الكيميائية والقابلية الوراثية لمرض الكبد الدهني.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-28",
+   "orig": "Two overlooked “forever chemicals” linked to up to 2.5 times the odds of liver cancer"
+  },
+  {
+   "field": "engineering",
+   "title": "يبتكر العلماء طلاءًا مذهلًا لا يبهت بدون صبغة واحدة",
+   "summary": "طور الباحثون طلاءًا خاليًا من الصبغات يوفر المظهر الغني اللامع لطلاء السيارات دون مشكلة البهتان. تستخدم هذه التقنية، المستوحاة من الطبيعة، كرات سيليكون مجهرية لإنتاج ألوان متينة تظل متسقة...",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-28",
+   "orig": "Scientists create stunning, non-fading paint without a single pigment"
+  },
   {
    "field": "space",
    "title": "يعرض Event Horizon Telescope ديناميكيات وهندسة نفاثات الثقب الأسود بتفاصيل دقيقة",
