@@ -71,5 +71,9 @@
  ],
  "slug": "boredom-on-mars",
  "added": "2026-11-29",
- "mode": "presentation"
+ "mode": "presentation",
+ "cover": "assets/img/world/boredom-on-mars.jpg",
+ "credit": "The Mars Society / MDRS · CC BY-SA 4.0 · ويكيميديا كومنز",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:Mars_Desert_Research_Station_2020.jpg",
+ "coverAlt": "The Mars Desert Research Station campus showing newer Science Dome, primary Hab, GreenHab, tunnels and Musk Observatory."
 }

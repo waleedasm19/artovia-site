@@ -46,5 +46,9 @@
  ],
  "slug": "el-dorado",
  "added": "2026-11-29",
- "mode": "translation"
+ "mode": "translation",
+ "cover": "assets/img/world/el-dorado.jpg",
+ "credit": "Chris Light · CC BY-SA 4.0 · ويكيميديا كومنز",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:Sunset_Trail_P6220165.jpg",
+ "coverAlt": "Sunset Trailhead on Hot Springs Mountain, aka West Mountain in Hot Springs Nat'l Park, Arkansas."
 }
