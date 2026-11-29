@@ -46,5 +46,9 @@
  ],
  "slug": "el-dorado",
  "added": "2026-11-29",
- "mode": "translation"
+ "mode": "translation",
+ "cover": "assets/img/world/el-dorado.jpg",
+ "credit": "King of Hearts · CC BY-SA 4.0 · ويكيميديا كومنز",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:Forrest_Gump_Point_Monument_Valley_November_2018_001.jpg",
+ "coverAlt": "Forrest Gump Point, U.S. Route 163, Monument Valley, Utah."
 }
