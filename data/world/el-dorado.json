@@ -46,5 +46,9 @@
  ],
  "slug": "el-dorado",
  "added": "2026-11-29",
- "mode": "translation"
+ "mode": "translation",
+ "cover": "assets/img/world/el-dorado.jpg",
+ "credit": "Kambai Akau · CC BY-SA 4.0 · ويكيميديا كومنز",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:Road_leading_to_the_Gworog_Mountain_top.jpg",
+ "coverAlt": "Road leading to the Gworog Mountain top, Ucyio, Kagoro, Kaduna State, Nigeria"
 }
