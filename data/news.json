@@ -1,6 +1,36 @@
 {
- "updated": "2026-11-29T03:49:56Z",
+ "updated": "2026-11-29T04:54:07Z",
  "items": [
+  {
+   "field": "biology",
+   "title": "قد تتعرف الشحرور على الثعابين السامة دون أن تصادفها على الإطلاق",
+   "summary": "قد تمتلك الشحرور ذات الأجنحة الحمراء قدرة رائعة على التمييز بين الثعابين الخطرة والثعابين غير الضارة نسبيًا، حتى بدون خبرة سابقة في مواجهتها. اكتشف الباحثون في جامعة ولاية أوريغون أن هذه الطيور شديدة الحماية...",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Blackbirds may recognize venomous snakes without ever encountering them"
+  },
+  {
+   "field": "health",
+   "title": "لماذا تكافح الأعصاب التالفة للشفاء قد يعود إلى بروتين واحد",
+   "summary": "اكتشف علماء جبل سيناء مكبحًا جزيئيًا مخفيًا يحد من تجديد الألياف العصبية التالفة. أدى إطلاق هذه المكابح إلى تحسين الحركة والتعافي الحسي لدى الفئران المصابة، مما زاد الآمال في علاجات جديدة لإصابات النخاع الشوكي و...",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Why damaged nerves struggle to heal may come down to a single protein"
+  },
+  {
+   "field": "earth",
+   "title": "من المحتمل أن المحرك التكتوني للأرض قد تم تشغيله منذ 2.5 مليار سنة",
+   "summary": "كشفت بصمة كيميائية غامضة مخبأة في الصخور القديمة عن تحول جذري في التاريخ الجيولوجي للأرض قبل حوالي 2.5 مليار سنة. اكتشف العلماء أن آثار القشرة الأولى للكوكب اختفت فجأة من…",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Earth’s tectonic engine may have switched on 2.5 billion years ago"
+  },
   {
    "field": "biology",
    "url": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
@@ -36,116 +66,6 @@
   },
   {
    "field": "space",
-   "url": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-   "source": "NASA APOD",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "slug": "beaver-supermoon-2026",
-   "cover": "assets/img/news/beaver-supermoon-2026.jpg",
-   "title": "«قمر القندس» العملاق: الأول من أربعة أقمار بدرية قريبة من الأرض",
-   "summary": "كان بدر ٢٤ نوفمبر قريبًا من أقرب نقطة في مداره، فبدا «قمرًا عملاقًا». وهو أول أربعة أقمار بدرية متتالية من هذا النوع، والتالي في ٢٣ ديسمبر."
-  },
-  {
-   "field": "space",
-   "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
-   "source": "NASA APOD",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "slug": "apollo17-vip-site",
-   "cover": "assets/img/news/apollo17-vip-site.jpg",
-   "title": "«موقع كبار الزوار» على القمر: صورة مجسمة لآخر عربة سارت هناك",
-   "summary": "اختارت صورة اليوم الفلكية من ناسا منظرًا ثلاثي الأبعاد لعربة «أبولو ١٧» في وادي توروس-ليترو، حيث ترك آخر رجلين مشيا على القمر عربتهما قبل ٥٤ عامًا."
-  },
-  {
-   "field": "biology",
-   "url": "https://elifesciences.org/reviewed-preprints/111331",
-   "source": "eLife",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "slug": "cdk1-waves-geometry",
-   "cover": "assets/img/news/cdk1-waves-geometry.jpg",
-   "title": "لماذا تسير موجات الانقسام في بيضة نجم البحر عكس اتجاهها في الضفدع؟",
-   "summary": "نموذج حاسوبي من بلجيكا واسكتلندا يقترح أن شكل الخلية وحجمها وموضع نواتها كافية لتفسير الاتجاه المعاكس لموجات Cdk1، دون حاجة إلى آليات خاصة بكل كائن."
-  },
-  {
-   "field": "biology",
-   "url": "https://elifesciences.org/reviewed-preprints/94985",
-   "source": "eLife",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "slug": "retina-orientation-amacrine",
-   "cover": "assets/img/news/retina-orientation-amacrine.jpg",
-   "title": "خلايا في شبكية العين تعرف اتجاه الخطوط قبل أن تصل الصورة إلى الدماغ",
-   "summary": "حدد فريق من جامعة ييل نوعًا من الخلايا العملاقة في شبكية الفأر، تمتد فروعها نصف مليمتر، وتستجيب لاتجاه الخطوط وفق اتجاه فروعها نفسها."
-  },
-  {
-   "field": "biology",
-   "url": "https://elifesciences.org/reviewed-preprints/108403",
-   "source": "eLife",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "slug": "drosophila-400-papers-replicability",
-   "cover": "assets/img/news/drosophila-400-papers-replicability.jpg",
-   "title": "مراجعة ٤٠٠ بحث عن مناعة ذبابة الفاكهة: ما الذي صمد وما الذي سقط؟",
-   "summary": "فحص فريق سويسري ١٠٠٦ ادعاءات علمية نُشرت بين ١٩٥٩ و٢٠١١، فصمد ٦١٪ منها، وسقط نحو ٧٪، وحين أعاد الفريق اختبار ٤٥ ادعاءً لم يراجعها أحد فشل معظمها."
-  },
-  {
-   "field": "biology",
-   "url": "https://elifesciences.org/reviewed-preprints/109851",
-   "source": "eLife",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "slug": "psd95-mouse-hunting",
-   "cover": "assets/img/news/psd95-mouse-hunting.jpg",
-   "title": "فئران بلا بروتين PSD-95 تصطاد الصراصير أبطأ تسع مرات",
-   "summary": "بروتين يساعد نقاط الاشتباك العصبي على النضج في الصغر تبيّن أنه مهم لدمج الرؤية بالعينين معًا، وهو ما ظهر حين طُلب من الفئران اصطياد صراصير حية."
-  },
-  {
-   "field": "biology",
-   "url": "https://elifesciences.org/reviewed-preprints/112129",
-   "source": "eLife",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "slug": "water-strider-arms-race",
-   "cover": "assets/img/news/water-strider-arms-race.jpg",
-   "title": "سباق تسلح بين الذكور والإناث يصنع أنواعًا جديدة من متزلجات الماء",
-   "summary": "قرأ باحثون جينومات ٢٠٤ حشرات من ٤٢ نوعًا من متزلجات الماء الصغيرة، فوجدوا أن الأنواع التي يشتد فيها الصراع الجنسي تتفرع إلى أنواع جديدة أسرع."
-  },
-  {
-   "field": "earth",
-   "url": "https://elifesciences.org/digests/107554/rolling-with-the-seasons",
-   "source": "eLife",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "slug": "beech-autumn-timing",
-   "cover": "assets/img/news/beech-autumn-timing.jpg",
-   "title": "متى تقرر شجرة الزان أن الخريف قد حلّ؟ برودة أغسطس لها الكلمة الأخيرة",
-   "summary": "في تجربة على أشجار زان أوروبي صغيرة، أخّر تبريد يوليو الخريف في الأشجار المتأخرة النمو فقط، بينما جعل تبريد أغسطس كل الأشجار تستعد للخريف مبكرًا."
-  },
-  {
-   "field": "biology",
-   "url": "https://elifesciences.org/digests/93664/tracing-addiction",
-   "source": "eLife",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "slug": "drugs-rewire-dopamine-inputs",
-   "cover": "assets/img/news/drugs-rewire-dopamine-inputs.jpg",
-   "title": "جرعة واحدة تكفي: أربعة مخدرات تترك البصمة نفسها على مداخل خلايا الدوبامين",
-   "summary": "باستعمال فيروس داء الكلب المعدّل «متتبعًا عصبيًّا»، وجد باحثون أن الكوكايين والأمفيتامين والمورفين والنيكوتين تغيّر جميعًا، من أول تعرض، الخلايا التي تغذي مركز المكافأة في الدماغ."
-  },
-  {
-   "field": "health",
-   "url": "https://elifesciences.org/digests/107860/malaria-under-heat",
-   "source": "eLife",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "slug": "malaria-fever-heat",
-   "cover": "assets/img/news/malaria-fever-heat.jpg",
-   "title": "حرارة الحمّى تزيد خطر الملاريا: الطفيلي يسرّع نقل «لاصقه» إلى سطح الخلية",
-   "summary": "عند ٣٩ درجة مئوية صارت خلايا الدم الحمراء المصابة بطفيلي الملاريا أشد التصاقًا بجدران الأوعية، لأن الحرارة سرّعت تصدير بروتينات الطفيلي إلى سطحها."
-  },
-  {
-   "field": "space",
    "title": "مجرة شبه نقية من فجر الكون: أكسجينها جزء من ٢٤٠ مما في الشمس",
    "summary": "بمساعدة عدسة جاذبية كبّرت الضوء نحو ١٠٠ مرة، رصد تلسكوب جيمس ويب مجرة صغيرة عمرها ٨٠٠ مليون سنة بعد الانفجار العظيم، هي الأكثر بدائية كيميائيًّا بين المجرات المكوِّنة للنجوم حتى الآن.",
    "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
@@ -155,6 +75,78 @@
    "orig": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
    "slug": "webb-pristine-galaxy-lap1b",
    "cover": "assets/img/news/webb-pristine-galaxy-lap1b.jpg"
+  },
+  {
+   "field": "biology",
+   "title": "أكبر سلحفاة بحرية تبحث عن شواطئ جديدة: السلاحف الجلدية تعشش في الإكوادور",
+   "summary": "سلاحف شرق المحيط الهادئ الجلدية فقدت أكثر من ٩٠٪ من أعدادها منذ الثمانينيات، لكنها بدأت تعشش في شواطئ الإكوادور بأعداد غير مسبوقة، بعيدًا عن مواطنها المعتادة.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+   "slug": "leatherbacks-ecuador-nesting",
+   "cover": "assets/img/news/leatherbacks-ecuador-nesting.jpg"
+  },
+  {
+   "field": "health",
+   "title": "هل تبدأ الحساسية من «بطارية» خلايا الجلد لا من جهاز المناعة؟",
+   "summary": "فرضية جديدة من جامعة غريفيث الأسترالية تقترح أن الحساسية قد تبدأ بضعف إنتاج الطاقة في الخلايا التي تبطن الجلد والأمعاء، قبل أن يبالغ جهاز المناعة في رد فعله.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Scientists may have discovered the hidden root cause of allergies",
+   "slug": "allergy-barrier-energy",
+   "cover": "assets/img/news/allergy-barrier-energy.jpg"
+  },
+  {
+   "field": "health",
+   "title": "سر فوائد الأكل الأقل قد يكون في بروتين واحد: C3",
+   "summary": "حلل باحثو ييل أكثر من ٧ آلاف بروتين في دم متطوعين قللوا سعراتهم عامين، فوجدوا انخفاض بروتين مناعي اسمه C3، وأن تثبيطه في الفئران خفف التهاب الشيخوخة.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+   "slug": "calorie-restriction-c3",
+   "cover": "assets/img/news/calorie-restriction-c3.jpg"
+  },
+  {
+   "field": "chemistry",
+   "title": "طلاء ملوّن بلا صبغة: كرات سيليكون نانوية تصنع لونًا لا يبهت",
+   "summary": "طوّر فريق من جامعة كوبه اليابانية طلاءً يأخذ لونه من شكل الجسيمات لا من مادة كيميائية، فلا يبهت، ويقدّر أن طلاء طائرة كاملة به قد يزن بضع مئات من الغرامات.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Scientists create stunning, non-fading paint without a single pigment",
+   "slug": "structural-color-paint",
+   "cover": "assets/img/news/structural-color-paint.jpg"
+  },
+  {
+   "field": "chemistry",
+   "title": "من أنابيب البلاستيك إلى زيت المحركات: طريقة لإعادة تدوير PVC العنيد",
+   "summary": "حوّل كيميائيون في فرجينيا تك بلاستيك PVC، من أصعب أنواع البلاستيك إعادة تدوير، إلى زيت أساس يستعمل في زيوت المحركات الصناعية، عند ٧٠ درجة مئوية وفي ثلاث ساعات.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
+   "slug": "pvc-to-lubricant-oil",
+   "cover": "assets/img/news/pvc-to-lubricant-oil.jpg"
+  },
+  {
+   "field": "biology",
+   "title": "ناب كركدن البحر لولبان متعاكسان: سر هندسي في «قرن وحيد القرن»",
+   "summary": "بالأشعة السينية من ثلاثة مسرّعات أوروبية، رسم العلماء خريطة ثلاثية الأبعاد لناب كركدن البحر، فوجدوا لولبين ملتفين في اتجاهين متعاكسين.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
+   "slug": "narwhal-tusk-double-helix",
+   "cover": "assets/img/news/narwhal-tusk-double-helix.jpg"
   },
   {
    "field": "physics",
@@ -187,18 +179,6 @@
    "orig": "Why squeezing a rock can pull it apart"
   },
   {
-   "field": "biology",
-   "title": "أكبر سلحفاة بحرية تبحث عن شواطئ جديدة: السلاحف الجلدية تعشش في الإكوادور",
-   "summary": "سلاحف شرق المحيط الهادئ الجلدية فقدت أكثر من ٩٠٪ من أعدادها منذ الثمانينيات، لكنها بدأت تعشش في شواطئ الإكوادور بأعداد غير مسبوقة، بعيدًا عن مواطنها المعتادة.",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Facing extinction, the world’s largest sea turtle is making a surprising move",
-   "slug": "leatherbacks-ecuador-nesting",
-   "cover": "assets/img/news/leatherbacks-ecuador-nesting.jpg"
-  },
-  {
    "field": "health",
    "title": "حبة دواء جديدة تؤخذ مرة واحدة يومياً تخفض الكولسترول \"الضار\" بنسبة تصل إلى 65%",
    "summary": "يمكن لحبوب منع الحمل التي تمت الموافقة عليها حديثًا والتي يتم تناولها مرة واحدة يوميًا أن تخفض نسبة الكوليسترول \"الضار\" بنسبة تصل إلى 65%، مما يوفر فوائد الأدوية القوية لخفض الكوليسترول عن طريق الحقن بدون إبر. مع آثار جانبية قليلة نسبيًا، يمكن أن يفتح إنليسيتيد إمكانيات علاجية جديدة.",
@@ -210,30 +190,6 @@
   },
   {
    "field": "health",
-   "title": "هل تبدأ الحساسية من «بطارية» خلايا الجلد لا من جهاز المناعة؟",
-   "summary": "فرضية جديدة من جامعة غريفيث الأسترالية تقترح أن الحساسية قد تبدأ بضعف إنتاج الطاقة في الخلايا التي تبطن الجلد والأمعاء، قبل أن يبالغ جهاز المناعة في رد فعله.",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Scientists may have discovered the hidden root cause of allergies",
-   "slug": "allergy-barrier-energy",
-   "cover": "assets/img/news/allergy-barrier-energy.jpg"
-  },
-  {
-   "field": "health",
-   "title": "سر فوائد الأكل الأقل قد يكون في بروتين واحد: C3",
-   "summary": "حلل باحثو ييل أكثر من ٧ آلاف بروتين في دم متطوعين قللوا سعراتهم عامين، فوجدوا انخفاض بروتين مناعي اسمه C3، وأن تثبيطه في الفئران خفف التهاب الشيخوخة.",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-   "slug": "calorie-restriction-c3",
-   "cover": "assets/img/news/calorie-restriction-c3.jpg"
-  },
-  {
-   "field": "health",
    "title": "تم التغاضي عن مادتين كيميائيتين إلى الأبد ترتبطان بما يصل إلى 2.5 مرة من احتمالات الإصابة بسرطان الكبد",
    "summary": "ربط العلماء مادتين كيميائيتين أقل شهرة \"إلى الأبد\" بما يصل إلى 2.5 مرة من احتمالات الإصابة بسرطان الكبد. تكشف النتائج عن تفاعل خطير محتمل بين التعرض للمواد الكيميائية والقابلية الوراثية لمرض الكبد الدهني.",
    "url": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm",
@@ -241,18 +197,6 @@
    "lang": "ar",
    "date": "2026-11-28",
    "orig": "Two overlooked “forever chemicals” linked to up to 2.5 times the odds of liver cancer"
-  },
-  {
-   "field": "chemistry",
-   "title": "طلاء ملوّن بلا صبغة: كرات سيليكون نانوية تصنع لونًا لا يبهت",
-   "summary": "طوّر فريق من جامعة كوبه اليابانية طلاءً يأخذ لونه من شكل الجسيمات لا من مادة كيميائية، فلا يبهت، ويقدّر أن طلاء طائرة كاملة به قد يزن بضع مئات من الغرامات.",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Scientists create stunning, non-fading paint without a single pigment",
-   "slug": "structural-color-paint",
-   "cover": "assets/img/news/structural-color-paint.jpg"
   },
   {
    "field": "space",
@@ -294,30 +238,6 @@
    "cover": "assets/img/news/artemis-rs25-engines.jpg",
    "title": "رائد «أرتميس ٣» يقف داخل محرك صاروخ: أربعة محركات RS-25 تستعد للرحلة",
    "summary": "زار أندريه دوغلاس مبنى تجميع المركبات في مركز كينيدي، حيث تُجهَّز المحركات التي ستدفع صاروخ SLS في مهمة تختبر التحام «أوريون» بمركبات الهبوط القمرية."
-  },
-  {
-   "field": "chemistry",
-   "title": "من أنابيب البلاستيك إلى زيت المحركات: طريقة لإعادة تدوير PVC العنيد",
-   "summary": "حوّل كيميائيون في فرجينيا تك بلاستيك PVC، من أصعب أنواع البلاستيك إعادة تدوير، إلى زيت أساس يستعمل في زيوت المحركات الصناعية، عند ٧٠ درجة مئوية وفي ثلاث ساعات.",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-   "slug": "pvc-to-lubricant-oil",
-   "cover": "assets/img/news/pvc-to-lubricant-oil.jpg"
-  },
-  {
-   "field": "biology",
-   "title": "ناب كركدن البحر لولبان متعاكسان: سر هندسي في «قرن وحيد القرن»",
-   "summary": "بالأشعة السينية من ثلاثة مسرّعات أوروبية، رسم العلماء خريطة ثلاثية الأبعاد لناب كركدن البحر، فوجدوا لولبين ملتفين في اتجاهين متعاكسين.",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126063316.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
-   "slug": "narwhal-tusk-double-helix",
-   "cover": "assets/img/news/narwhal-tusk-double-helix.jpg"
   },
   {
    "field": "health",
