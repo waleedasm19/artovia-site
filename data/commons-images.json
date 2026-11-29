@@ -683,7 +683,7 @@
     "width": 1280,
     "json": "data/world/el-dorado.json",
     "field": "cover",
-    "query": "road leading to mountains",
+    "query": "Monument Valley highway",
     "minw": 1000
   },
   {
