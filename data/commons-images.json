@@ -668,7 +668,8 @@
     "width": 1280,
     "json": "data/world/of-liars.json",
     "field": "cover",
-    "query": "Venetian masks shop display"
+    "query": "carnival masks Venice",
+    "minw": 1000
   },
   {
     "out": "assets/img/world/play-deficit.jpg",
@@ -682,7 +683,8 @@
     "width": 1280,
     "json": "data/world/el-dorado.json",
     "field": "cover",
-    "query": "mountain trail sunset"
+    "query": "road leading to mountains",
+    "minw": 1000
   },
   {
     "out": "assets/img/world/third-decentering.jpg",
