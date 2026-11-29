@@ -1,6 +1,116 @@
 {
- "updated": "2026-11-29T10:24:09Z",
+ "updated": "2026-11-29T20:38:37Z",
  "items": [
+  {
+   "field": "space",
+   "title": "NASA Science، Cargo Launch على متن Northrop Grumman CRS-25",
+   "summary": "ترسل وكالة ناسا المزيد من التحقيقات العلمية والعروض التكنولوجية وإمدادات الطاقم إلى محطة الفضاء الدولية بعد الإطلاق الناجح لمهمة Northrop Grumman Commercial Resupply Services 25 التابعة للوكالة، أو Northrop Grumman CRS-25.",
+   "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25"
+  },
+  {
+   "field": "space",
+   "title": "الجليد الموجود في القطب الشمالي للمريخ أنظف بكثير مما يعتقده العلماء",
+   "summary": "يحتوي الجليد الموجود في القطب الشمالي للمريخ على غبار أقل بكثير مما كان يعتقده العلماء سابقًا، مما قد يكشف عن أدلة جديدة حول مناخ الكوكب القديم. اكتشف الباحثون طبقات من الجليد النظيف نسبيًا مفصولة بطبقات أكثر غبارًا، مع وجود غبار…",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Ice at Mars’ north pole is far cleaner than scientists thought"
+  },
+  {
+   "field": "space",
+   "title": "قد تخضع اصطدامات الثقوب السوداء لقانون طبيعي بسيط بشكل مدهش",
+   "summary": "ربما كشف الفيزيائيون عن قاعدة بسيطة بشكل مدهش تحكم واحدة من أعنف الظواهر في الكون: تصادمات الثقوب السوداء. وبدلاً من الاعتماد على حسابات معقدة للغاية، وجد الباحثون أن مبدأ تعظيم الإنتروبيا يمكن أن...",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Black hole collisions may obey a surprisingly simple law of nature"
+  },
+  {
+   "field": "physics",
+   "title": "اكتشف العلماء بصمات ضوئية مخفية يمكن أن تطلق العنان للتقنيات الكمومية المستقبلية",
+   "summary": "توقع العلماء بصمات بصرية مميزة يمكن أن تكشف عن هوية وترتيب العيوب الذرية الصغيرة المخبأة داخل المادة. يمكن أن يساعد هذا الاختراق الباحثين على هندسة مصادر الضوء الكمي التي يتم التحكم فيها بدقة، مما يفتح…",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies"
+  },
+  {
+   "field": "physics",
+   "title": "تعمل تجربتان على إطالة عمر الكيوبت دون قياسات متلازمة الخطأ المتكررة",
+   "summary": "قد تتفوق التقنيات الكمومية، وهي الأنظمة التي تعالج أو تخزن أو تجمع البيانات التي تستفيد من التأثيرات الميكانيكية الكمومية، على نظيراتها الكلاسيكية في بعض المهام. ومع ذلك، فإن الحالات الكمومية الدقيقة التي يستخدمونها لتشفير المعلومات ومعالجتها يمكن بسهولة…",
+   "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Two experiments extend qubit lifetime without repeated error syndrome measurements"
+  },
+  {
+   "field": "physics",
+   "title": "يمكن للتجربة المقترحة مع الذرات فائقة البرودة أن تحسم الجدل المستمر منذ عقود حول أوقات وصول الجسيمات الكمومية",
+   "summary": "على الرغم من نجاحها في تفسير ظواهر مثل السلوك الموجي للجسيمات، إلا أن نظرية الكم ليس لديها إجابة مقبولة عالميًا لما يبدو وكأنه سؤال أساسي للغاية: كم من الوقت يستغرق الجسيم للوصول إلى موقع معين أو كاشف معين بعد...",
+   "url": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times"
+  },
+  {
+   "field": "health",
+   "title": "يترك LSD والسيلوسيبين علامات مختلفة بشكل مدهش على الدماغ",
+   "summary": "قد يكون للأدوية المخدرة تأثيرات أكثر وضوحًا على الدماغ مما أدركه العلماء سابقًا. قارن باحثون من جامعة جنوب الدنمارك عقار إل إس دي، والسيلوسيبين، و2C-B باستخدام فحوصات الدماغ في الفئران، واكتشفوا أن كل دواء ينتج…",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "LSD and psilocybin leave surprisingly different marks on the brain"
+  },
+  {
+   "field": "engineering",
+   "title": "اهتزازات صغيرة مخبأة في أجنحة الطائرة يمكن أن تقلل من استهلاك الوقود",
+   "summary": "يمكن للاهتزازات المجهرية المخبأة تحت أجنحة الطائرة أن تحمل المفتاح لتقليل استهلاك وقود الطائرات بشكل كبير. حقق الباحثون إنجازين رئيسيين يسمحان للمواد المصممة خصيصًا بقمع تطور الاضطراب ...",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Tiny vibrations hidden in airplane wings could slash fuel consumption"
+  },
+  {
+   "field": "biology",
+   "title": "جمع البشر الأوائل أحجارًا غريبة منذ 500 ألف سنة. وقد يعرف العلماء السبب",
+   "summary": "ربما قام البشر في عصور ما قبل التاريخ بجمع الحجارة الملونة والحفريات والأدوات القديمة كتذكارات شخصية منذ 500000 عام مضت. يقترح العلماء أن هذا السلوك الذي يبدو عاديًا ساعد في تشكيل تطور الذاكرة البشرية والشبكات الاجتماعية...",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Early humans collected strange stones 500,000 years ago. Scientists may know why"
+  },
+  {
+   "field": "space",
+   "title": "قد تستضيف مجرة بعيدة ثقبين أسودين هائلين يندمجان في ثقب واحد",
+   "summary": "اندماج المجرات أمر شائع في الكون المبكر. تم تجميع العديد من المجرات الكبيرة التي نراها الآن من خلال عمليات الاندماج. عندما تندمج مجرتان، يمكن للثقوب السوداء المركزية فائقة الكتلة أن تغوص باتجاه المركز الجديد وينتهي بها الأمر في نظام ثنائي، يدور حول كل مجرة.",
+   "url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "A distant galaxy may host two supermassive black holes merging into one"
+  },
+  {
+   "field": "space",
+   "title": "من الممكن أن تكون الثقوب السوداء الصغيرة قد سخنت الكون المبكر بشكل أكثر هدوءًا مما كان متوقعًا",
+   "summary": "توصل فريق من علماء الفيزياء الفلكية إلى أن مجموعة من الثقوب السوداء الصغيرة يمكن أن تؤدي إلى تسخين الكون المبكر أثناء تبخرها، تاركة أثرًا أكثر خفوتًا لموجات الجاذبية مما توقعته بعض النماذج. الحسابات الجديدة تضعف القيد …",
+   "url": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-11-29",
+   "orig": "Tiny black holes could have heated the early universe more quietly than expected"
+  },
   {
    "field": "biology",
    "title": "قد تتعرف الشحرور على الثعابين السامة دون أن تصادفها على الإطلاق",
