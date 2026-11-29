@@ -661,14 +661,14 @@
     "width": 1280,
     "json": "data/world/hypercurious-mind.json",
     "field": "cover",
-    "query": "child looking through magnifying glass"
+    "query": "child with microscope"
   },
   {
     "out": "assets/img/world/of-liars.jpg",
     "width": 1280,
     "json": "data/world/of-liars.json",
     "field": "cover",
-    "query": "Venetian carnival mask"
+    "query": "Venetian masks shop display"
   },
   {
     "out": "assets/img/world/play-deficit.jpg",
@@ -682,7 +682,7 @@
     "width": 1280,
     "json": "data/world/el-dorado.json",
     "field": "cover",
-    "query": "hiker walking toward mountains sunset"
+    "query": "mountain trail sunset"
   },
   {
     "out": "assets/img/world/third-decentering.jpg",
@@ -717,6 +717,6 @@
     "width": 1280,
     "json": "data/world/boredom-on-mars.json",
     "field": "cover",
-    "query": "HI-SEAS habitat Mauna Loa"
+    "query": "Mars Desert Research Station"
   }
 ]
