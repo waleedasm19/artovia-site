@@ -41,5 +41,9 @@
  ],
  "slug": "of-studies",
  "added": "2026-11-29",
- "mode": "translation"
+ "mode": "translation",
+ "cover": "assets/img/world/of-studies.jpg",
+ "credit": "Diliff · CC BY 2.5 · ويكيميديا كومنز",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:NYC_Public_Library_Research_Room_Jan_2006-1-_3.jpg",
+ "coverAlt": "A panorama of a research room taken at the New York Public Library with a Canon 5D and 24-105mm f/4L IS."
 }

@@ -63,5 +63,9 @@
  ],
  "slug": "on-authorship",
  "added": "2026-11-29",
- "mode": "translation"
+ "mode": "translation",
+ "cover": "assets/img/world/on-authorship.jpg",
+ "credit": "Ch. Maderthoner · CC0 · ويكيميديا كومنز",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:Old_Books_01.JPG",
+ "coverAlt": "Alte Bücher"
 }

@@ -6,7 +6,10 @@
  "author": {
   "name": "Edward Sandford Martin",
   "nameAr": "إدوارد ساندفورد مارتن",
-  "bio": "كاتب وصحفي أمريكي (١٨٥٦–١٩٣٩)، من مؤسسي مجلة «هارفارد لامبون» الساخرة ومجلة «لايف» القديمة، واشتهر بمقالاته الاجتماعية الخفيفة الحكيمة."
+  "bio": "كاتب وصحفي أمريكي (١٨٥٦–١٩٣٩)، من مؤسسي مجلة «هارفارد لامبون» الساخرة ومجلة «لايف» القديمة، واشتهر بمقالاته الاجتماعية الخفيفة الحكيمة.",
+  "photo": "assets/img/world/authors/edward-sandford-martin.jpg",
+  "photoCredit": "Kurtz · Public domain · ويكيميديا كومنز",
+  "photoUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Edward_Sandford_Martin.jpg"
  },
  "source": "إدوارد ساندفورد مارتن، «ثمار الملاحظة» (١٨٩٣)",
  "pubDate": "نُشرت عام ١٨٩٣، وأُعيد نشرها في «مقالات أمريكية» (أكسفورد، ١٩١٤)",
@@ -54,5 +57,9 @@
  ],
  "slug": "tyranny-of-things",
  "added": "2026-11-29",
- "mode": "translation"
+ "mode": "translation",
+ "cover": "assets/img/world/tyranny-of-things.jpg",
+ "credit": "Asurnipal · CC BY-SA 4.0 · ويكيميديا كومنز",
+ "creditUrl": "https://commons.wikimedia.org/wiki/File:Bregenz-Cluttered_interiors_(compulsive_hoarding)-dining_room-06ASD.jpg",
+ "coverAlt": "Hoarding disorder in an apartment in Bregenz, Vorarlberg, Austria"
 }
