@@ -640,5 +640,83 @@
     "json": "data/world/ai-changing-intelligence.json",
     "field": "cover",
     "query": "microchip die close-up"
+  },
+  {
+    "out": "assets/img/world/authors/edward-sandford-martin.jpg",
+    "width": 500,
+    "json": "data/world/tyranny-of-things.json",
+    "field": "author",
+    "query": "Edward Sandford Martin",
+    "minw": 300
+  },
+  {
+    "out": "assets/img/world/on-authorship.jpg",
+    "width": 1280,
+    "json": "data/world/on-authorship.json",
+    "field": "cover",
+    "query": "stack of old books"
+  },
+  {
+    "out": "assets/img/world/hypercurious-mind.jpg",
+    "width": 1280,
+    "json": "data/world/hypercurious-mind.json",
+    "field": "cover",
+    "query": "child looking through magnifying glass"
+  },
+  {
+    "out": "assets/img/world/of-liars.jpg",
+    "width": 1280,
+    "json": "data/world/of-liars.json",
+    "field": "cover",
+    "query": "Venetian carnival mask"
+  },
+  {
+    "out": "assets/img/world/play-deficit.jpg",
+    "width": 1280,
+    "json": "data/world/play-deficit.json",
+    "field": "cover",
+    "query": "children playing outdoors"
+  },
+  {
+    "out": "assets/img/world/el-dorado.jpg",
+    "width": 1280,
+    "json": "data/world/el-dorado.json",
+    "field": "cover",
+    "query": "hiker walking toward mountains sunset"
+  },
+  {
+    "out": "assets/img/world/third-decentering.jpg",
+    "width": 1280,
+    "json": "data/world/third-decentering.json",
+    "field": "cover",
+    "query": "The Blue Marble"
+  },
+  {
+    "out": "assets/img/world/tyranny-of-things.jpg",
+    "width": 1280,
+    "json": "data/world/tyranny-of-things.json",
+    "field": "cover",
+    "query": "cluttered room"
+  },
+  {
+    "out": "assets/img/world/attention-alive.jpg",
+    "width": 1280,
+    "json": "data/world/attention-alive.json",
+    "field": "cover",
+    "query": "Shibuya crossing"
+  },
+  {
+    "out": "assets/img/world/of-studies.jpg",
+    "width": 1280,
+    "json": "data/world/of-studies.json",
+    "field": "cover",
+    "query": "library reading room"
+  },
+  {
+    "out": "assets/img/world/boredom-on-mars.jpg",
+    "width": 1280,
+    "json": "data/world/boredom-on-mars.json",
+    "field": "cover",
+    "query": "HI-SEAS habitat Mauna Loa"
   }
 ]
