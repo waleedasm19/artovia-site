@@ -1,23 +1,5 @@
 [
  {
-  "field": "space",
-  "title": "APOD: 2026 November 23 – The Emergence of Dark Nebula Lynds 1251",
-  "summary": "APOD Science APOD APOD: 2026 November 23 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-  "url": "https://science.nasa.gov/image-article/apod-2026-november-23-the-emergence-of-dark-nebula-lynds-1251/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-11-23"
- },
- {
-  "field": "space",
-  "title": "Laser Focus at the Top of the World",
-  "summary": "A next-generation geodetic instrument developed by NASA, part of a network that helps measure satellites’ orbits and the planet’s shape, has debuted in Svalbard, Norway.",
-  "url": "https://science.nasa.gov/earth/earth-observatory/laser-focus-at-the-top-of-the-world/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-11-23"
- },
- {
   "field": "physics",
   "title": "Local measurements reveal global quantum properties in a constant number of experimental runs",
   "summary": "A quantum device with more qubits is harder to verify. Describing a general quantum state takes an exponential number of parameters, and reconstructing it in full—a procedure known as state tomography—becomes impractical as the system grows. Yet most…",
@@ -115,15 +97,6 @@
   "source": "ScienceDaily",
   "lang": "en",
   "date": "2026-11-24"
- },
- {
-  "field": "earth",
-  "title": "Earth's core may be leaking a 4.5-billion-year-old secret",
-  "summary": "Scientists have discovered an unusual carbon signature in Hawaiian volcanic rocks that suggests some of Earth's carbon originated in ancient meteorites and later escaped from deep within the planet's core. The discovery raises an astonishing possibility:…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261123005336.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-23"
  },
  {
   "field": "earth",
