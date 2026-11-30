@@ -1,0 +1,178 @@
+/* معلومة وصورة: شريط قصص اليوم، العارض، وأرشيف الأيام السابقة.
+   الحلقة تأخذ لون المجال من --c. العارض داكن في المظهرين لأن الصورة والمقطع هما المتن. */
+
+.stories-bar { position: relative; z-index: 2; padding-block: 16px 8px; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 86%, transparent); }
+.stories-bar[hidden] { display: none !important; }
+.stories-bar-inner { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 18px; align-items: center; }
+.stories-intro { display: flex; flex-direction: column; align-items: flex-start; min-width: 8.5rem; }
+.stories-intro .kicker { margin-bottom: 2px; }
+.stories-intro h2 { font-size: clamp(1.25rem, 2vw, 1.6rem); margin: 0 0 4px; }
+.stories-intro .link-arrow { font-size: .82rem; }
+
+.stories-tray {
+  display: flex; gap: 14px; min-width: 0; overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory; padding: 8px 2px 12px; scrollbar-width: thin;
+}
+.stories-tray::-webkit-scrollbar { height: 8px; }
+.stories-tray::-webkit-scrollbar-thumb { background: var(--line-2); border-radius: 99px; }
+
+.story-bubble {
+  flex: none; width: 86px; scroll-snap-align: start; display: flex; flex-direction: column; align-items: center; gap: 7px;
+  padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer;
+}
+.story-ring {
+  position: relative; width: 74px; height: 74px; border-radius: 50%; padding: 3px;
+  background: conic-gradient(from 210deg, var(--c, var(--gold)), var(--gold), var(--teal), var(--c, var(--gold)));
+  box-shadow: 0 0 16px color-mix(in srgb, var(--c, var(--gold)) 42%, transparent);
+}
+.story-bubble.is-seen .story-ring { background: var(--line-2); box-shadow: none; }
+.story-bubble.is-seen { opacity: .72; }
+.story-ring img {
+  width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 3px solid var(--bg);
+  background: var(--bg-2); max-width: none;
+}
+.story-label {
+  font-size: .72rem; line-height: 1.35; max-width: 86px; color: var(--ink-2); text-align: center;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.story-play, .maalouma-play {
+  display: grid; place-items: center; border-radius: 50%; color: #fff;
+  background: rgba(4, 6, 12, .72); border: 1px solid rgba(255, 255, 255, .5);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .35);
+}
+.story-play { position: absolute; width: 22px; height: 22px; inset-inline-end: -2px; bottom: -2px; }
+.story-play svg, .maalouma-play svg { width: 12px; height: 12px; margin-inline-start: 1px; }
+
+@media (max-width: 720px) {
+  .stories-bar { padding-block: 12px 4px; }
+  .stories-bar-inner { grid-template-columns: 1fr; gap: 4px; }
+  .stories-intro { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 8px 14px; min-width: 0; }
+  .stories-intro h2 { margin: 0; font-size: 1.25rem; }
+  .story-bubble { width: 76px; }
+  .story-ring { width: 66px; height: 66px; }
+}
+
+/* ---------- العارض ---------- */
+body.story-open { overflow: hidden; }
+.story-viewer {
+  position: fixed; inset: 0; z-index: 800; display: grid; place-items: center;
+  padding: 16px; background: rgba(4, 6, 12, .9); overscroll-behavior: none;
+}
+.story-viewer[hidden] { display: none !important; }
+.story-frame {
+  position: relative; width: min(420px, 100%); height: min(92dvh, 860px);
+  border-radius: 22px; overflow: hidden; background: #04060c; color: #f6f3ea;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .55), 0 0 0 1px rgba(255, 197, 48, .18);
+  touch-action: none;
+}
+.story-progress {
+  position: absolute; z-index: 5; inset-inline: 10px; top: calc(8px + env(safe-area-inset-top));
+  display: flex; gap: 4px; pointer-events: none;
+}
+.story-seg { flex: 1; height: 3px; border-radius: 99px; background: rgba(255, 255, 255, .35); overflow: hidden; }
+.story-seg i {
+  display: block; height: 100%; width: 100%; background: #fff; border-radius: inherit;
+  transform: scaleX(0); transform-origin: 100% 50%;
+}
+.story-seg.is-done i { transform: scaleX(1); }
+.story-seg.is-on.is-timed i { animation: story-fill var(--story-ms, 7s) linear forwards; }
+.story-viewer.is-paused .story-seg i { animation-play-state: paused !important; }
+@keyframes story-fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+.story-top {
+  position: absolute; z-index: 5; inset-inline: 12px; top: calc(18px + env(safe-area-inset-top));
+  display: flex; align-items: center; gap: 8px; pointer-events: none;
+}
+.story-top button, .story-top a { pointer-events: auto; }
+.story-top .chip { background: rgba(4, 6, 12, .72); }
+.story-top time { font-size: .78rem; color: rgba(255, 255, 255, .88); }
+.story-icon {
+  width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, .4); background: rgba(4, 6, 12, .45); color: #fff;
+}
+.story-icon svg { width: 18px; height: 18px; }
+.story-sound { margin-inline-start: auto; }
+.story-sound[data-sound="on"] { color: var(--gold); border-color: var(--gold); }
+.story-close { margin-inline-start: 0; }
+.story-top .story-sound:first-of-type,
+.story-sound[hidden] + .story-close { margin-inline-start: auto; }
+
+.story-media { position: absolute; inset: 0; }
+.story-media img, .story-media video {
+  position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; background: #04060c;
+  user-select: none; -webkit-user-select: none;
+}
+.story-viewer [hidden] { display: none !important; }
+.story-hit {
+  position: absolute; top: 0; bottom: 0; width: 50%; border: 0; padding: 0; background: transparent; color: transparent; cursor: pointer;
+}
+.story-hit-prev { inset-inline-start: 0; }
+.story-hit-next { inset-inline-end: 0; }
+.story-hit:focus-visible, .story-icon:focus-visible { outline: 2px solid var(--gold); outline-offset: -4px; }
+
+.story-copy {
+  position: absolute; z-index: 4; inset-inline: 0; bottom: 0; max-height: 46%; overflow: auto;
+  padding: 56px 18px calc(16px + env(safe-area-inset-bottom)); touch-action: pan-y; user-select: text;
+  background: linear-gradient(to top, rgba(4, 6, 12, .94) 42%, rgba(4, 6, 12, .62) 72%, transparent);
+}
+.story-copy h2 { font-family: var(--serif); font-size: clamp(1.25rem, 3vw, 1.55rem); color: #fff; margin: 0 0 6px; line-height: 1.35; }
+.story-copy .story-caption { margin: 0 0 10px; color: rgba(246, 243, 234, .92); font-size: .92rem; line-height: 1.75; }
+.story-sources { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 14px; }
+.story-sources a, .story-credit a { color: var(--gold); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.story-credit { margin: 0; font-size: .75rem; color: rgba(255, 255, 255, .72); }
+
+@media (max-width: 640px) {
+  .story-viewer { padding: 0; }
+  .story-frame { width: 100%; height: 100%; height: 100dvh; border-radius: 0; box-shadow: none; }
+}
+
+:root[data-motion="reduce"] .story-seg.is-timed i { animation: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .maalouma-card, .maalouma-cover img { transition: none; }
+}
+
+/* ---------- الأرشيف ---------- */
+.maalouma-banner, .maalouma-filter {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 18px;
+  margin-bottom: 22px; padding: 14px 16px; border-radius: var(--radius);
+  border: 1px solid color-mix(in srgb, var(--gold) 45%, var(--line));
+  background: color-mix(in srgb, var(--gold) 10%, var(--surface));
+}
+.maalouma-banner p, .maalouma-filter p { margin: 0; color: var(--ink-2); }
+.maalouma-days { display: flex; flex-direction: column; gap: 34px; }
+.maalouma-day {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+  margin: 0 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--line); scroll-margin-top: 96px;
+}
+.maalouma-day h2 { font-size: clamp(1.45rem, 3vw, 2rem); margin: 0; }
+.maalouma-group.is-target .maalouma-day h2 { color: var(--accent); }
+.maalouma-day span { color: var(--ink-3); font-size: .85rem; }
+.maalouma-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 440px)); justify-content: start; gap: 18px; }
+.maalouma-card {
+  display: flex; flex-direction: column; width: 100%; min-height: 100%; overflow: hidden;
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface);
+  transition: transform .35s var(--ease), border-color .3s, background .3s;
+}
+.maalouma-card:hover { transform: translateY(-3px); border-color: var(--line-2); background: var(--surface-2); }
+.maalouma-open {
+  display: flex; flex-direction: column; flex: 1; padding: 0; border: 0; background: none; color: inherit;
+  font: inherit; text-align: start; cursor: pointer;
+}
+.maalouma-cover { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #0b1020; }
+.maalouma-cover img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; transition: transform .8s var(--ease); }
+.maalouma-card:hover .maalouma-cover img { transform: scale(1.04); }
+.maalouma-play { position: absolute; width: 38px; height: 38px; inset-inline-end: 10px; bottom: 10px; }
+.maalouma-play svg { width: 16px; height: 16px; }
+.maalouma-body { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 14px 16px 8px; }
+.maalouma-body h3 { font-family: var(--sans); font-size: 1.02rem; font-weight: 600; line-height: 1.65; margin: 0; }
+.maalouma-body p { margin: 0; color: var(--ink-2); font-size: .9rem; }
+.maalouma-sources { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 12px; margin: auto 0 0; padding: 0 16px 14px; }
+.maalouma-sources a { color: var(--accent); font-size: .8rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.maalouma-empty b { display: block; margin-bottom: 8px; font-family: var(--serif); font-size: 1.55rem; font-weight: 700; color: var(--ink); }
+.maalouma-empty p { margin-bottom: 16px; }
+:root[data-motion="reduce"] .maalouma-card:hover,
+:root[data-motion="reduce"] .maalouma-card:hover .maalouma-cover img { transform: none; }
+
+@media (max-width: 640px) {
+  .maalouma-grid { grid-template-columns: 1fr; }
+}
