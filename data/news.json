@@ -1,6 +1,156 @@
 {
- "updated": "2026-11-30T08:36:15Z",
+ "updated": "2026-11-30T18:49:15Z",
  "items": [
+  {
+   "field": "space",
+   "title": "هابل يدرس مجرة شبيهة بدرب التبانة",
+   "summary": "تحتل مجرة رائعة ذات شريط مجري مميز يسمى NGC 4394 مركز الصدارة في صورة تلسكوب هابل الفضائي التابعة لناسا ووكالة الفضاء الأوروبية والتي تم إصدارها في 24 نوفمبر 2026. بفضل أذرعها الحلزونية الرشيقة وشريطها المركزي من النجوم، تشبه NGC 4394 إلى حد كبير ما يعتقده علماء الفلك...",
+   "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-11-30",
+   "orig": "Hubble Studies Galaxy Similar to Milky Way"
+  },
+  {
+   "field": "physics",
+   "title": "يمكن لهذه الرغوة المعدنية التي تمنع الرصاص أن تجعل السيارات أكثر أمانًا بشكل كبير",
+   "summary": "يمكن لرغوة معدنية خفيفة الوزن أن تُحدث ثورة في مجال سلامة السيارات، حيث تُظهر عمليات المحاكاة انخفاضًا في شدة الاصطدامات بنسبة تصل إلى 94% مقارنة بالتصميمات التقليدية. تمتص المادة طاقة التأثير بشكل أكثر فعالية دون إضافة وزن ويمكن أيضًا ...",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-30",
+   "orig": "This bullet-stopping metal foam could make cars dramatically safer"
+  },
+  {
+   "field": "physics",
+   "title": "قد تظل متفردة الثقب الأسود بعيدة عن متناول بعض المسابر الكمومية إلى الأبد",
+   "summary": "في مركز الثقب الأسود توجد نقطة ذات كثافة لا متناهية، تسمى المتفردة، والتي تحتوي على كل الكتلة التي \"استهلكها\" الثقب الأسود. إلا أن الفيزيائيين لا يعرفون حتى الآن ما إذا كانت تلك النقطة هي جسم مادي حقيقي أم أن كوكبنا الحالي…",
+   "url": "https://phys.org/news/2026-11-black-hole-singularity-quantum-probes.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-11-30",
+   "orig": "A black hole's singularity may lie forever out of reach for certain quantum probes"
+  },
+  {
+   "field": "physics",
+   "title": "يُظهر \"صمام تسلا الإلكتروني\" كيف يمكن للإلكترونات أن تتدفق مثل السائل",
+   "summary": "مستوحاة من صمام السوائل الرائد الذي صممه نيكولا تيسلا منذ أكثر من قرن من الزمان، وجد الفيزيائيون في روسيا أدلة دامغة على أن الإلكترونات يمكن أن تتدفق بشكل جماعي، تماما مثل السائل اللزج.",
+   "url": "https://phys.org/news/2026-11-electron-tesla-valve-electrons-fluid.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-11-30",
+   "orig": "'Electron Tesla valve' shows how electrons can flow like a fluid"
+  },
+  {
+   "field": "physics",
+   "title": "لماذا يكون الجليد زلقًا جدًا؟ مجرد ملليمتر واحد من الانزلاق يمكن أن يجعله أكثر انزلاقًا",
+   "summary": "يعد المشي على الجليد أمرًا صعبًا للغاية، حيث تميل أقدامنا إلى الانزلاق مما يزيد من خطر وقوع الحوادث. لقد حاول العديد من العلماء فهم سبب كون الجليد زلقًا جدًا، وغالبًا ما يقترحون تفسيرات مختلفة مبنية على النظرية.",
+   "url": "https://phys.org/news/2026-11-ice-slippery-millimeter-slicker.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-11-30",
+   "orig": "Why ice is so slippery—just a millimeter of sliding can make it slicker"
+  },
+  {
+   "field": "health",
+   "title": "قد يكون فيتامين ب 12 أكثر أهمية للشيخوخة الصحية مما كنا نعتقد",
+   "summary": "اكتشف علماء في جامعة كورنيل أدوارًا غير معروفة سابقًا لفيتامين ب 12 والتي يمكن أن يكون لها آثار كبيرة على عملية التمثيل الغذائي وصحة العضلات والشيخوخة. ويكشف بحثهم أن نقص فيتامين ب12 يعطل إنتاج الطاقة في خلايا العضلات، ...",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-30",
+   "orig": "Vitamin B12 may be far more important for healthy aging than we thought"
+  },
+  {
+   "field": "health",
+   "title": "حبوب جديدة تخفض ضغط الدم المرتفع وقد تحمي الكلى",
+   "summary": "قد يقدم دواء تجريبي يسمى باكدروستات طريقة جديدة قوية لمعالجة ارتفاع ضغط الدم العنيد وأمراض الكلى المزمنة. وفي تجربة استمرت 26 أسبوعًا، نجح الدواء في خفض ضغط الدم بشكل ملحوظ مع تقليل العلامة الرئيسية لتلف الكلى عن طريق...",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-30",
+   "orig": "New pill lowers stubborn high blood pressure and may protect the kidneys"
+  },
+  {
+   "field": "health",
+   "title": "حقنة واحدة يمكن أن تساعد في وقف هشاشة العظام في مساراتها",
+   "summary": "حدد الباحثون مدافعًا طبيعيًا قويًا عن الغضروف يمكن أن يفتح الباب أمام علاجات جديدة لالتهاب المفاصل العظمي. يمنع البروتين، المسمى SHP، نشاط الإنزيمات المسؤولة عن تدمير الغضاريف، لكن مستوياته تتضاءل مع تقدم الجسم.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-30",
+   "orig": "A single injection could help stop osteoarthritis in its tracks"
+  },
+  {
+   "field": "health",
+   "title": "يتحدى العلماء النظرية الحائزة على جائزة نوبل حول كيفية سماعنا",
+   "summary": "يتحدى بحث جديد الفهم الحائز على جائزة نوبل للسمع، ويكشف أن الأصوات ذات التردد المنخفض تؤدي إلى اهتزازات متزامنة عبر مناطق بعيدة من الأذن الداخلية. يمكن لهذا الاكتشاف أن يغير فهم العلماء لكيفية معالجة…",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-30",
+   "orig": "Scientists challenge a Nobel Prize-winning theory of how we hear"
+  },
+  {
+   "field": "tech",
+   "title": "إليك ما تحتاج إلى معرفته حول التهديد المحتمل الذي يشكله الذكاء الاصطناعي للتشفير",
+   "summary": "تشرح MIT Technology Review ما يلي: اسمح لكتابنا بتفكيك عالم العلوم والتكنولوجيا المعقد والفوضوي لمساعدتك على فهم ما سيأتي بعد ذلك. يمكنك قراءة المزيد من السلسلة هنا. يشاع أن أحد المختبرات الحدودية يجلس على قاعة رياضية ...",
+   "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-11-30",
+   "orig": "Here’s what you need to know about AI’s potential threat to encryption"
+  },
+  {
+   "field": "tech",
+   "title": "زيورخ الكبرى: مختبر حدودي للذكاء الاصطناعي المادي",
+   "summary": "أغلقت شركة Enact Intelligence الناشئة ومقرها زيوريخ مؤخرًا جولة تمهيدية بقيمة 30 مليون دولار بدعم من رائد الذكاء الاصطناعي يان ليكون، والرئيس التنفيذي لشركة ميسترال آرثر مينش، والمؤسس المشارك لشركة Hugging Face توماس وولف. رهانهم هو منح الروبوتات حاسة اللمس. يمكن للروبوت التعرف على…",
+   "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-11-30",
+   "orig": "Greater Zurich: A frontier lab for physical AI"
+  },
+  {
+   "field": "space",
+   "title": "تشير حلقات أورانوس وأقماره الصغيرة إلى احتمال حدوث تصادم مبكر مع أحد أجسام حزام كويبر",
+   "summary": "كوكب أورانوس هو كوكب غريب، حيث تشير النتائج الجديدة إلى أن بعض أقماره وحلقاته لم تتشكل من مادة نموذجية موجودة في النظام الشمسي ولكن من مادة مشابهة لتلك الموجودة في حزام كويبر، وهي منطقة على شكل كعكة من الأجسام الجليدية.",
+   "url": "https://phys.org/news/2026-11-uranus-small-moons-early-collision.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-11-30",
+   "orig": "Uranus's rings and small moons suggest a possible early collision with a Kuiper Belt object"
+  },
+  {
+   "field": "space",
+   "title": "قد توفر معادن الفتحات الحرارية المائية مصدرًا للسيانيد للكيمياء قبل الحيوية",
+   "summary": "في العديد من نظريات أصل الحياة، يعتبر سيانيد الهيدروجين (HCN) جزيئًا مركزيًا. على الرغم من أنه سام لمعظم الكائنات الحية المعقدة اليوم، إلا أنه يمكن أن يكون بمثابة مادة أولية في مسارات التفاعل قبل الحيوي التي تؤدي إلى الأحماض الأمينية والقواعد النووية وغيرها.",
+   "url": "https://phys.org/news/2026-11-hydrothermal-vent-minerals-source-cyanide.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-11-30",
+   "orig": "Hydrothermal vent minerals may offer a source of cyanide for prebiotic chemistry"
+  },
+  {
+   "field": "space",
+   "title": "يمكن للثقوب السوداء القريبة أن تعطل الساعة الكونية للنجم النابض",
+   "summary": "النجوم النابضة هي نجوم نيوترونية تدور بسرعة، وهي بقايا كثيفة من النجوم الضخمة. تكتسح حزم الإشعاع التي تنبعث منها الفضاء، ويتتبع علماء الفلك النبضات المكتشفة عندما تجتاز الحزم الأرض.",
+   "url": "https://phys.org/news/2026-11-nearby-black-holes-disrupt-pulsar.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-11-30",
+   "orig": "Nearby black holes could disrupt a pulsar's cosmic clock"
+  },
+  {
+   "field": "space",
+   "title": "تمكن تلسكوب أينشتاين من اكتشاف اهتزازات المد والجزر للنجوم النيوترونية",
+   "summary": "تحتوي النجوم النيوترونية، وهي البقايا الكثيفة للانفجارات النجمية الضخمة، على مادة مضغوطة للغاية في ظل ظروف لا يمكن إعادة إنتاجها في البيئات المختبرية. وبالتالي فإن دراسة هذه النجوم يمكن أن تؤدي إلى فهم جديد لكيفية تصرف المادة تحت الظروف القصوى.",
+   "url": "https://phys.org/news/2026-11-einstein-telescope-tidal-vibrations-neutron.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-11-30",
+   "orig": "Einstein Telescope could detect the tidal vibrations of neutron stars"
+  },
   {
    "field": "space",
    "title": "30 نوفمبر 2026 – القمر العملاق قبل العنقود النجمي",
