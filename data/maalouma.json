@@ -1,4 +1,251 @@
 {
-  "updated": "2026-11-30T00:00:00+03:00",
-  "items": []
+  "updated": "2026-11-30T22:46:31+03:00",
+  "items": [
+    {
+      "id": "2026-11-30-enceladus-ocean",
+      "date": "2026-11-30",
+      "field": "space",
+      "title": "تحت جليد إنسيلادوس محيطٌ من الماء المالح",
+      "caption": "إنسيلادوس قمر لزحل يبلغ قطره ٥٠٤ كيلومترات. أظهرت مركبة «كاسيني» التابعة لناسا أن تحت جليده محيطًا عالميًّا من الماء المالح، تندفع منه نافورات من بخار الماء وجزيئات الجليد عبر شقوق قطبه الجنوبي؛ فيسقط بعضُ المادة على السطح، ويفلت بعضُها ليغذّي الحلقة E حول زحل.\n\nوفي هذه النفاثات رُصدت مركبات عضوية بسيطة، وحبيبات سيليكا لا تتكوّن إلا حيث يتفاعل الماء مع الصخر في درجات حرارة تفوق تسعين درجة مئوية. يشير ذلك إلى نشاط حراري مائي في قاع المحيط، من دون أن يعني اكتشاف حياة.",
+      "sources": [
+        {
+          "name": "ناسا، صفحة كاسيني عن إنسيلادوس",
+          "url": "https://science.nasa.gov/mission/cassini/science/enceladus/"
+        },
+        {
+          "name": "ناسا، صفحة إنسيلادوس العامة",
+          "url": "https://science.nasa.gov/saturn/moons/enceladus/"
+        },
+        {
+          "name": "Thomas وزملاؤه، Icarus المجلد ٢٦٤، ٢٠١٦ (المحيط العالمي بقياس الترنح)",
+          "url": "https://doi.org/10.1016/j.icarus.2015.08.037"
+        },
+        {
+          "name": "Hsu وزملاؤه، Nature المجلد ٥١٩، ٢٠١٥ (حبيبات السيليكا والنشاط الحراري المائي فوق ٩٠°م)",
+          "url": "https://doi.org/10.1038/nature14262"
+        },
+        {
+          "name": "ناسا/مختبر الدفع النفاث، بيان عن النشاط الحراري المائي، آذار/مارس ٢٠١٥",
+          "url": "https://www.jpl.nasa.gov/news/spacecraft-data-suggest-saturn-moons-ocean-may-harbor-hydrothermal-activity/"
+        }
+      ],
+      "image": "assets/img/maalouma/2026-11-30-enceladus-ocean.jpg",
+      "credit": "ناسا / مختبر الدفع النفاث / معهد علوم الفضاء، فسيفساء ملوّنة محسّنة من مركبة كاسيني (PIA11133)، ملك عام",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Enceladus_-_PIA11133.jpg",
+      "video": "assets/video/maalouma/2026-11-30-enceladus-ocean.mp4"
+    },
+    {
+      "id": "2026-11-30-sunlight-travel",
+      "date": "2026-11-30",
+      "field": "physics",
+      "title": "ضوء الشمس يصل إلى الأرض في ثماني دقائق وتسع عشرة ثانية",
+      "caption": "الوحدة الفلكية، وهي مقياس يستند إلى متوسط بعد الأرض عن الشمس، تساوي تمامًا ١٤٩٬٥٩٧٬٨٧٠٬٧٠٠ متر، وفق تعريف الاتحاد الفلكي الدولي سنة ٢٠١٢. وسرعة الضوء في الفراغ ثابتة بالتعريف عند ٢٩٩٬٧٩٢٬٤٥٨ مترًا في الثانية.\n\nبقسمة هذه المسافة على السرعة ينتج أن الضوء يقطع وحدة فلكية واحدة في ٤٩٩ ثانية، أي ثماني دقائق وتسع عشرة ثانية. أما المسافة الحقيقية بين الأرض والشمس فتتغير قليلًا على مدار السنة، فيتأخر وصول الضوء أو يتقدّم عن هذا المقدار ببضع ثوانٍ.",
+      "sources": [
+        {
+          "name": "المكتب الدولي للأوزان والمقاييس، كراسة النظام الدولي للوحدات (الطبعة التاسعة): الوحدة الفلكية = ١٤٩٬٥٩٧٬٨٧٠٬٧٠٠ م تمامًا",
+          "url": "https://www.bipm.org/en/publications/si-brochure"
+        },
+        {
+          "name": "المعهد الوطني الأمريكي للمعايير والتقنية، ثابت سرعة الضوء",
+          "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c"
+        },
+        {
+          "name": "مختبر الدفع النفاث (ناسا)، الثوابت الفلكية (الوحدة الفلكية وزمن الضوء au/c = ٤٩٩٫٠٠٤٧٨٣٨٣٦ ث)",
+          "url": "https://ssd.jpl.nasa.gov/astro_par.html"
+        }
+      ],
+      "image": "assets/img/maalouma/2026-11-30-sunlight-travel.jpg",
+      "video": "assets/video/maalouma/2026-11-30-sunlight-travel.mp4",
+      "credit": "ناسا / مرصد ديناميكا الشمس (SDO)، جهاز التصوير الغلاف الجوي (AIA)، ١٩ آب/أغسطس ٢٠١٠، ملك عام",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg"
+    },
+    {
+      "id": "2026-11-30-hydrogen-abundance",
+      "date": "2026-11-30",
+      "field": "chemistry",
+      "title": "الهيدروجين أكثر العناصر وفرة في الكون",
+      "caption": "بعد الانفجار العظيم تكوّنت المادة العادية في معظمها من الهيدروجين والهليوم. ويقدَّر اليوم أن الهيدروجين يشكّل نحو ثلاثة أرباع كتلة هذه المادة، والهليوم نحو الربع، أما سائر العناصر مجتمعة فلا تزيد على نحو واحد إلى اثنين في المئة.\n\nوهذا التقدير يخصّ المادة العادية (الباريونية) فقط، لا المادة المظلمة ولا الطاقة المظلمة. ومع أن النجوم تحوّل بعض الهيدروجين إلى عناصر أثقل، فإن معظم الهيدروجين الأصلي ما زال في الغاز بين النجوم وفي النجوم نفسها.",
+      "sources": [
+        {
+          "name": "ناسا Cosmicopia: وفرة الهيدروجين في المادة الباريونية (نحو ٧٢–٧٣٪ كتلة)",
+          "url": "https://cosmicopia.gsfc.nasa.gov/qa_cr.html"
+        },
+        {
+          "name": "ناسا Cosmicopia: التخليق النووي بعد الانفجار العظيم (نحو ٢٥٪ هليوم من كتلة الباريونات)",
+          "url": "https://cosmicopia.gsfc.nasa.gov/qa_sp_pr.html"
+        },
+        {
+          "name": "ناسا، تلسكوب هابل: الهليوم نحو ربع كتلة الكون من المادة العادية",
+          "url": "https://science.nasa.gov/mission/hubble/science-behind-the-discoveries/hubble-big-bang/"
+        }
+      ],
+      "image": "assets/img/maalouma/2026-11-30-hydrogen-abundance.jpg",
+      "video": "assets/video/maalouma/2026-11-30-hydrogen-abundance.mp4",
+      "credit": "ناسا / وكالة الفضاء الأوروبية / وكالة الفضاء الكندية / معهد علوم تلسكوب الفضاء، صورة NIRCam لأبراج الخلق (سديم النسر)، ملك عام",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Pillars_of_Creation_(NIRCam_Image).jpg"
+    },
+    {
+      "id": "2026-11-30-phytoplankton-oxygen",
+      "date": "2026-11-30",
+      "field": "biology",
+      "title": "العوالق النباتية تنتج نحو نصف أكسجين الغلاف الجوي",
+      "caption": "العوالق النباتية كائنات مجهرية تطفو في البحار والمحيطات، وتقوم بالبناء الضوئي: تأخذ ثاني أكسيد الكربون وضوء الشمس وتطلق الأكسجين. وهي أساس الشبكة الغذائية البحرية، من أصغر الحيوانات إلى الحيتان.\n\nووفق ناسا والإدارة الوطنية الأمريكية للمحيطات والغلاف الجوي، تنتج هذه الكائنات نحو نصف أكسجين الغلاف الجوي، أي ما يقارب ما تنتجه نباتات اليابسة مجتمعة. فليست الأشجار مصدر الأكسجين الوحيد؛ فنحو نصف ما نتنفسه يرتبط بعمل هذه الكائنات الدقيقة.",
+      "sources": [
+        {
+          "name": "مرصد الأرض التابع لناسا، ملف تعريفي عن العوالق النباتية",
+          "url": "https://earthobservatory.nasa.gov/features/Phytoplankton"
+        },
+        {
+          "name": "الإدارة الوطنية الأمريكية للمحيطات والغلاف الجوي: كم ينتج المحيط من الأكسجين؟",
+          "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+        },
+        {
+          "name": "ناسا، مرصد الأرض: دوّامات فيروزية في البحر الأسود (صورة اليوم)",
+          "url": "https://science.nasa.gov/earth/earth-observatory/turquoise-swirls-in-the-black-sea-90318/"
+        }
+      ],
+      "image": "assets/img/maalouma/2026-11-30-phytoplankton-oxygen.jpg",
+      "video": "assets/video/maalouma/2026-11-30-phytoplankton-oxygen.mp4",
+      "credit": "نورمان كورينغ / مجموعة معالجة بيولوجيا المحيطات في ناسا، من بيانات القمر Aqua (MODIS)، أيار/مايو ٢٠١٧، ملك عام",
+      "creditUrl": "https://science.nasa.gov/earth/earth-observatory/turquoise-swirls-in-the-black-sea-90318/"
+    },
+    {
+      "id": "2026-11-30-smallpox-eradicated",
+      "date": "2026-11-30",
+      "field": "health",
+      "title": "أُعلن استئصال الجدري من العالم سنة ١٩٨٠",
+      "caption": "في الثامن من أيار/مايو ١٩٨٠ أعلنت جمعية الصحة العالمية استئصال الجدري من العالم، بعد حملة تطعيم وترصّد قادتها منظمة الصحة العالمية. وكان آخر إصابة طبيعية قد سُجّلت في الصومال في ٢٦ تشرين الأول/أكتوبر ١٩٧٧.\n\nويُعدّ الجدري حتى اليوم المرض البشري الوحيد الذي أُعلن استئصاله عالميًّا. وقد اعتمدت الحملة لقاحًا فعّالًا وتتبعًا دقيقًا للحالات ومخالطيها، حتى انقطع انتقال المرض بين البشر.",
+      "sources": [
+        {
+          "name": "منظمة الصحة العالمية، موضوع الجدري",
+          "url": "https://www.who.int/health-topics/smallpox"
+        },
+        {
+          "name": "منظمة الصحة العالمية، تاريخ استئصال الجدري",
+          "url": "https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-smallpox-vaccination"
+        },
+        {
+          "name": "مراكز مكافحة الأمراض والوقاية منها (CDC)، تاريخ الجدري",
+          "url": "https://www.cdc.gov/smallpox/about/index.html"
+        }
+      ],
+      "image": "assets/img/maalouma/2026-11-30-smallpox-eradicated.jpg",
+      "video": "assets/video/maalouma/2026-11-30-smallpox-eradicated.mp4",
+      "credit": "جيمس غاثاني / مراكز مكافحة الأمراض والوقاية منها (CDC)، قارورة لقاح الجدري، ملك عام",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg"
+    },
+    {
+      "id": "2026-11-30-earth-atmosphere",
+      "date": "2026-11-30",
+      "field": "earth",
+      "title": "الهواء الجاف: ٧٨٪ نيتروجين و٢١٪ أكسجين",
+      "caption": "بحسب ورقة الحقائق الرسمية لوكالة ناسا، يتكوّن الهواء الجاف عند سطح الأرض من ٧٨٫٠٨٪ نيتروجين و٢٠٫٩٥٪ أكسجين بالحجم، مع نحو ٠٫٩٣٪ أرغون، وكميات ضئيلة من غازات أخرى بينها ثاني أكسيد الكربون.\n\nأما بخار الماء فتتغير نسبته كثيرًا من مكان إلى آخر ومن يوم إلى يوم، ويبلغ في العادة نحو واحد في المئة. لذلك تُذكر التركيبة الأساسية للهواء الجاف، من دون حساب بخار الماء ضمن النسب الرئيسة.",
+      "sources": [
+        {
+          "name": "ناسا، ورقة حقائق الأرض (NSSDC): ٧٨٫٠٨٪ نيتروجين و٢٠٫٩٥٪ أكسجين",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+        },
+        {
+          "name": "ناسا، حقائق عن الأرض: نحو ٧٨٪ نيتروجين و٢١٪ أكسجين",
+          "url": "https://science.nasa.gov/earth/facts/"
+        }
+      ],
+      "image": "assets/img/maalouma/2026-11-30-earth-atmosphere.jpg",
+      "video": "assets/video/maalouma/2026-11-30-earth-atmosphere.mp4",
+      "credit": "ناسا / طاقم أبولو ١٧، «الرخامة الزرقاء» (AS17-148-22727)، ٧ كانون الأول/ديسمبر ١٩٧٢، ملك عام",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"
+    },
+    {
+      "id": "2026-11-30-gps-relativity",
+      "date": "2026-11-30",
+      "field": "tech",
+      "title": "أقمار نظام تحديد المواقع تُصحَّح لأثر النسبية",
+      "caption": "تحمل أقمار نظام تحديد المواقع العالمي (GPS) ساعات ذرية. وبحسب المعهد الوطني الأمريكي للمعايير والتقنية، تؤخر النسبية الخاصة هذه الساعات نحو سبع ميكروثوانٍ في اليوم بسبب سرعتها، في حين تجعلها الجاذبية الأضعف في المدار — وفق النسبية العامة — تتقدّم نحو خمس وأربعين ميكروثانية في اليوم.\n\nوالحصيلة أن الساعات في المدار تجري أسرع بنحو ثمانٍ وثلاثين ميكروثانية يوميًّا من ساعات سطح الأرض. ويُصحَّح هذا الفرق سلفًا في تردد الساعات، وإلا لتراكم خطأ يفسد دقة التوقيت الذي يقوم عليه النظام.",
+      "sources": [
+        {
+          "name": "المعهد الوطني الأمريكي للمعايير والتقنية، «وضع أينشتاين على المحك»",
+          "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test"
+        },
+        {
+          "name": "نيل أشبي، Living Reviews in Relativity، «النسبية في نظام تحديد المواقع العالمي»، ٢٠٠٣",
+          "url": "https://link.springer.com/article/10.12942/lrr-2003-1"
+        }
+      ],
+      "image": "assets/img/maalouma/2026-11-30-gps-relativity.jpg",
+      "video": "assets/video/maalouma/2026-11-30-gps-relativity.mp4",
+      "credit": "رسم توضيحي لسلاح الجو الأمريكي لساتل من طراز GPS Block IIIA، ملك عام",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg"
+    },
+    {
+      "id": "2026-11-30-iss-orbit",
+      "date": "2026-11-30",
+      "field": "engineering",
+      "title": "محطة الفضاء الدولية تدور حول الأرض في نحو تسعين دقيقة",
+      "caption": "المحطة منصة مأهولة تتعاون عليها خمس وكالات فضاء، وهي مأهولة باستمرار منذ تشرين الثاني/نوفمبر ٢٠٠٠. ووفق ناسا، تسير بسرعة خمسة أميال في الثانية، وتكمل دورة حول الأرض في نحو تسعين دقيقة.\n\nوبهذا تتم نحو ست عشرة دورة في اليوم، فيشهد روادها ستة عشر شروقًا وستة عشر غروبًا. ويبلغ ارتفاع مدارها في المتوسط نحو أربعمئة كيلومتر، وتتغير فترة الدوران قليلًا مع الارتفاع.",
+      "sources": [
+        {
+          "name": "ناسا، حقائق وأرقام محطة الفضاء الدولية",
+          "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+        },
+        {
+          "name": "وكالة الفضاء الأوروبية، دليل مستخدم المحطة الدولية (الفصل ٧): دورة نحو ٩١ دقيقة",
+          "url": "https://wsn.spaceflight.esa.int/docs/EuropeanUserGuide/chapter_7_iss.pdf"
+        },
+        {
+          "name": "وكالة الفضاء الأوروبية، مقالة المحطة الدولية (ارتفاع المدار ٣٧٠–٤٦٠ كم)",
+          "url": "https://www.esa.int/articles/iss-international-space-station"
+        }
+      ],
+      "image": "assets/img/maalouma/2026-11-30-iss-orbit.jpg",
+      "video": "assets/video/maalouma/2026-11-30-iss-orbit.mp4",
+      "credit": "ناسا، المحطة الدولية بعد انفصال المكوك إنديفور (المهمة STS-134)، ٣٠ أيار/مايو ٢٠١١، ملك عام",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:STS-134_International_Space_Station_after_undocking.jpg"
+    },
+    {
+      "id": "2026-11-30-pi-circle",
+      "date": "2026-11-30",
+      "field": "math",
+      "title": "باي: نسبة محيط الدائرة إلى قطرها",
+      "caption": "النسبة بين محيط أي دائرة وقطرها عدد ثابت يُرمز إليه بالحرف اليوناني π (باي). وهو عدد غير نسبي، أي لا يمكن كتابته ككسر لعددين صحيحين؛ وقد أثبت ذلك يوهان لامبرت سنة ١٧٦١م. وبعد أكثر من قرن أثبت فرديناند فون ليندمان أنه عدد متسامٍ أيضًا.\n\nتقريب شائع له هو ٣٫١٤، وقيمته تبدأ ٣٫١٤١٥٩ وتتواصل بلا نهاية وبلا دورية. وهذه النسبة نفسها تصف كل دائرة، من قطرة ماء إلى قرص زحل الظاهر في الصورة.",
+      "sources": [
+        {
+          "name": "موسوعة بريتانيكا، مقالة π",
+          "url": "https://www.britannica.com/science/pi-mathematics"
+        },
+        {
+          "name": "أرشيف تاريخ الرياضيات في سانت أندروز (MacTutor)، تاريخ π",
+          "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/"
+        }
+      ],
+      "image": "assets/img/maalouma/2026-11-30-pi-circle.jpg",
+      "video": "assets/video/maalouma/2026-11-30-pi-circle.mp4",
+      "credit": "ناسا / مختبر الدفع النفاث / معهد علوم الفضاء، زحل عند الاعتدال من مركبة كاسيني، ملك عام",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg"
+    },
+    {
+      "id": "2026-11-30-pluto-heart",
+      "date": "2026-11-30",
+      "field": "space",
+      "title": "«قلب» بلوتو سهلٌ من الجليد",
+      "caption": "في ١٤ تموز/يوليو ٢٠١٥ مرّت مركبة «نيو هورايزنز» التابعة لناسا قرب بلوتو، وهو كوكب قزم يبلغ قطره نحو ٢٣٧٧ كيلومترًا. وكشفت صورها منطقة فاتحة على شكل قلب، سُمّيت «تومبو ريجيو» تكريمًا لمكتشف بلوتو كلايد تومبو.\n\nوالنصف الغربي من هذا القلب سهل واسع يُدعى «سبوتنيك بلانيشيا»، تغطيه جليد النيتروجين وأنواع أخرى من الجليد. ويبدو سطحه حديثًا نسبيًّا وخاليًا من الفوهات تقريبًا، مما يشير إلى نشاط جيولوجي حديث نسبيًّا، من دون أن يُحسم شكل هذا النشاط اليوم.",
+      "sources": [
+        {
+          "name": "ناسا، صفحة بلوتو",
+          "url": "https://science.nasa.gov/dwarf-planets/pluto/"
+        },
+        {
+          "name": "ناسا، مهمة نيو هورايزنز",
+          "url": "https://science.nasa.gov/mission/new-horizons/"
+        },
+        {
+          "name": "Stern وزملاؤه، Science المجلد ٣٥٠، ٢٠١٥ (نتائج التحليق الأولى)",
+          "url": "https://doi.org/10.1126/science.aad1815"
+        }
+      ],
+      "image": "assets/img/maalouma/2026-11-30-pluto-heart.jpg",
+      "video": "assets/video/maalouma/2026-11-30-pluto-heart.mp4",
+      "credit": "ناسا / مختبر الفيزياء التطبيقية بجامعة جونز هوبكنز / معهد ساوث وست للأبحاث، بلوتو بالألوان الحقيقية من نيو هورايزنز، ملك عام",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg"
+    }
+  ]
 }
