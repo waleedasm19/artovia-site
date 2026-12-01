@@ -1,4 +1,4 @@
-/* قصص «معلومة وصورة»: شريط اليوم على الرئيسية، والعارض المشترك مع الأرشيف.
+/* قصص «معلومة وصورة»: أيقونة اليوم في الترويسة بجانب الإعدادات والحساب، والعارض المشترك مع الأرشيف.
    اليوم بتوقيت آسيا/الرياض. المقطع يبدأ صامتًا، واختيار الصوت يُحفظ في المتصفح. */
 (() => {
   "use strict";
@@ -58,14 +58,14 @@
   function ringSegments(items, seen) {
     const n = (items || []).length;
     if (!n) return "";
-    const r = 45;
+    const r = 46.5;
     const circ = 2 * Math.PI * r;
-    const gap = n <= 1 ? 0 : Math.min(5.2, circ * 0.028);
+    const gap = n <= 1 ? 0 : Math.min(9, circ * 0.045);
     const dash = Math.max(1, (circ - n * gap) / n);
     return items.map((item, i) => {
       const color = item && item.id && seen[item.id] ? "#7a7f87" : "#FFC530";
       const offset = circ * 0.25 - i * (dash + gap);
-      return `<circle cx="50" cy="50" r="${r}" fill="none" stroke="${color}" stroke-width="5.2" stroke-linecap="butt" stroke-dasharray="${dash} ${Math.max(0, circ - dash)}" stroke-dashoffset="${offset}"/>`;
+      return `<circle cx="50" cy="50" r="${r}" fill="none" stroke="${color}" stroke-width="4" stroke-linecap="butt" stroke-dasharray="${dash} ${Math.max(0, circ - dash)}" stroke-dashoffset="${offset}"/>`;
     }).join("");
   }
   function syncTodayRing() {
@@ -78,7 +78,9 @@
     btn.classList.toggle("is-seen", done);
     btn.dataset.count = String(todayItems.length);
     const count = `${arNum(todayItems.length)} ${todayItems.length === 1 ? "منشور" : todayItems.length === 2 ? "منشوران" : todayItems.length >= 3 && todayItems.length <= 10 ? "منشورات" : "منشورًا"}`;
-    btn.setAttribute("aria-label", done ? `معلومة اليوم، ${count}، شُوهدت كلّها` : `معلومة اليوم، ${count}، ابدأ من المنشور ${arNum(unseen + 1)}`);
+    const label = done ? `معلومة اليوم، ${count}، شُوهدت كلّها` : `معلومة اليوم، ${count}، ابدأ من المنشور ${arNum(unseen + 1)}`;
+    btn.setAttribute("aria-label", label);
+    btn.title = label;
     svg.innerHTML = ringSegments(todayItems, seen);
   }
   function wantSound() {
@@ -450,44 +452,44 @@
     else resumeFor("hidden");
   });
 
-  function todayButton() {
-    const first = todayItems[0] || {};
-    const cover = safeAsset(first.image) || `${ACF.BASE || ""}assets/img/emblem-sm.png`;
-    const emblem = `${ACF.BASE || ""}assets/img/emblem-sm.png`;
-    const photo = cover !== emblem;
-    return `<div role="listitem"><button type="button" class="story-bubble story-today" aria-label="معلومة اليوم">
-      <span class="story-ring">
-        <svg class="story-ring-segs" viewBox="0 0 100 100" aria-hidden="true" focusable="false"></svg>
-        <span class="story-avatar${photo ? " has-photo" : ""}"><img src="${esc(cover)}" alt="" loading="lazy" decoding="async" width="74" height="74"></span>
-      </span>
-      <span class="story-label">معلومة اليوم</span>
-    </button></div>`;
+  function headerButton() {
+    return document.getElementById("header-story") || document.querySelector(".nav-tools .story-today");
   }
-  async function renderHome() {
-    const bar = document.getElementById("stories-bar");
-    const tray = document.getElementById("stories-tray");
-    if (!bar || !tray) return;
+  async function renderToday() {
+    const btn = headerButton();
+    if (!btn) {
+      fieldsP.then((fields) => { open.fields = fields; }).catch(() => {});
+      return;
+    }
     const today = riyadhToday();
     let data, fields;
     try { [data, fields] = await Promise.all([getJSON("data/maalouma.json"), fieldsP]); }
-    catch { bar.hidden = true; return; }
+    catch { btn.hidden = true; todayItems = []; return; }
     open.fields = fields;
     todayItems = (data.items || []).filter((item) => item && item.date === today);
-    if (!todayItems.length) { bar.hidden = true; tray.replaceChildren(); return; }
-    tray.innerHTML = todayButton();
+    if (!todayItems.length) { btn.hidden = true; return; }
+    const first = todayItems[0] || {};
+    const cover = safeAsset(first.image);
+    const img = btn.querySelector(".story-avatar img");
+    const avatar = btn.querySelector(".story-avatar");
+    if (img) {
+      img.src = cover || `${ACF.BASE || ""}assets/img/emblem-sm.png`;
+      img.width = 40;
+      img.height = 40;
+    }
+    avatar?.classList.toggle("has-photo", !!cover);
     syncTodayRing();
-    bar.hidden = false;
+    btn.hidden = false;
   }
-  const tray = document.getElementById("stories-tray");
-  if (tray) {
-    tray.addEventListener("click", (e) => {
-      const btn = e.target.closest(".story-today, .story-bubble");
-      if (!btn) return;
+  const headerStory = headerButton();
+  if (headerStory) {
+    headerStory.addEventListener("click", (e) => {
       e.preventDefault();
-      open(todayItems, firstUnseenIndex(todayItems), btn);
+      if (!todayItems.length) return;
+      open(todayItems, firstUnseenIndex(todayItems), headerStory);
     });
-    renderHome();
-    document.addEventListener("acf:riyadh-day", renderHome);
+    renderToday();
+    document.addEventListener("acf:riyadh-day", renderToday);
   } else {
     fieldsP.then((fields) => { open.fields = fields; }).catch(() => {});
   }

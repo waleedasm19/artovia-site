@@ -18,8 +18,9 @@
 <link rel="preload" href="assets/fonts/IBMPlexSansArabic-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/main.css?v=c811f471">
 <link rel="stylesheet" href="assets/css/editorial.css?v=c899ab93">
+<link rel="stylesheet" href="assets/css/stories.css?v=b1e2988b">
 <script>try{var s=JSON.parse(localStorage.getItem("acf-settings")||"{}");if(s.theme)document.documentElement.dataset.theme=s.theme;if(s.fontsize)document.documentElement.dataset.fontsize=s.fontsize}catch(e){}try{var d=document.documentElement,q=sessionStorage;if(matchMedia("(display-mode: standalone)").matches||navigator.standalone||/[?&]source=app/.test(location.search))q.setItem("acf-app","1");if(q.getItem("acf-app")){d.classList.add("app-mode");if(q.getItem("acf-splash"))d.classList.add("splash-seen");else q.setItem("acf-splash","1")}}catch(e){}</script>
-<script src="assets/vendor/supabase.js" defer></script><script src="assets/js/config.js" defer></script><script src="assets/js/auth.js" defer></script><script src="assets/js/site.js" defer></script><script src="assets/js/editorial-interactions.js" defer></script><script src="assets/js/app-shell.js" defer></script><script src="assets/js/quotes.js" defer></script><script defer src="assets/js/article.js"></script>
+<script src="assets/vendor/supabase.js" defer></script><script src="assets/js/config.js" defer></script><script src="assets/js/auth.js" defer></script><script src="assets/js/site.js" defer></script><script src="assets/js/editorial-interactions.js" defer></script><script src="assets/js/app-shell.js" defer></script><script src="assets/js/quotes.js" defer></script><script defer src="assets/js/stories.js"></script><script defer src="assets/js/article.js"></script>
 </head>
 <body class="page-article">
 <div id="app-splash" aria-hidden="true"><div class="app-splash-ring"></div><img src="assets/app/emblem-splash.png" alt="" width="180" height="180">
@@ -32,6 +33,9 @@
  <div class="nav-tools">
   <button class="icon-btn theme-btn" type="button" aria-label="تبديل المظهر الليلي والنهاري"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
   <a class="icon-btn" href="settings.html" aria-label="الإعدادات"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></a>
+  <button class="story-today" id="header-story" type="button" hidden aria-label="معلومة اليوم" title="معلومة اليوم">
+   <span class="story-ring"><svg class="story-ring-segs" viewBox="0 0 100 100" aria-hidden="true" focusable="false"></svg><span class="story-avatar"><img src="assets/img/emblem-sm.png?v=2" alt="" width="40" height="40"></span></span>
+  </button>
   <a class="icon-btn account-btn" href="account.html" aria-label="تسجيل الدخول" data-icon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a>
   <button class="icon-btn menu-btn" type="button" aria-label="القائمة" aria-controls="nav-links" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
  </div></div></header>
