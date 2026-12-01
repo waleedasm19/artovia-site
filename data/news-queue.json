@@ -547,5 +547,59 @@
   "source": "Phys.org",
   "lang": "en",
   "date": "2026-12-01"
+ },
+ {
+  "field": "physics",
+  "title": "Sound intuition: How the brain uses familiar sound patterns to make sense of unseen events",
+  "summary": "When you hear an unexpected thump from another room, you might have a good idea of what's happened, even without looking. A ball bounced against the wall sounds different from a plate falling to the floor, and it's not hard to tell which is which. You can…",
+  "url": "https://phys.org/news/2026-12-intuition-brain-familiar-patterns-unseen.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-01"
+ },
+ {
+  "field": "physics",
+  "title": "By thinking laterally, scientists create new, inexpensive infrared sensor",
+  "summary": "Sometimes, a step to the side is what you need to move forward. A new study from University of Chicago chemists shows a new way to make surprisingly efficient infrared light sensors using quantum dots—by arranging the components side by side rather than…",
+  "url": "https://phys.org/news/2026-12-laterally-scientists-inexpensive-infrared-sensor.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-01"
+ },
+ {
+  "field": "health",
+  "title": "Scientists discover how Viagra may help stop cancer from spreading",
+  "summary": "Viagra may help prevent cancer from spreading by cutting off cancer cells’ access to cholesterol, a resource essential for forming new tumors in distant organs. Researchers also discovered that combining Viagra with statins may enhance this effect, with…",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-01"
+ },
+ {
+  "field": "tech",
+  "title": "Building the next cognitive network",
+  "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s…",
+  "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "date": "2026-12-01"
+ },
+ {
+  "field": "tech",
+  "title": "Securing the enterprise with AI detection and response",
+  "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no…",
+  "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "date": "2026-12-01"
+ },
+ {
+  "field": "space",
+  "title": "Astronomers find a little red dot blasting out a fast wind",
+  "summary": "Little red dots are a class of small, red objects discovered by the James Webb Space Telescope in the early universe. They show unique spectral features, and no single explanation has fully described their nature. Now, astronomers have spotted an…",
+  "url": "https://phys.org/news/2026-11-astronomers-red-dot-blasting-fast.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-01"
  }
 ]
