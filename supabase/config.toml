@@ -1,0 +1,5 @@
+# إعداد دوال Supabase لإرتوفيا. يوريا تتحقق من جلسة العضو بنفسها (مفاتيح JWT غير متناظرة ES256).
+project_id = "zrihmsyevrlzhfeoospb"
+
+[functions.yuria]
+verify_jwt = false

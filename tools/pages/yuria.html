@@ -1,0 +1,28 @@
+<!--{"title":"يوريا: مساعد إرتوفيا الذكي","desc":"اسأل يوريا، المساعد الذكي لمؤسسة إرتوفيا الخيرية: إجابات علمية دقيقة بالعربية مع روابط مقالات الموقع.","nav":"yuria","scripts":["yuria.js"],"styles":["yuria.css"]}-->
+<section class="yuria" id="yuria">
+ <header class="yuria-top">
+  <button type="button" class="yuria-icon-btn" id="yuria-list-btn" aria-label="محادثاتي" aria-expanded="false" aria-controls="yuria-drawer" hidden>
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+  </button>
+  <!--BRAND--><h1 class="yuria-brand"><span class="sr-only">يوريا</span><img class="yuria-logo dark-only" src="assets/app/yuria-logo.webp" alt="" height="40" width="117"><img class="yuria-logo light-only" src="assets/app/yuria-logo-light.webp" alt="" height="40" width="117"></h1><!--/BRAND-->
+  <button type="button" class="yuria-icon-btn" id="yuria-new" aria-label="محادثة جديدة" title="محادثة جديدة" hidden>
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+ </header>
+ <aside class="yuria-drawer" id="yuria-drawer" aria-label="محادثاتي" hidden>
+  <div class="yuria-drawer-head"><b>محادثاتي</b><button type="button" class="yuria-icon-btn" id="yuria-drawer-close" aria-label="إغلاق">×</button></div>
+  <ul class="yuria-convs" id="yuria-convs"></ul>
+  <button type="button" class="yuria-clear" id="yuria-clear-all">حذف كل المحادثات</button>
+ </aside>
+ <div class="yuria-scrim" id="yuria-scrim" hidden></div>
+ <div class="yuria-body" id="yuria-body" aria-live="polite">
+  <div class="yuria-loading">جارٍ التحميل…</div>
+ </div>
+ <form class="yuria-composer" id="yuria-form" hidden>
+  <textarea id="yuria-input" rows="1" maxlength="2000" placeholder="اسأل يوريا عن أي شيء في العلم…" aria-label="سؤالك" dir="auto"></textarea>
+  <button type="submit" class="yuria-send" id="yuria-send" aria-label="إرسال">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>
+  </button>
+ </form>
+ <p class="yuria-note" id="yuria-note" hidden>يوريا يجتهد في الدقة وقد يخطئ؛ تحقّق من المصادر المرفقة في المسائل المهمة.</p>
+</section>

@@ -793,7 +793,7 @@ body.page-book .page-hero .wrap::before { content: "ARTOVIA / LIBRARY"; display:
 
 .app-tabbar { display: none; }
 .app-mode .app-tabbar {
-  position: fixed; z-index: 90; inset: auto 0 0; display: grid; grid-template-columns: repeat(6, 1fr);
+  position: fixed; z-index: 90; inset: auto 0 0; display: grid; grid-template-columns: repeat(5, 1fr); align-items: end;
   padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); background: #0c0e11f2; border-top: 1px solid #30343a;
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
 }
@@ -804,6 +804,27 @@ body.page-book .page-hero .wrap::before { content: "ARTOVIA / LIBRARY"; display:
 :root[data-theme="light"].app-mode .app-tabbar { background: #fbfaf7f2; border-color: #deddd9; }
 :root[data-theme="light"] .app-tabbar a { color: #5b5e64; }
 :root[data-theme="light"] .app-tabbar a[aria-current="page"] { color: #8f6b00; }
+/* يوريا: زر بارز مرفوع في منتصف الشريط، مع لمعة خفيفة كل بضع ثوانٍ */
+.app-tabbar a.tab-yuria { position: relative; padding-top: 0; color: #e9fbf6; background: none; }
+.tab-yuria-orb {
+  position: relative; display: grid; place-items: center; width: 58px; height: 58px; margin-top: -24px; border-radius: 50%; overflow: hidden;
+  background: radial-gradient(circle at 50% 35%, #10313a, #06121c 72%);
+  box-shadow: 0 0 0 2px #19c9a8, 0 0 0 5px #0c0e11, 0 8px 22px -6px #19c9a8aa, 0 2px 10px -2px #f2a81d66;
+  transition: transform .2s ease;
+}
+.tab-yuria-orb img { width: 34px; height: 34px; object-fit: contain; }
+.tab-yuria-orb::after {
+  content: ""; position: absolute; inset: -20%; pointer-events: none; opacity: 0;
+  background: linear-gradient(115deg, transparent 38%, #ffffff55 50%, transparent 62%);
+  transform: translateX(-120%); animation: yuria-sweep 7s ease-in-out 2s infinite;
+}
+@keyframes yuria-sweep { 0%, 78% { transform: translateX(-120%); opacity: 0; } 80% { opacity: .55; } 92% { transform: translateX(120%); opacity: .4; } 100% { transform: translateX(120%); opacity: 0; } }
+.app-tabbar a.tab-yuria:active .tab-yuria-orb { transform: scale(.94); }
+.app-tabbar a.tab-yuria[aria-current="page"] { color: var(--editorial-yellow); background: none; }
+.app-tabbar a.tab-yuria[aria-current="page"] .tab-yuria-orb { box-shadow: 0 0 0 2px #f2a81d, 0 0 0 5px #0c0e11, 0 8px 22px -6px #f2a81daa; }
+:root[data-theme="light"] .app-tabbar a.tab-yuria { color: #0b6f5e; }
+:root[data-theme="light"] .tab-yuria-orb { box-shadow: 0 0 0 2px #19c9a8, 0 0 0 5px #fbfaf7, 0 8px 20px -6px #19c9a888; }
+@media (prefers-reduced-motion: reduce) { .tab-yuria-orb::after { animation: none; display: none; } }
 .app-mode body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
 .app-mode .site-header { padding-top: env(safe-area-inset-top); }
 .app-mode .site-footer .foot-grid > div:not(.foot-brand) { display: none; }
