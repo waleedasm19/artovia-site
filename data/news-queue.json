@@ -511,5 +511,41 @@
   "source": "Phys.org",
   "lang": "en",
   "date": "2026-12-01"
+ },
+ {
+  "field": "physics",
+  "title": "Dark matter could have its own periodic table",
+  "summary": "Dark matter is thought to make up around 85% of all the matter in the universe, but its true nature still eludes astronomers after decades of searching. One possible answer comes from the \"Mirror Twin Higgs\" model. Originally suggested to explain why the…",
+  "url": "https://phys.org/news/2026-11-dark-periodic-table.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-01"
+ },
+ {
+  "field": "tech",
+  "title": "Raising the stakes for enterprise networks with AI modernization",
+  "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an…",
+  "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "date": "2026-12-01"
+ },
+ {
+  "field": "tech",
+  "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+  "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers…",
+  "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "date": "2026-12-01"
+ },
+ {
+  "field": "space",
+  "title": "German startup Isar Aerospace to build heavy-lift rockets",
+  "summary": "German startup Isar Aerospace said Monday it is developing a reusable heavy-lift launch vehicle with a capacity of up to 50 tonnes, as the Munich-based space company seeks to compete with established rivals such as Elon Musk's SpaceX.",
+  "url": "https://phys.org/news/2026-12-german-startup-isar-aerospace-heavy.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-01"
  }
 ]
