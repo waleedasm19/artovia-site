@@ -1,0 +1,15 @@
+{
+  "_how": "لإضافة خدمة: أضف عنصرًا في items ثم شغّل python3 tools/build.py. الحقول: id, name, desc, logo (اختياري), kicker (اختياري), url, cta, external (true لرابط خارجي يُفتح في نافذة جديدة), coming (true لإظهار شارة «قريبًا» بلا زر).",
+  "items": [
+    {
+      "id": "digital",
+      "name": "إرتوفيا للحلول الرقمية",
+      "kicker": "من عائلة إرتوفيا",
+      "desc": "متاجر سلة وزد، مواقع وأنظمة، أتمتة وشات بوت، وتصميم هويات… حلول رقمية متكاملة لنمو مشروعك.",
+      "logo": "assets/img/artovia-digital-badge.svg",
+      "url": "https://arto-via.org",
+      "cta": "تعرّف عليها",
+      "external": true
+    }
+  ]
+}
