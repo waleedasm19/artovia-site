@@ -275,7 +275,7 @@
 .front-rights .band { background: var(--bg-2); }
 .front-rights .tri-strip { display: none; }
 
-@media (max-width: 1180px) {
+@media (max-width: 1280px) {
   .site-header .nav-links,
   :root[data-theme="dark"] .site-header .nav-links {
     visibility: hidden;

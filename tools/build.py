@@ -3,12 +3,12 @@
 كل قالب يبدأ بسطر تعليق JSON:  <!--{"title":"...","desc":"...","nav":"library","scripts":["library.js"]}-->
 التشغيل: python3 tools/build.py   (يكتب الصفحات في جذر الموقع)
 """
-import json, os, re, glob, hashlib
+import json, os, re, glob, hashlib, html
 APP_STARTUP = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "app", "startup-images.json"), encoding="utf-8"))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "مؤسسة إرتوفيا الخيرية"
 NAV = [("index", "الرئيسية", "./"), ("library", "المكتبة", "library.html"), ("magazine", "مجلة المدار", "magazine.html"),
-       ("rawaq", "الرواق", "rawaq.html"), ("news", "الأخبار العلمية", "news.html"), ("maalouma", "معلومة وصورة", "maalouma.html"), ("world", "مقالات عالمية", "world.html"), ("writers", "الكتّاب", "writers.html"), ("knowledge", "معلومات عامة", "knowledge.html"), ("about", "عن المؤسسة", "about.html")]
+       ("rawaq", "الرواق", "rawaq.html"), ("news", "الأخبار العلمية", "news.html"), ("maalouma", "معلومة وصورة", "maalouma.html"), ("world", "مقالات عالمية", "world.html"), ("writers", "الكتّاب", "writers.html"), ("knowledge", "معلومات عامة", "knowledge.html"), ("about", "عن المؤسسة", "about.html"), ("services", "خدماتنا", "services.html")]
 
 ICONS = {
  "moon": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>',
@@ -21,23 +21,40 @@ ICONS = {
  "pause": '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>',
 }
 
-FAMILY_URL = "https://arto-via.org"
-FAMILY_NAME = "إرتوفيا للحلول الرقمية"
-FAMILY_DESC = "متاجر سلة وزد، مواقع وأنظمة، أتمتة وشات بوت، وتصميم هويات… حلول رقمية متكاملة لنمو مشروعك."
-FAMILY_BADGE = "assets/img/artovia-digital-badge.svg"
-FAMILY_CARD = f'''<aside class="family-card" aria-label="من عائلة إرتوفيا">
- <img src="{FAMILY_BADGE}" alt="" width="64" height="64">
- <div class="family-copy">
-  <span class="family-kicker">من عائلة إرتوفيا</span>
-  <strong>{FAMILY_NAME}</strong>
-  <p>{FAMILY_DESC}</p>
- </div>
- <a class="btn btn-ghost" href="{FAMILY_URL}" target="_blank" rel="noopener">تعرّف عليها</a>
-</aside>'''
+SERVICES_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></svg>'
+
+def services_grid():
+    """يبني شبكة البطاقات من data/services.json (انظر حقل _how في الملف)."""
+    data = json.load(open(os.path.join(ROOT, "data", "services.json"), encoding="utf-8"))
+    cards = []
+    for it in data.get("items", []):
+        name = html.escape(it.get("name") or "")
+        desc = html.escape(it.get("desc") or "")
+        kicker = html.escape(it.get("kicker") or "")
+        logo = it.get("logo") or ""
+        url = it.get("url") or ""
+        cta = html.escape(it.get("cta") or "تعرّف عليها")
+        img = f'<img src="{html.escape(logo)}" alt="" width="72" height="72">' if logo else ""
+        kick = f'<span class="service-kicker">{kicker}</span>' if kicker else ""
+        if it.get("coming") or not url:
+            action = '<span class="chip">قريبًا</span>'
+        else:
+            ext = ' target="_blank" rel="noopener"' if it.get("external") else ""
+            action = f'<a class="btn btn-ghost" href="{html.escape(url)}"{ext}>{cta}</a>'
+        cards.append(f'<article class="service-card reveal">{img}<div class="service-copy">{kick}<h2>{name}</h2><p>{desc}</p></div>{action}</article>')
+    if not cards:
+        return '<p class="empty">لا توجد خدمات معروضة حاليًا.</p>'
+    return '<div class="services-grid">' + "".join(cards) + "</div>"
 
 def header(nav):
-    links = "".join(f'<li><a href="{h}"{" aria-current=\"page\"" if k == nav else ""}>{t}</a></li>' for k, t, h in NAV)
-    links += f'<li class="nav-family"><a href="{FAMILY_URL}" target="_blank" rel="noopener" aria-label="{FAMILY_NAME}، تُفتح في نافذة جديدة">{FAMILY_NAME}</a></li>'
+    parts = []
+    for k, title, href in NAV:
+        cur = ' aria-current="page"' if k == nav else ""
+        if k == "services":
+            parts.append(f'<li class="nav-services"><a href="{href}"{cur}>{SERVICES_ICON}<span>{title}</span></a></li>')
+        else:
+            parts.append(f'<li><a href="{href}"{cur}>{title}</a></li>')
+    links = "".join(parts)
     return f'''<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 <div class="nebula" aria-hidden="true"></div><canvas id="stars" aria-hidden="true"></canvas>
 <header class="site-header"><div class="wrap nav">
@@ -67,11 +84,10 @@ FOOTER = f'''<footer class="site-footer"><div class="wrap">
   <div class="foot-brand"><a class="brand" href="./"><img src="assets/img/emblem-sm.png?v=2" alt="" width="46" height="46"><span><b>{SITE}</b><small>ACF · Artovia Charitable Foundation</small></span></a>
    <p>منصة عربية للعلم والمعرفة: نؤلّف الكتب العلمية ونترجمها ونراجعها، وننشرها مجانًا لكل قارئ.</p>
    <span class="free-seal">إصدار خيري مجاني، لا يُباع ولا يُشترى</span></div>
-  <div><h4>المنصة</h4><ul><li><a href="library.html">المكتبة</a></li><li><a href="magazine.html">مجلة المدار</a></li><li><a href="rawaq.html">الرواق</a></li><li><a href="news.html">الأخبار العلمية</a></li><li><a href="maalouma.html">معلومة وصورة</a></li><li><a href="world.html">مقالات عالمية</a></li><li><a href="writers.html">الكتّاب</a></li><li><a href="knowledge.html">معلومات عامة</a></li><li><a href="app.html">تطبيق إرتوفيا</a></li><li><a href="sources.html">مصادرنا وشكرنا</a></li><li><a href="account.html">حسابي</a></li><li><a href="settings.html">الإعدادات</a></li></ul></div>
+  <div><h4>المنصة</h4><ul><li><a href="library.html">المكتبة</a></li><li><a href="magazine.html">مجلة المدار</a></li><li><a href="rawaq.html">الرواق</a></li><li><a href="news.html">الأخبار العلمية</a></li><li><a href="maalouma.html">معلومة وصورة</a></li><li><a href="world.html">مقالات عالمية</a></li><li><a href="writers.html">الكتّاب</a></li><li><a href="knowledge.html">معلومات عامة</a></li><li><a href="services.html">خدماتنا</a></li><li><a href="app.html">تطبيق إرتوفيا</a></li><li><a href="sources.html">مصادرنا وشكرنا</a></li><li><a href="account.html">حسابي</a></li><li><a href="settings.html">الإعدادات</a></li></ul></div>
   <div><h4>الحقوق</h4><ul><li><a href="rights.html">حقوق النشر والترخيص</a></li><li><a href="terms.html">شروط الاستخدام</a></li><li><a href="privacy.html">سياسة الخصوصية</a></li></ul></div>
   <div><h4>تواصل معنا</h4><ul><li><a href="mailto:artoviacentr@gmail.com" class="mail-link">{ICONS["mail"]}<span class="en">artoviacentr@gmail.com</span></a></li><li><a href="contact.html">صفحة التواصل</a></li><li><a href="about.html">عن المؤسسة</a></li><li class="insta" hidden><a href="#" target="_blank" rel="noopener">إنستغرام</a></li></ul></div>
  </div>
- {FAMILY_CARD}
  <div class="foot-bottom"><span>© <span class="yr">٢٠٢٦</span> {SITE} (ACF). جميع الحقوق محفوظة وفق <a href="rights.html" style="text-decoration:underline">شروط الترخيص</a>.</span><span>خامات الكواكب: <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener" class="en" style="text-decoration:underline">Solar System Scope</a> (CC BY 4.0)، وصور الكويكبات والنيازك: NASA وJAXA وNOIRLab · صُنع بعناية للقارئ العربي</span></div>
 </div></footer>'''
 
@@ -133,7 +149,7 @@ def build():
             f'<script type="module" src="assets/js/{s}"></script>' if s.endswith(".mjs") or s == "hero.js" else js(s)
             for s in meta.get("scripts", []) if s != "stories.js")
         if name == "index.html": body = hero_picture(body)
-        body = body.replace("<!--FAMILY_CARD-->", FAMILY_CARD)
+        body = body.replace("<!--SERVICES_GRID-->", services_grid() if name == "services.html" else "")
         html = f'''<!doctype html>
 <html lang="ar" dir="rtl" data-theme="dark">
 <head>
