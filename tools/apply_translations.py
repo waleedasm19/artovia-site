@@ -16,7 +16,9 @@ for q in queue:
     if not t or not AR.search(t.get("title", "")): continue
     news["items"].append({**{k: q[k] for k in ("field", "url", "source", "date")}, "title": t["title"].strip().translate(AD),
                           "summary": t.get("summary", "").strip().translate(AD), "orig": q["title"], "lang": "ar"}); moved += 1
-news["items"] = sorted(news["items"], key=lambda i: i.get("date", ""), reverse=True)[:240]
+arts = [i for i in news["items"] if i.get("slug")]  # المقالات المحرَّرة لا تدخل في حدّ ٢٤٠
+auto = sorted([i for i in news["items"] if not i.get("slug")], key=lambda i: i.get("date", ""), reverse=True)[:240]
+news["items"] = sorted(arts + auto, key=lambda i: i.get("date", ""), reverse=True)
 json.dump(news, open(N, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 json.dump(keep, open(Q, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("moved", moved, "left", len(keep))

@@ -126,10 +126,12 @@ def main():
     blocked = re.compile(r"\b(?:" + "|".join(re.escape(w) for w in CFG.get("blocked_words", [])) + r")\b" if CFG.get("blocked_words") else "$^", re.I)
     feeds_urls = {f["source"] for f in CFG["feeds"]} | {"Bloomberg"}
     # تنظيف: لا نُبقي إلا ما تُرجم إلى العربية، ومن مصادر علمية حالية، وخاليًا من السياسة والحروب
-    old["items"] = [i for i in old["items"] if i.get("lang", "ar") == "ar" and AR.search(i["title"]) and i.get("source") in feeds_urls
+    # المقالات المحرَّرة يدويًّا (لها slug وملف في data/articles) تُحفظ كما هي: لا تُصفّى بالمصدر ولا تدخل في حدّ keep
+    articles = [i for i in old["items"] if i.get("slug")]
+    old["items"] = [i for i in old["items"] if not i.get("slug") and i.get("lang", "ar") == "ar" and AR.search(i["title"]) and i.get("source") in feeds_urls
                     and not blocked.search(i["title"] + " " + i.get("summary", "") + " " + i.get("orig", ""))]
     queue = json.load(open(QUEUE, encoding="utf-8")) if os.path.exists(QUEUE) else []
-    seen = {i["url"] for i in old["items"]} | {i["url"] for i in queue}
+    seen = {i["url"] for i in old["items"] + articles} | {i["url"] for i in queue}
     fresh, errors = [], []
     for f in CFG["feeds"]:
         try:
@@ -162,7 +164,9 @@ def main():
              if datetime.strptime(q["date"], "%Y-%m-%d").date().toordinal() >= cutoff][-80:]
     json.dump(queue, open(QUEUE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     fresh = [i for i in fresh if i["lang"] == "ar"]
-    items = sorted(fresh + old["items"], key=lambda i: i.get("date", ""), reverse=True)[: CFG.get("keep", 240)]
+    auto = sorted(fresh + old["items"], key=lambda i: i.get("date", ""), reverse=True)[: CFG.get("keep", 240)]
+    articles = sorted(articles, key=lambda i: i.get("date", ""), reverse=True)[: CFG.get("keep_articles", 600)]
+    items = sorted(articles + auto, key=lambda i: i.get("date", ""), reverse=True)
     json.dump({"updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "items": items},
               open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"new: {len(fresh)}  total: {len(items)}")
