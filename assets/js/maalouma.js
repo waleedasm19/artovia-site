@@ -47,7 +47,7 @@
     }).join("");
     return `<article class="maalouma-card" style="--c:${esc(field.color || "#FFC530")}">
       <button type="button" class="maalouma-open" data-date="${esc(item.date)}" data-index="${index}" aria-label="${esc(item.title || "منشور")}${video ? "، مقطع" : ""}">
-        <span class="maalouma-cover">${image ? `<img src="${esc(image)}" alt="" loading="lazy" decoding="async">` : ""}${video ? `<span class="maalouma-play">${PLAY}</span>` : ""}</span>
+        <span class="maalouma-cover">${image ? ACF.thumbImg(image, 'alt="" loading="lazy" decoding="async" width="1080" height="1920"') : ""}${video ? `<span class="maalouma-play">${PLAY}</span>` : ""}</span>
         <span class="maalouma-body">
           ${field.name ? `<span class="chip">${esc(field.name)}</span>` : ""}
           <h3>${esc(item.title || "")}</h3>

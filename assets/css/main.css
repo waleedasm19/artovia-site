@@ -133,7 +133,7 @@ p{margin:0 0 1em}
 /* ---------- hero ---------- */
 .hero{position:relative;min-height:calc(100vh - 114px);min-height:calc(100svh - 114px);display:flex;align-items:center;overflow:hidden;isolation:isolate}
 #globe{position:absolute;inset:0;z-index:-1;width:100%;height:100%}
-.hero-fallback{position:absolute;z-index:-1;width:min(70vh,52vw);aspect-ratio:1;inset-inline-start:2%;top:50%;transform:translateY(-50%);border-radius:50%;background:url("../img/solar/earth_daymap.jpg") center/cover;box-shadow:inset -40px -10px 80px #000,0 0 80px rgba(74,100,176,.4)}
+.hero-fallback{position:absolute;z-index:-1;width:min(70vh,52vw);aspect-ratio:1;inset-inline-start:2%;top:50%;transform:translateY(-50%);border-radius:50%;background:url("../img/solar/earth-orb.jpg") center/cover;box-shadow:inset -40px -10px 80px #000,0 0 80px rgba(74,100,176,.4)}
 .hero-inner{position:relative;width:100%;padding-block:64px}
 .hero-copy{max-width:560px}
 .eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:.78rem;letter-spacing:.3em;color:var(--ink-2);text-transform:uppercase;font-weight:600;margin-bottom:18px}
@@ -269,7 +269,7 @@ p{margin:0 0 1em}
 .page-hero p{color:var(--ink-2);max-width:640px;font-size:1.05rem}
 .crumbs{font-size:.8rem;color:var(--ink-3);margin-bottom:16px;display:flex;gap:8px}
 .crumbs a:hover{color:var(--accent)}
-.page-hero .orb{position:absolute;inset-inline-start:-80px;top:-60px;width:min(42vw,480px);aspect-ratio:1;border-radius:50%;background:url("../img/solar/earth_daymap.jpg") 30% center/cover;opacity:.55;box-shadow:inset 60px 20px 90px #04060c,0 0 80px rgba(74,100,176,.35);z-index:-1;animation:orb 120s linear infinite}
+.page-hero .orb{position:absolute;inset-inline-start:-80px;top:-60px;width:min(42vw,480px);aspect-ratio:1;border-radius:50%;background:url("../img/solar/earth-orb.jpg") 30% center/cover;opacity:.55;box-shadow:inset 60px 20px 90px #04060c,0 0 80px rgba(74,100,176,.35);z-index:-1;animation:orb 120s linear infinite}
 :root[data-theme="light"] .page-hero .orb{opacity:.25}
 @keyframes orb{to{background-position:330% center}}
 @media (max-width:760px){.page-hero .orb{opacity:.28}}

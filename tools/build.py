@@ -42,7 +42,7 @@ def header(nav):
  <div class="ticker-viewport"><div class="ticker-track"><span class="ticker-item">جارٍ تحميل آخر الأخبار…</span></div></div>
  <button class="ticker-pause" type="button" aria-label="إيقاف الشريط">{ICONS["pause"]}</button>
 </div>
-<section class="qbar" aria-roledescription="شريط اقتباسات" aria-label="اقتباس اليوم من مقالات المنصة" hidden>
+<section class="qbar" aria-roledescription="شريط اقتباسات" aria-label="اقتباس اليوم من مقالات المنصة">
  <div class="qbar-label"><span>اقتباس اليوم</span><small class="qbar-count" aria-hidden="true"></small></div>
  <div class="qbar-stage" aria-live="polite"></div>
 </section>'''
@@ -63,11 +63,30 @@ STARTUP = "".join(f'<link rel="apple-touch-startup-image" media="{i["media"]}" h
 # وضع التطبيق: حين يُفتح من الشاشة الرئيسية تظهر شاشة البداية مرة واحدة في كل جلسة، ويظهر الشريط السفلي.
 APP_MODE = ('try{var d=document.documentElement,q=sessionStorage;if(matchMedia("(display-mode: standalone)").matches||navigator.standalone||/[?&]source=app/.test(location.search))q.setItem("acf-app","1");'
             'if(q.getItem("acf-app")){d.classList.add("app-mode");if(q.getItem("acf-splash"))d.classList.add("splash-seen");else q.setItem("acf-splash","1")}}catch(e){}')
-SPLASH = '''<div id="app-splash" aria-hidden="true"><div class="app-splash-ring"></div><img src="assets/app/emblem-splash.png" alt="" width="180" height="180">
+SPLASH = '''<div id="app-splash" aria-hidden="true"><div class="app-splash-ring"></div><img src="assets/app/emblem-splash-sm.webp" alt="" width="180" height="180" loading="lazy">
 <b>إرتوفيا الخيرية</b><i></i><small>المعرفة حقٌّ للجميع</small></div>'''
 
 DOMAIN = "https://artovia.center/"
 PARAM_PAGES = {"article.html", "book.html", "essay.html", "field.html", "reader.html"}
+
+def ver(rel):
+    """بصمة قصيرة لمحتوى الملف تُلحق بالرابط (?v=) فيُخزَّن طويلًا ويتجدد فور تغيّره."""
+    return hashlib.md5(open(os.path.join(ROOT, rel), "rb").read()).hexdigest()[:8]
+
+def js(name, kind="defer"):
+    rel = name if name.startswith("assets/") else f"assets/js/{name}"
+    return f'<script {kind} src="{rel}?v={ver(rel)}"></script>'
+
+def hero_picture(body):
+    """الرئيسية: الشريحة الأولى من data/hero-slides.json تُكتب في الصفحة نفسها فيبدأ تنزيلها فورًا (أسرع LCP)،
+    ثم يستلم hero-slides.js العرض بالصورة نفسها من الذاكرة."""
+    try: first = json.load(open(os.path.join(ROOT, "data", "hero-slides.json"), encoding="utf-8"))["slides"][0]
+    except Exception: return body
+    big, small, pos = first.get("img"), first.get("small") or first.get("img"), first.get("pos") or "50% 50%"
+    if not big: return body
+    pic = (f'<picture><source media="(max-width: 760px)" srcset="{small}">'
+           f'<img class="front-hero-image" src="{big}" alt="" fetchpriority="high" decoding="async" style="object-position:{pos}"></picture>')
+    return re.sub(r'<img class="front-hero-image"[^>]*>', lambda m: pic, body, count=1)
 
 def css_link(name):
     if not re.fullmatch(r"[\w.-]+\.css", name or ""):
@@ -90,14 +109,14 @@ def build():
         extra_css = "".join(css_link(s) + "\n" for s in styles)
         if not meta.get("bare"):
             extra_css += css_link("stories.css") + "\n"
-        scripts = ('<script src="assets/vendor/supabase.js" defer></script><script src="assets/js/config.js" defer></script>'
-                   '<script src="assets/js/auth.js" defer></script><script src="assets/js/site.js" defer></script>'
-                   '<script src="assets/js/editorial-interactions.js" defer></script><script src="assets/js/app-shell.js" defer></script><script src="assets/js/quotes.js" defer></script>')
+        scripts = "".join(js(s) for s in ("assets/vendor/supabase.js", "config.js", "auth.js", "site.js",
+                                           "editorial-interactions.js", "app-shell.js", "quotes.js"))
         if not meta.get("bare"):
-            scripts += '<script defer src="assets/js/stories.js"></script>'
+            scripts += js("stories.js")
         scripts += "".join(
-            f'<script {"type=\"module\"" if s.endswith(".mjs") or s == "hero.js" else "defer"} src="assets/js/{s}"></script>'
+            f'<script type="module" src="assets/js/{s}"></script>' if s.endswith(".mjs") or s == "hero.js" else js(s)
             for s in meta.get("scripts", []) if s != "stories.js")
+        if name == "index.html": body = hero_picture(body)
         html = f'''<!doctype html>
 <html lang="ar" dir="rtl" data-theme="dark">
 <head>
@@ -114,11 +133,12 @@ def build():
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="إرتوفيا"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 {STARTUP}
+{"" if name == "index.html" or 'class="page-hero' not in body else '<link rel="preload" href="assets/img/artovia-orbit.webp" as="image" fetchpriority="high">'}
 <link rel="preload" href="assets/fonts/Amiri-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/IBMPlexSansArabic-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/main.css?v={CSSV}">
 <link rel="stylesheet" href="assets/css/editorial.css?v={EDITORIALV}">
-{extra_css}<script>try{{var s=JSON.parse(localStorage.getItem("acf-settings")||"{{}}");if(s.theme)document.documentElement.dataset.theme=s.theme;if(s.fontsize)document.documentElement.dataset.fontsize=s.fontsize}}catch(e){{}}{APP_MODE}</script>
+{extra_css}<script>try{{var s=JSON.parse(localStorage.getItem("acf-settings")||"{{}}");if(s.theme)document.documentElement.dataset.theme=s.theme;if(s.fontsize)document.documentElement.dataset.fontsize=s.fontsize;if(s.quotes===false)document.documentElement.classList.add("no-quotes");if(s.ticker===false)document.documentElement.classList.add("no-ticker")}}catch(e){{}}{APP_MODE}</script>
 {scripts}
 </head>
 <body class="page-{name[:-5]}">
@@ -147,4 +167,9 @@ def build():
     print("built:", " ".join(out))
 
 if __name__ == "__main__":
+    try:
+        import make_thumbs
+        print("thumbs made:", make_thumbs.make())
+    except ImportError as e:
+        print("thumbs skipped (Pillow غير متاح):", e)
     build()

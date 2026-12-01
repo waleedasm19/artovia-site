@@ -6,7 +6,7 @@
   const data = await getJSON("data/showcase.json").catch(() => null); if (!data?.scenes?.length) return;
   const S = data.scenes;
   const slides = host.querySelector(".screen-slides"), txt = host.querySelector(".screen-text");
-  slides.innerHTML = S.map((s, i) => `<figure class="slide" data-i="${i}"><img src="${esc(s.img)}" alt="" loading="${i ? "lazy" : "eager"}" decoding="async"></figure>`).join("");
+  slides.innerHTML = S.map((s, i) => `<figure class="slide" data-i="${i}"><img src="${esc(s.img)}" alt="" loading="lazy" decoding="async"></figure>`).join("");
   const F = [...slides.children];
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches || ["reduce", "off"].includes(document.documentElement.dataset.motion);
   const words = (s) => esc(s).split(/\s+/).map((w, i) => `<span style="--i:${i}">${w}</span>`).join(" ");
