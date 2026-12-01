@@ -1,266 +1,5 @@
 [
  {
-  "field": "physics",
-  "title": "Local measurements reveal global quantum properties in a constant number of experimental runs",
-  "summary": "A quantum device with more qubits is harder to verify. Describing a general quantum state takes an exponential number of parameters, and reconstructing it in full—a procedure known as state tomography—becomes impractical as the system grows. Yet most…",
-  "url": "https://phys.org/news/2026-11-local-reveal-global-quantum-properties.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "physics",
-  "title": "New light-conversion tool could help speed up quantum computing",
-  "summary": "Want to break down some basics in the world of quantum research over dinner? Researchers at the Cockrell School of Engineering have you covered.",
-  "url": "https://phys.org/news/2026-11-conversion-tool-quantum.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "space",
-  "title": "APOD: 2026 November 24 – Galaxies Battle in the NGC 7771 Group",
-  "summary": "APOD Science APOD APOD: 2026 November 24 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-  "url": "https://science.nasa.gov/image-article/apod-2026-november-24-galaxies-battle-in-the-ngc-7771-group/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "space",
-  "title": "Eruption Extends Iwo Jima’s Beach",
-  "summary": "A volcanic eruption just off the southeast shore of the Pacific island has reshaped the coast, but it’s unclear how long the new land will survive.",
-  "url": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "space",
-  "title": "NASA Hubble’s New View of NGC 4394 Raises the Bar",
-  "summary": "The brilliant galaxy NGC 4394 with its distinct galactic bar takes center stage in this Hubble Space Telescope image",
-  "url": "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "space",
-  "title": "Ancient rocks from the Moon’s far side rewrite the Solar System’s violent past",
-  "summary": "Scientists studying ancient rocks from the Moon’s far side have uncovered surprising evidence that challenges decades of thinking about the Solar System’s violent past. Instead of a single catastrophic bombardment, asteroid impacts appear to have declined…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261121221136.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "physics",
-  "title": "A simple metal is hiding a strange new form of magnetism",
-  "summary": "Scientists have discovered a strange form of magnetism in an ordinary-looking metal that has no overall magnetization yet profoundly changes how electrons behave. The breakthrough offers a promising new path toward understanding exotic quantum materials and…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261123005341.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "physics",
-  "title": "Ultracold atoms reveal first direct view of bound-pair motion in a fracton system",
-  "summary": "Particles can generally move between neighboring sites in a crystal, a solid in which atoms are arranged in a regular, repeating pattern, or an optical lattice, an arrangement of laser-based traps that confines atoms. A strong potential gradient (i.e., a…",
-  "url": "https://phys.org/news/2026-11-ultracold-atoms-reveal-view-bound.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "health",
-  "title": "Scientists discover a new type of depression that common antidepressants struggle to treat",
-  "summary": "Researchers have discovered a new subtype of depression that may affect nearly one in four people with severe, recurrent, or persistent depression. Known as \"circadian depression,\" it is linked to the body's internal clock and is associated with night owl…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261123005352.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "health",
-  "title": "Cannabis users develop psychosis years earlier, and the gap grows with age",
-  "summary": "A major analysis of 149 studies found that cannabis users develop psychosis an average of 2.5 years earlier than non-users, with the difference growing to more than six years among adults 30 and older. Researchers warn that cannabis-related psychiatric risks…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261123005346.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "earth",
-  "title": "Earth's next ice age may have already begun. Global warming stopped it",
-  "summary": "Scientists have uncovered surprising evidence that Earth’s next ice age may have already begun, only to be stopped by global warming. By studying ancient plants preserved beneath the Barnes Ice Cap in the Canadian Arctic, researchers discovered that the…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261123005350.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "earth",
-  "title": "Earth’s ancient oceans may have fooled scientists about its oxygen history",
-  "summary": "Earth’s journey from an oxygen-starved world to a planet capable of supporting complex life may have unfolded very differently than scientists once believed. A new analysis suggests that oxygen accumulated in the atmosphere in three major stages, with the…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261122060340.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "tech",
-  "title": "Data centers are getting their own natural gas power plants",
-  "summary": "One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid—a wait that could last as long as a decade. Some developers aren’t willing to wait and are instead opting to build their own off-grid, or…",
-  "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
-  "source": "MIT Technology Review",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "tech",
-  "title": "IBM quantum computer solves problem classical computers can’t in just 15 minutes",
-  "summary": "IBM and University of Chicago researchers have demonstrated that a quantum computer can complete an extraordinarily complex calculation in just 15 minutes, beyond the practical reach of leading classical computing methods. A novel error-detection technique…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "tech",
-  "title": "Strange new materials can crawl, walk, and dig like living creatures",
-  "summary": "Scientists have developed remarkable materials that can crawl, walk, and dig using their own internal energy, potentially paving the way for a new generation of autonomous soft robots. They also discovered that making individual components more active can…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261121221137.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "biology",
-  "title": "2,200-year-old Roman shipwreck reveals an ingenious waterproofing trick",
-  "summary": "A 2,200-year-old Roman shipwreck has revealed sophisticated waterproofing techniques involving pine tar and beeswax. Microscopic pollen grains trapped in the ancient coatings are now helping scientists reconstruct where the vessel may have traveled and…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261123232342.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "tech",
-  "title": "Raising the stakes for enterprise networks with AI modernization",
-  "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an…",
-  "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-  "source": "MIT Technology Review",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "space",
-  "title": "Four radiation belts surrounded Earth for weeks after 2024 solar superstorm",
-  "summary": "Within Earth's magnetic field, energetic particles are trapped in two doughnut-shaped regions known as the Van Allen radiation belts—usually separated by a gap where particles are especially sparse. This structure can be dramatically rearranged during solar…",
-  "url": "https://phys.org/news/2026-11-belts-earth-weeks-solar-superstorm.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "physics",
-  "title": "New theoretical model allows for sustained entanglement between diamond qubits at greater separations",
-  "summary": "In a new study accepted in the journal Physical Review B, a team of physicists from the University of Delaware may have found a way to overcome limitations in maintaining the entanglement of diamond qubits. The model involves driving the qubits away from…",
-  "url": "https://phys.org/news/2026-11-theoretical-sustained-entanglement-diamond-qubits.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "space",
-  "title": "NASA+ Content Coming to Big Screen at Greenbelt, Maryland Cinema",
-  "summary": "NASA announced Monday that NASA+ content has found its first theatrical home at The Greenbelt Cinema in Greenbelt, Maryland, expanding the agency’s reach across major viewing platforms and bringing space even closer to home. “The National Aeronautics and…",
-  "url": "https://www.nasa.gov/nasa/nasa-content-coming-to-big-screen-at-greenbelt-maryland-cinema/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "space",
-  "title": "Teams Lock in Mission Architecture for NASA’s SR-1 Freedom",
-  "summary": "NASA completed a major review for Space Reactor-1 (SR-1) Freedom and locked in key elements of the spacecraft, which is targeted to launch in 2028 and demonstrate nuclear electric propulsion in deep space for the first time. Experts from across the agency,…",
-  "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "space",
-  "title": "Amateur Astronomer? Be a Kilonova Catcher!",
-  "summary": "Neutron stars are the ultra-dense, city-sized leftovers of dead stars. When they collide, they can release a brief flash of light called a kilonova. These immensely powerful events forge much of the universe’s gold, platinum and other heavy elements. Since a…",
-  "url": "https://science.nasa.gov/get-involved/citizen-science/amateur-astronomer-be-a-kilonova-catcher/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "space",
-  "title": "NASA’s Northrop Grumman CRS-25 Mission Overview",
-  "summary": "NASA’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25, will deliver about 11,000 pounds of science and supplies to the International Space Station. The mission will be the third flight of the company’s Cygnus XL, the…",
-  "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "physics",
-  "title": "Quantum blueprint maps a practical path to testing unusual entanglement",
-  "summary": "Adrian Del Maestro knows how to engineer a quantum fingerprint. Rick Mukherjee has a gift for tuning atoms. Their combined expertise has taken a theory sketched out on paper and created a pathway for real experiments. The results, published in the journal…",
-  "url": "https://phys.org/news/2026-11-quantum-blueprint-path-unusual-entanglement.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "physics",
-  "title": "Copper aluminum oxide could make light-controlling components for smart glasses 120 times thinner",
-  "summary": "Could augmented reality (AR) glasses become as thin and lightweight as everyday eyeglasses? Researchers at the Korea Advanced Institute of Science and Technology (KAIST) and their collaborators have identified a material that could reduce the thickness of…",
-  "url": "https://phys.org/news/2026-11-copper-aluminum-oxide-components-smart.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "space",
-  "title": "Why mega-constellations have a hidden space junk blind spot",
-  "summary": "We are consistently launching more and more stuff into space. As of now, space agencies track more than 30,000 objects larger than a softball, with an expected 1 million more bullet-sized pieces of debris orbiting Earth that are too small to spot from the…",
-  "url": "https://phys.org/news/2026-11-mega-constellations-hidden-space-junk.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "space",
-  "title": "The two ways rings are carved around a newborn star",
-  "summary": "How are planets formed in a solar system? While the question is simple, the answer is not so straightforward. Astrophysicists have long peeked into the sky, observing early stars and planets to find the answer. A common pattern observed in early stars is…",
-  "url": "https://phys.org/news/2026-11-ways-newborn-star.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "space",
-  "title": "Flexible simulations model how dark matter collisions may leave their fingerprints on the universe",
-  "summary": "We cannot see or measure dark matter directly. Yet scientists are convinced that it exists and that it accounts for around 85% of all matter in the universe, including the matter that everything here on Earth is made of, from earthworms and mountains to…",
-  "url": "https://phys.org/news/2026-11-flexible-simulations-dark-collisions-fingerprints.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
-  "field": "space",
-  "title": "Vaporized rock reveals titanium oxide around massive young star for first time",
-  "summary": "Scientists have observed titanium oxide in gas form around a massive, young star for the first time. The finding identifies the first region in which scientists have been able to determine the composition of solid materials outside of our solar system without…",
-  "url": "https://phys.org/news/2026-11-vaporized-reveals-titanium-oxide-massive.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-24"
- },
- {
   "field": "space",
   "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
   "summary": "How NASA works with small businesses is evolving, and as a result, the agency is strengthening the domestic aerospace industrial base to support future exploration missions through its recently renamed Small Business Supplier Development Program. As part of…",
@@ -679,6 +418,78 @@
   "title": "The squishy physics behind sticky notes",
   "summary": "Tim Atherton thinks sticky notes are a masterpiece of design and engineering. Consider the challenges they overcome: They adhere to all kinds of surfaces, stay put for long periods and don't leave marks when removed. These feats can be attributed to the…",
   "url": "https://phys.org/news/2026-11-squishy-physics-sticky.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-11-30"
+ },
+ {
+  "field": "physics",
+  "title": "Flashing hologram demonstrates a new type of optical meta-atom",
+  "summary": "Researchers have demonstrated a new type of optical meta-atom for visible light that can be switched on and off electrically. The technology was demonstrated with a hologram of a flashing star. According to the Linköping University researchers behind the…",
+  "url": "https://phys.org/news/2026-11-hologram-optical-meta-atom.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-11-30"
+ },
+ {
+  "field": "physics",
+  "title": "Modeling raindrops of all sizes—a quantum computing approach",
+  "summary": "Kazumasa Ueno and Hiroaki Miura from the University of Tokyo have developed a quantum computing approach to modeling rain droplet formation that achieves the same level of accuracy as conventional classical methods with lower computational costs. This…",
+  "url": "https://phys.org/news/2026-11-raindrops-sizes-quantum-approach.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-11-30"
+ },
+ {
+  "field": "physics",
+  "title": "No smooth fluid with one pressure holds open the classic wormhole in the simplest gravity coupling curvature to matter",
+  "summary": "Can a wormhole be held open by the simplest kind of matter, a fluid with the same pressure in every direction, if gravity is modified? My colleague Davide Batic, our doctoral student Mark Essa Sukaiti and I tested this in the simplest theory in which…",
+  "url": "https://phys.org/news/2026-11-smooth-fluid-pressure-classic-wormhole.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-11-30"
+ },
+ {
+  "field": "physics",
+  "title": "One microcomb does the work of two in picometer-precision distance measurements",
+  "summary": "Dissipative Kerr solitons in optical microresonators have revolutionized frequency comb technology, enabling chip-scale integration of spectrometers, optical frequency synthesizers, optical clocks and lidar systems. However, integrated solitons have…",
+  "url": "https://phys.org/news/2026-11-microcomb-picometer-precision-distance.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-11-30"
+ },
+ {
+  "field": "biology",
+  "title": "Ancient skulls challenge decades of thinking about human evolution",
+  "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have…",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-01"
+ },
+ {
+  "field": "tech",
+  "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+  "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals,…",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-01"
+ },
+ {
+  "field": "space",
+  "title": "A new legal framework for planet Earth",
+  "summary": "Why does the moon have legal protections that Earth lacks? Dr. Justin Sobion explores the surprising gap in international law and makes the case for a new model of Earth trusteeship to protect the planet for future generations.",
+  "url": "https://phys.org/news/2026-11-legal-framework-planet-earth.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-11-30"
+ },
+ {
+  "field": "space",
+  "title": "Six months in orbit will test whether wood can replace aluminum in satellites",
+  "summary": "Can wood replace aluminium in satellites and thereby help protect the atmosphere? To answer this question, four samples of densified wood were sent to the International Space Station (ISS) over the weekend. They will spend half a year there, braving the…",
+  "url": "https://phys.org/news/2026-11-months-orbit-wood-aluminum-satellites.html",
   "source": "Phys.org",
   "lang": "en",
   "date": "2026-11-30"
