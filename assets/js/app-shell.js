@@ -58,6 +58,7 @@
   const icon = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   const items = [
     ["index.html", "./", "الرئيسية", icon('<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/>')],
+    ["maalouma.html", "maalouma.html", "معلومة", icon('<rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="m21 16-5.5-5.5L8 18"/>')],
     ["library.html", "library.html", "المكتبة", icon('<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 7h6"/>')],
     ["news.html", "news.html", "الأخبار", icon('<path d="M3 12h4l3-8 4 16 3-8h4"/>')],
     ["magazine.html", "magazine.html", "المدار", icon('<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>')],

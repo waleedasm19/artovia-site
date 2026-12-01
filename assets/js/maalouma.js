@@ -94,7 +94,7 @@
       return;
     }
     if (want === todayValue) {
-      note.innerHTML = `<div class="maalouma-banner"><p>منشورات اليوم ما زالت في قصص الصفحة الرئيسية، وتصل إلى الأرشيف بعد منتصف الليل بتوقيت الرياض.</p><a class="btn btn-ghost" href="./">قصص اليوم</a></div>`;
+      note.innerHTML = `<div class="maalouma-banner"><p>منشورات اليوم تظهر في شريط القصص أعلاه، وتدخل الأرشيف بعد منتصف الليل بتوقيت الرياض.</p></div>`;
     }
     if (want && want < todayValue) {
       const day = groups.get(want) || [];
@@ -107,7 +107,7 @@
       return;
     }
     if (!dates.length) {
-      list.innerHTML = empty("الأرشيف بانتظار أول يوم", "تُنشر «معلومة وصورة» كل يوم على الصفحة الرئيسية. بعد منتصف الليل بتوقيت الرياض تنتقل إلى هنا، صورةً أو مقطعًا وشرحًا ومصادره.", "./", "إلى قصص اليوم");
+      list.innerHTML = empty("الأرشيف بانتظار أول يوم", "تُنشر «معلومة وصورة» كل يوم في شريط القصص. بعد منتصف الليل بتوقيت الرياض تنتقل إلى الأرشيف هنا، صورةً أو مقطعًا وشرحًا ومصادره.", "", "");
       return;
     }
     list.innerHTML = daysHtml(dates, fields, want === todayValue ? "" : want);

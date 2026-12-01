@@ -18,6 +18,7 @@
   { "src": "assets/app/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
  ],
  "shortcuts": [
+  { "name": "معلومة وصورة", "url": "maalouma.html?source=app", "icons": [{ "src": "assets/app/icon-192.png", "sizes": "192x192" }] },
   { "name": "المكتبة", "url": "library.html?source=app", "icons": [{ "src": "assets/app/icon-192.png", "sizes": "192x192" }] },
   { "name": "الأخبار العلمية", "url": "news.html?source=app", "icons": [{ "src": "assets/app/icon-192.png", "sizes": "192x192" }] },
   { "name": "مجلة المدار", "url": "magazine.html?source=app", "icons": [{ "src": "assets/app/icon-192.png", "sizes": "192x192" }] }
