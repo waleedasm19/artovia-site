@@ -17,7 +17,7 @@
 <link rel="preload" href="assets/fonts/Amiri-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/IBMPlexSansArabic-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/main.css?v=c811f471">
-<link rel="stylesheet" href="assets/css/editorial.css?v=22d5458d">
+<link rel="stylesheet" href="assets/css/editorial.css?v=c899ab93">
 <link rel="stylesheet" href="assets/css/stories.css?v=e2840249">
 <script>try{var s=JSON.parse(localStorage.getItem("acf-settings")||"{}");if(s.theme)document.documentElement.dataset.theme=s.theme;if(s.fontsize)document.documentElement.dataset.fontsize=s.fontsize}catch(e){}try{var d=document.documentElement,q=sessionStorage;if(matchMedia("(display-mode: standalone)").matches||navigator.standalone||/[?&]source=app/.test(location.search))q.setItem("acf-app","1");if(q.getItem("acf-app")){d.classList.add("app-mode");if(q.getItem("acf-splash"))d.classList.add("splash-seen");else q.setItem("acf-splash","1")}}catch(e){}</script>
 <script src="assets/vendor/supabase.js" defer></script><script src="assets/js/config.js" defer></script><script src="assets/js/auth.js" defer></script><script src="assets/js/site.js" defer></script><script src="assets/js/editorial-interactions.js" defer></script><script src="assets/js/app-shell.js" defer></script><script src="assets/js/quotes.js" defer></script><script defer src="assets/js/stories.js"></script><script defer src="assets/js/maalouma.js"></script>
@@ -46,10 +46,19 @@
  <div class="qbar-stage" aria-live="polite"></div>
 </section>
 <main id="main">
+<section class="stories-bar" id="stories-bar" hidden aria-labelledby="stories-title">
+ <div class="wrap stories-bar-inner">
+  <div class="stories-intro">
+   <span class="kicker">اليوم</span>
+   <h2 id="stories-title">قصص اليوم</h2>
+  </div>
+  <div class="stories-tray" id="stories-tray" role="list" aria-label="قصص اليوم"></div>
+ </div>
+</section>
 <section class="page-hero"><div class="orb" aria-hidden="true"></div><div class="wrap">
  <nav class="crumbs" aria-label="مسار التصفح"><a href="./">الرئيسية</a><span>/</span><span>معلومة وصورة</span></nav>
  <h1 class="reveal">معلومة وصورة</h1>
- <p class="reveal" data-delay="1">كل يوم صورة أو مقطع قصير، وشرح موجز، ومصادره. يظهر اليوم في قصص الصفحة الرئيسية، ثم يستقر هنا بعد منتصف الليل بتوقيت الرياض.</p>
+ <p class="reveal" data-delay="1">كل يوم صورة أو مقطع قصير، وشرح موجز، ومصادره. قصص اليوم في الشريط أعلاه، وما مضى يومه يستقر هنا بعد منتصف الليل بتوقيت الرياض.</p>
 </div></section>
 <section class="section" style="padding-top:0"><div class="wrap">
  <p class="updated" id="maalouma-updated" hidden></p>

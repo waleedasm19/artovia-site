@@ -793,12 +793,13 @@ body.page-book .page-hero .wrap::before { content: "ARTOVIA / LIBRARY"; display:
 
 .app-tabbar { display: none; }
 .app-mode .app-tabbar {
-  position: fixed; z-index: 90; inset: auto 0 0; display: grid; grid-template-columns: repeat(5, 1fr);
-  padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); background: #0c0e11f2; border-top: 1px solid #30343a;
+  position: fixed; z-index: 90; inset: auto 0 0; display: grid; grid-template-columns: repeat(6, 1fr);
+  padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); background: #0c0e11f2; border-top: 1px solid #30343a;
   backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
 }
-.app-tabbar a { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 6px 2px; color: #9fa4ad; font-size: .72rem; font-weight: 700; border-radius: 10px; -webkit-tap-highlight-color: transparent; }
-.app-tabbar a svg { width: 23px; height: 23px; }
+.app-tabbar a { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 6px 1px; color: #9fa4ad; font-size: .66rem; font-weight: 700; border-radius: 10px; -webkit-tap-highlight-color: transparent; }
+.app-tabbar a span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.app-tabbar a svg { width: 22px; height: 22px; }
 .app-tabbar a[aria-current="page"] { color: var(--editorial-yellow); background: #ffd52914; }
 :root[data-theme="light"].app-mode .app-tabbar { background: #fbfaf7f2; border-color: #deddd9; }
 :root[data-theme="light"] .app-tabbar a { color: #5b5e64; }
