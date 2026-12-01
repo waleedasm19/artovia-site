@@ -4,7 +4,7 @@
    - JS/CSS ذات البصمة (?v=): من المحفوظ مباشرة (البصمة تتغير مع كل تعديل). الخطوط والصور: المحفوظة فورًا مع تحديثها في الخلفية.
    - المقاطع: تمر للمتصفح مباشرة (طلبات Range وجزئية 206 لا تُخزَّن، وكان تخزينها يُفشل التشغيل).
    غيّر VERSION عند تغيير قائمة SHELL أو منطق هذا الملف. */
-const VERSION = "artovia-v17";
+const VERSION = "artovia-v18";
 const SHELL = [
   "./", "index.html", "services.html", "library.html", "news.html", "maalouma.html", "magazine.html", "world.html", "account.html", "app.html", "offline.html",
   "reader.html", "field.html", "book.html", "article.html", "assets/js/reader.mjs", "assets/js/field.js", "assets/js/book.js",

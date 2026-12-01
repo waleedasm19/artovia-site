@@ -2,6 +2,246 @@
  "updated": "2026-12-01T12:56:30Z",
  "items": [
   {
+   "field": "health",
+   "title": "«مكابح» المغنيسيوم داخل الخلية: مركّب تجريبي يُبقي الفئران نحيفة رغم غذاء دسم",
+   "summary": "مركّب تجريبي يحدّ من دخول المغنيسيوم إلى الميتوكوندريا، فحمى فئرانًا من زيادة الوزن وتراكم الدهون في الكبد رغم نظام غذائي غني بالدهون والسكر.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "New drug burns fat even on a diet packed with fat and sugar",
+   "slug": "mrs2-magnesium-fat-mice",
+   "cover": "assets/img/news/mrs2-magnesium-fat-mice.jpg"
+  },
+  {
+   "field": "space",
+   "title": "«النجم الزومبي» في بقايا انفجار عام ١١٨١: سلاسل من «اللآلئ» الغازية العملاقة",
+   "summary": "رصد تلسكوب جيميني الشمالي بقايا المستعر الأعظم Pa 30 بأدق تفاصيل حتى الآن، فظهرت خيوطه سلاسل من عقد غازية متشابهة الحجم، تتسع كل منها لمنطقة كواكب مجموعتنا الشمسية نحو عشر مرات.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "A star exploded nearly 850 years ago but somehow survived",
+   "slug": "pa30-supernova-1181-knots",
+   "cover": "assets/img/news/pa30-supernova-1181-knots.jpg"
+  },
+  {
+   "field": "engineering",
+   "title": "رغوة معدنية توقف الرصاص قد تجعل السيارات أكثر أمانًا في الاصطدامات الأمامية",
+   "summary": "محاكاة حاسوبية من جامعة ولاية كارولاينا الشمالية: قضبان أمامية من «الرغوة المعدنية المركّبة» خفّضت شدة اصطدام بسرعة ٥٥ ميلًا في الساعة حتى ٩٤٪ دون زيادة الوزن.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "This bullet-stopping metal foam could make cars dramatically safer",
+   "slug": "metal-foam-car-crash-rails",
+   "cover": "assets/img/news/metal-foam-car-crash-rails.jpg"
+  },
+  {
+   "field": "biology",
+   "title": "دراسة على ٨٧ جمجمة أحفورية: تغيّر الدماغ والوجه في جنس «هومو» كان أبطأ وأكثر تقييدًا مما يُظن",
+   "summary": "قارن باحثان من جامعتي تينيسي وتوبنغن قياسات ثلاثية الأبعاد لجماجم أحفورية بستة نماذج تطورية، فوجدا أن العمليات المحايدة وفترات الثبات الطويلة تفسر التغيرات أفضل من الانتقاء الطبيعي الموجَّه.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Ancient skulls challenge decades of thinking about human evolution",
+   "slug": "homo-skulls-neutral-evolution",
+   "cover": "assets/img/news/homo-skulls-neutral-evolution.jpg"
+  },
+  {
+   "field": "tech",
+   "title": "حاسوب من خلايا دماغية حية: شبكة ثلاثية الأبعاد في برينستون تتعلّم تمييز الأنماط",
+   "summary": "زرع باحثون في جامعة برينستون إلكترونيات دقيقة داخل شبكة من عشرات آلاف الخلايا العصبية الحية، ونجحوا في تدريبها على التمييز بين أنماط من النبضات الكهربائية.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Princeton scientists build a computer with living brain cells that could transform AI",
+   "slug": "living-neurons-3d-computer",
+   "cover": "assets/img/news/living-neurons-3d-computer.jpg"
+  },
+  {
+   "field": "earth",
+   "title": "«محرك» الصفائح التكتونية ربما اشتغل قبل ٢٫٥ مليار سنة: بصمة كيميائية اختفت ولم تعد",
+   "summary": "فحص باحثو جامعة كيرتن آلاف الصخور من أنحاء العالم، فوجدوا بصمة قشرة قديمة عمرها نحو أربعة مليارات سنة تختفي من السجل الجيولوجي بعد ٢٫٥ مليار سنة ولا تظهر بعدها أبدًا.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+   "slug": "tectonics-switch-2-5-billion",
+   "cover": "assets/img/news/tectonics-switch-2-5-billion.jpg"
+  },
+  {
+   "field": "biology",
+   "title": "حمض نووي من بذور شمّام عمرها نحو ألف عام يكشف أصله وطعمه وصلته بالخزف الصيني",
+   "summary": "حلّل باحثون الحمض النووي القديم لبذور شمّام من ميناء صيني يعود إلى عهد أسرة سونغ، فوجدوا أنه لم يكن حلوًا كأصناف اليوم، وأن أسلافه جاءت على الأرجح من جنوب آسيا.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+   "slug": "song-dynasty-melon-dna",
+   "cover": "assets/img/news/song-dynasty-melon-dna.jpg"
+  },
+  {
+   "field": "biology",
+   "title": "«كرة التنين»: عُضيّة لم تُعرف من قبل تؤوي بكتيريا داخل رخويّ يعيش بلا أكسجين تقريبًا",
+   "summary": "اكتشف علماء من جامعة هونغ كونغ للعلوم والتكنولوجيا تركيبًا خلويًّا جديدًا محاطًا بأكثر من ٢٠ غشاءً، يحتضن مئات إلى آلاف البكتيريا داخل رخويّ من أعماق بحر الصين الجنوبي.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+   "slug": "dracosphera-deep-sea-mollusc",
+   "cover": "assets/img/news/dracosphera-deep-sea-mollusc.jpg"
+  },
+  {
+   "field": "health",
+   "title": "«مكابح» جزيئية تمنع الأعصاب المصابة من الالتئام… وتعطيلها حسّن الحركة لدى فئران",
+   "summary": "وجد باحثو ماونت سايناي أن بروتين AHR يدفع الخلايا العصبية المصابة إلى التركيز على مقاومة الإجهاد بدل إعادة بناء محاورها، وأن تثبيطه حسّن الحركة والإحساس لدى فئران مصابة.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Why damaged nerves struggle to heal may come down to a single protein",
+   "slug": "ahr-nerve-regeneration",
+   "cover": "assets/img/news/ahr-nerve-regeneration.jpg"
+  },
+  {
+   "field": "space",
+   "title": "جليد القطب الشمالي للمريخ أنظف كثيرًا مما ظُن: غبار نحو ٣٪ لا ٢٥٪",
+   "summary": "أعاد باحثان من جامعة واشنطن حساب خصائص الجليد المكشوف عند القطب الشمالي للمريخ بطرق مجرّبة على الأرض، فوجدا أنه مرتب «كشطيرة آيس كريم»: طبقات مغبرة بين جليد أنظف وأسمك.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Ice at Mars’ north pole is far cleaner than scientists thought",
+   "slug": "mars-north-polar-ice-cleaner",
+   "cover": "assets/img/news/mars-north-polar-ice-cleaner.jpg"
+  },
+  {
+   "field": "physics",
+   "title": "اندماج الثقوب السوداء قد يخضع لقانون بسيط: الوصول إلى أقصى «إنتروبيا»",
+   "summary": "اقترح فيزيائيون بقيادة جامعة ولاية بنسلفانيا أن الثقب الأسود الناتج عن اندماج ثقبين يستقر عند الحالة التي تبلغ فيها الإنتروبيا ذروتها، وطابقت تنبؤاتهم محاكاة النسبية العددية في حدود بضعة بالمئة.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Black hole collisions may obey a surprisingly simple law of nature",
+   "slug": "black-hole-merger-max-entropy",
+   "cover": "assets/img/news/black-hole-merger-max-entropy.jpg"
+  },
+  {
+   "field": "biology",
+   "title": "الشحرور أحمر الجناحين يضرب الأفاعي دفاعًا عن عشه… إلا الجرسية السامة",
+   "summary": "في تجارب على عشرات الأعشاش في ولاية أوريغون، وجّهت الطيور أكثر من ٨٠ ضربة إلى مجسمات أفعى غير سامة، وضربة واحدة فقط إلى مجسمات الأفعى الجرسية، مع أنها على الأرجح لم ترَ واحدة من قبل.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Blackbirds may recognize venomous snakes without ever encountering them",
+   "slug": "blackbirds-rattlesnake-caution",
+   "cover": "assets/img/news/blackbirds-rattlesnake-caution.jpg"
+  },
+  {
+   "field": "tech",
+   "title": "مكوّن إلكتروني واحد بثلاث وظائف «يتعلّم» كالمشابك العصبية",
+   "summary": "طوّر فريق من جامعة فورتسبورغ الألمانية مكونات نانوية مبنية على واجهة بين أكسيدين عازلين، يمكن أن يعمل كل منها ترانزستورًا أو ذاكرة مقاومة أو مكثفًا ذا ذاكرة بحسب طريقة توصيله.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "A tiny electronic device that learns like the brain could transform AI",
+   "slug": "oxide-neuromorphic-device",
+   "cover": "assets/img/news/oxide-neuromorphic-device.jpg"
+  },
+  {
+   "field": "engineering",
+   "title": "اهتزازات دقيقة تحت سطح الجناح قد تؤخر اضطراب الهواء وتوفّر وقود الطائرات",
+   "summary": "أعلن مهندسون من جامعة كولورادو بولدر حلّ عقبتين قديمتين أمام «الأسطح الفونونية» التي تتحكم في تدفق الهواء دون تغيير شكل الجناح، في دراستين حاسوبيتين جديدتين.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Tiny vibrations hidden in airplane wings could slash fuel consumption",
+   "slug": "phononic-wings-drag",
+   "cover": "assets/img/news/phononic-wings-drag.jpg"
+  },
+  {
+   "field": "physics",
+   "title": "«بصمات ضوئية» تكشف عيوب الذرات في نتريد البورون… خطوة نحو مصادر الضوء الكمومي",
+   "summary": "تنبأ فريق من جامعة بافالو بالحاسوب بالبصمات الضوئية لعشرة عيوب ذرية معروفة في نتريد البورون السداسي، ما قد يساعد على تحديد العيوب التي تطلق فوتونات مفردة.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies",
+   "slug": "hbn-defects-optical-fingerprints",
+   "cover": "assets/img/news/hbn-defects-optical-fingerprints.jpg"
+  },
+  {
+   "field": "health",
+   "title": "قبل النسيان: ألزهايمر قد يبدأ بإضعاف القدرة على التكيّف",
+   "summary": "في نموذج حيواني للمرض، ظهرت صعوبة في تعلّم القواعد الجديدة قبل أشهر من أي ضعف قابل للقياس في الذاكرة المكانية، بحسب دراسة من جامعة تكساس إيه آند إم.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Memory loss may not be the first warning sign of Alzheimer’s",
+   "slug": "alzheimers-flexibility-before-memory",
+   "cover": "assets/img/news/alzheimers-flexibility-before-memory.jpg"
+  },
+  {
+   "field": "health",
+   "title": "أدمغة المصابين بالتوحد أكثر تنوعًا مما تُظهره المتوسطات",
+   "summary": "حلّل باحثون من جامعة آيوا صور نشاط الدماغ لبالغين يشاهدون أفلامًا، فوجدوا المتوسطات متشابهة بين المصابين بالتوحد وغيرهم، لكن الفروق بين الأفراد أكبر بكثير لدى المصابين.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Brain scans reveal that autistic brains are far more diverse than expected",
+   "slug": "autism-brain-variability",
+   "cover": "assets/img/news/autism-brain-variability.jpg"
+  },
+  {
+   "field": "space",
+   "title": "هابل يرصد NGC 4394: مجرة بقضيب نجمي تشبه ما قد تبدو عليه درب التبانة من الأعلى",
+   "summary": "صورة جديدة من تلسكوب هابل لمجرة حلزونية ذات قضيب في عنقود العذراء، على بعد نحو ٥٥ مليون سنة ضوئية، تقدّم مثالًا قريبًا على شكل مجرتنا لو رأيناها من الخارج.",
+   "url": "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "NASA Hubble’s New View of NGC 4394 Raises the Bar",
+   "slug": "hubble-ngc4394-barred-spiral",
+   "cover": "assets/img/news/hubble-ngc4394-barred-spiral.jpg"
+  },
+  {
+   "field": "earth",
+   "title": "من الفضاء: عاصفة «نورإيستر» تلوّن مياه الساحل الأمريكي بالرواسب",
+   "summary": "التقط القمر الصناعي «تيرا» التابع لناسا صورة لساحل كارولاينا الشمالية وفيرجينيا وماريلاند بعد عاصفة عيد الشكر، فظهرت المياه بدرجات البني والأخضر والفيروزي بعد أن كانت زرقاء داكنة.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Nor’easter Churns Atlantic Waters",
+   "slug": "noreaster-atlantic-sediment",
+   "cover": "assets/img/news/noreaster-atlantic-sediment.jpg"
+  },
+  {
+   "field": "space",
+   "title": "«جيم لوفيل» في طريقها إلى محطة الفضاء: سفينة شحن تحمل نحو ٥ أطنان من التجارب والمؤن",
+   "summary": "أطلقت ناسا مهمة الإمداد التجارية CRS-25 بسفينة «سيغنوس إكس إل» من نورثروب غرومان على صاروخ فالكون ٩، وتحمل تجارب في علاج السرطان وفقدان العضلات وإنتاج الغذاء في الفضاء.",
+   "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+   "slug": "cygnus-xl-crs25-launch",
+   "cover": "assets/img/news/cygnus-xl-crs25-launch.jpg"
+  },
+  {
    "field": "space",
    "title": "2026، 1 ديسمبر – الكويكبات ديديموس وديمورفوس بعد الاصطدام",
    "summary": "APOD Science APOD APOD: 2026 1 ديسمبر -... فهرس التقديمات لأرشيف APOD اليوم، فهرس البحث، التقويم RSS التعليم حول مناقشة APOD علم الفلك، صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
@@ -13,16 +253,6 @@
   },
   {
    "field": "space",
-   "title": "نوريستر يحرك مياه المحيط الأطلسي",
-   "summary": "تبدو المياه الساحلية قبالة ولاية كارولينا الشمالية ومنطقة وسط المحيط الأطلسي ملونة بالرواسب في أعقاب عاصفة نوفمبر 2026 القوية.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-01",
-   "orig": "Nor’easter Churns Atlantic Waters"
-  },
-  {
-   "field": "space",
    "title": "هابل يدرس مجرة شبيهة بدرب التبانة",
    "summary": "تحتل مجرة رائعة ذات شريط مجري مميز يسمى NGC 4394 مركز الصدارة في صورة تلسكوب هابل الفضائي التابعة لناسا ووكالة الفضاء الأوروبية والتي تم إصدارها في 24 نوفمبر 2026. بفضل أذرعها الحلزونية الرشيقة وشريطها المركزي من النجوم، تشبه NGC 4394 إلى حد كبير ما يعتقده علماء الفلك...",
    "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
@@ -30,16 +260,6 @@
    "lang": "ar",
    "date": "2026-11-30",
    "orig": "Hubble Studies Galaxy Similar to Milky Way"
-  },
-  {
-   "field": "physics",
-   "title": "يمكن لهذه الرغوة المعدنية التي تمنع الرصاص أن تجعل السيارات أكثر أمانًا بشكل كبير",
-   "summary": "يمكن لرغوة معدنية خفيفة الوزن أن تُحدث ثورة في مجال سلامة السيارات، حيث تُظهر عمليات المحاكاة انخفاضًا في شدة الاصطدامات بنسبة تصل إلى 94% مقارنة بالتصميمات التقليدية. تمتص المادة طاقة التأثير بشكل أكثر فعالية دون إضافة وزن ويمكن أيضًا ...",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "This bullet-stopping metal foam could make cars dramatically safer"
   },
   {
    "field": "physics",
@@ -192,26 +412,6 @@
    "orig": "Alpenglow Bathes Himalayas in Gold"
   },
   {
-   "field": "biology",
-   "title": "اكتشف العلماء شيئًا غير متوقع في بذور البطيخ التي يبلغ عمرها 1000 عام",
-   "summary": "تكشف بذور البطيخ القديمة التي تم استخراجها من ميناء صيني في العصور الوسطى أن البطيخ المزروع منذ قرون مضت كان على الأرجح أقل حلاوة بكثير من الأصناف الحديثة ونشأ في جنوب آسيا. يشير لحمهم ذو اللون الأخضر اليشم أيضًا إلى وجود صلة ملحوظة بين التطور ...",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "Scientists discover something unexpected in 1,000-year-old melon seeds"
-  },
-  {
-   "field": "biology",
-   "title": "اكتشف العلماء \"كرة تنين\" مجهرية داخل مخلوق غامض في أعماق البحار",
-   "summary": "طوّر مخلوق غامض يعيش في أعماق البحار بنية خلوية رائعة تضم بكتيريا منتجة للمغذيات، مما يسمح له بالبقاء على قيد الحياة في بيئات خالية تمامًا من الأكسجين. اكتشاف هذه العضية المتخصصة والملقبة بـ”التنين”..",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature"
-  },
-  {
    "field": "health",
    "title": "يواجه الأشخاص الذين يقضون الليل خطرًا أعلى بنسبة 70٪ للتقاعد المبكر بسبب سوء الحالة الصحية",
    "summary": "قد يواجه الأشخاص الذين يقضون الليل خطرًا أكبر بكثير يتمثل في إجبارهم على التقاعد المبكر بسبب سوء الحالة الصحية. وجدت دراسة فنلندية استمرت 12 عامًا أن الأشخاص الذين يفضلون بطبيعة الحال البقاء مستيقظين لوقت متأخر كانوا أكثر عرضة بنسبة 70٪ للحصول على معاش العجز مقارنة بالصباح.",
@@ -230,46 +430,6 @@
    "lang": "ar",
    "date": "2026-11-30",
    "orig": "This anti-aging supplement improved blood vessel function in just 60 minutes"
-  },
-  {
-   "field": "space",
-   "title": "NASA Science، Cargo Launch على متن Northrop Grumman CRS-25",
-   "summary": "ترسل وكالة ناسا المزيد من التحقيقات العلمية والعروض التكنولوجية وإمدادات الطاقم إلى محطة الفضاء الدولية بعد الإطلاق الناجح لمهمة Northrop Grumman Commercial Resupply Services 25 التابعة للوكالة، أو Northrop Grumman CRS-25.",
-   "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25"
-  },
-  {
-   "field": "space",
-   "title": "الجليد الموجود في القطب الشمالي للمريخ أنظف بكثير مما يعتقده العلماء",
-   "summary": "يحتوي الجليد الموجود في القطب الشمالي للمريخ على غبار أقل بكثير مما كان يعتقده العلماء سابقًا، مما قد يكشف عن أدلة جديدة حول مناخ الكوكب القديم. اكتشف الباحثون طبقات من الجليد النظيف نسبيًا مفصولة بطبقات أكثر غبارًا، مع وجود غبار…",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Ice at Mars’ north pole is far cleaner than scientists thought"
-  },
-  {
-   "field": "space",
-   "title": "قد تخضع اصطدامات الثقوب السوداء لقانون طبيعي بسيط بشكل مدهش",
-   "summary": "ربما كشف الفيزيائيون عن قاعدة بسيطة بشكل مدهش تحكم واحدة من أعنف الظواهر في الكون: تصادمات الثقوب السوداء. وبدلاً من الاعتماد على حسابات معقدة للغاية، وجد الباحثون أن مبدأ تعظيم الإنتروبيا يمكن أن...",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126063330.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Black hole collisions may obey a surprisingly simple law of nature"
-  },
-  {
-   "field": "physics",
-   "title": "اكتشف العلماء بصمات ضوئية مخفية يمكن أن تطلق العنان للتقنيات الكمومية المستقبلية",
-   "summary": "توقع العلماء بصمات بصرية مميزة يمكن أن تكشف عن هوية وترتيب العيوب الذرية الصغيرة المخبأة داخل المادة. يمكن أن يساعد هذا الاختراق الباحثين على هندسة مصادر الضوء الكمي التي يتم التحكم فيها بدقة، مما يفتح…",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261127203628.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Scientists uncover hidden fingerprints of light that could unlock future quantum technologies"
   },
   {
    "field": "physics",
@@ -302,16 +462,6 @@
    "orig": "LSD and psilocybin leave surprisingly different marks on the brain"
   },
   {
-   "field": "engineering",
-   "title": "اهتزازات صغيرة مخبأة في أجنحة الطائرة يمكن أن تقلل من استهلاك الوقود",
-   "summary": "يمكن للاهتزازات المجهرية المخبأة تحت أجنحة الطائرة أن تحمل المفتاح لتقليل استهلاك وقود الطائرات بشكل كبير. حقق الباحثون إنجازين رئيسيين يسمحان للمواد المصممة خصيصًا بقمع تطور الاضطراب ...",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Tiny vibrations hidden in airplane wings could slash fuel consumption"
-  },
-  {
    "field": "biology",
    "title": "جمع البشر الأوائل أحجارًا غريبة منذ 500 ألف سنة. وقد يعرف العلماء السبب",
    "summary": "ربما قام البشر في عصور ما قبل التاريخ بجمع الحجارة الملونة والحفريات والأدوات القديمة كتذكارات شخصية منذ 500000 عام مضت. يقترح العلماء أن هذا السلوك الذي يبدو عاديًا ساعد في تشكيل تطور الذاكرة البشرية والشبكات الاجتماعية...",
@@ -340,36 +490,6 @@
    "lang": "ar",
    "date": "2026-11-29",
    "orig": "Tiny black holes could have heated the early universe more quietly than expected"
-  },
-  {
-   "field": "biology",
-   "title": "قد تتعرف الشحرور على الثعابين السامة دون أن تصادفها على الإطلاق",
-   "summary": "قد تمتلك الشحرور ذات الأجنحة الحمراء قدرة رائعة على التمييز بين الثعابين الخطرة والثعابين غير الضارة نسبيًا، حتى بدون خبرة سابقة في مواجهتها. اكتشف الباحثون في جامعة ولاية أوريغون أن هذه الطيور شديدة الحماية...",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Blackbirds may recognize venomous snakes without ever encountering them"
-  },
-  {
-   "field": "health",
-   "title": "لماذا تكافح الأعصاب التالفة للشفاء قد يعود إلى بروتين واحد",
-   "summary": "اكتشف علماء جبل سيناء مكبحًا جزيئيًا مخفيًا يحد من تجديد الألياف العصبية التالفة. أدى إطلاق هذه المكابح إلى تحسين الحركة والتعافي الحسي لدى الفئران المصابة، مما زاد الآمال في علاجات جديدة لإصابات النخاع الشوكي و...",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Why damaged nerves struggle to heal may come down to a single protein"
-  },
-  {
-   "field": "earth",
-   "title": "من المحتمل أن المحرك التكتوني للأرض قد تم تشغيله منذ 2.5 مليار سنة",
-   "summary": "كشفت بصمة كيميائية غامضة مخبأة في الصخور القديمة عن تحول جذري في التاريخ الجيولوجي للأرض قبل حوالي 2.5 مليار سنة. اكتشف العلماء أن آثار القشرة الأولى للكوكب اختفت فجأة من…",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Earth’s tectonic engine may have switched on 2.5 billion years ago"
   },
   {
    "field": "biology",
