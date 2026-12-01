@@ -22,6 +22,7 @@
   function start() {
     const body = $("yuria-body");
     const signed = !!user && A.live;
+    document.body.classList.toggle("yuria-signed", signed);
     for (const id of ["yuria-form", "yuria-list-btn", "yuria-new", "yuria-note"]) $(id).hidden = !signed;
     if (!signed) {
       body.innerHTML = A.gate("تحدّث مع يوريا", "سجّل دخولك عشان تستخدم يوريا") +
@@ -90,8 +91,8 @@
   function showEmpty() {
     const name = esc((user?.name || "").split(" ")[0]);
     $("yuria-body").innerHTML = `<div class="yuria-empty">
-      <img src="assets/app/yuria-icon-192.webp" alt="" width="84" height="84">
-      <h2>أهلًا${name ? " " + name : ""}، أنا يوريا</h2>
+      <div class="yuria-hero"><img src="assets/app/yuria-badge-192.webp" srcset="assets/app/yuria-badge-192.webp 192w, assets/app/yuria-badge-256.webp 256w" sizes="96px" alt="" width="96" height="96"></div>
+      <h2>أهلًا${name ? " " + name : ""}</h2><p class="yuria-tagline">أنا يوريا… <span>حيث يفهمك</span></p>
       <p>اسألني عن العلم والكون والصحة والتقنية، وأجيبك من مقالات إرتوفيا ومصادر موثوقة، وأذكر لك الروابط.</p>
       <div class="yuria-suggest">${SUGGEST.map((s) => `<button type="button">${esc(s)}</button>`).join("")}</div></div>`;
     $("yuria-body").querySelectorAll(".yuria-suggest button").forEach((b) => b.addEventListener("click", () => ask(b.textContent)));
@@ -116,7 +117,7 @@
     const el = document.createElement("div");
     el.className = `yuria-msg ${role === "user" ? "me" : "ai"}${pending ? " pending" : ""}`;
     el.innerHTML = role === "user" ? `<div class="yuria-bubble" dir="auto">${esc(text)}</div>`
-      : `<img class="yuria-av" src="assets/app/yuria-icon-64.webp" alt="" width="28" height="28"><div class="yuria-bubble" dir="auto">${pending ? '<span class="yuria-dots"><i></i><i></i><i></i></span>' : md(text, sources)}</div>`;
+      : `<img class="yuria-av" src="assets/app/yuria-badge-64.webp" alt="" width="28" height="28"><div class="yuria-bubble" dir="auto">${pending ? '<span class="yuria-dots"><i></i><i></i><i></i></span>' : md(text, sources)}</div>`;
     if (role !== "user" && !pending) addSources(el, sources);
     thread().append(el); return el;
   }

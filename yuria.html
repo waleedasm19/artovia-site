@@ -18,11 +18,12 @@
 <link rel="preload" href="assets/fonts/Amiri-Bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/IBMPlexSansArabic-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/main.css?v=5d6961a6">
-<link rel="stylesheet" href="assets/css/editorial.css?v=6e4386a0">
-<link rel="stylesheet" href="assets/css/yuria.css?v=a78a71ca">
+<link rel="stylesheet" href="assets/css/editorial.css?v=8ebf444c">
+<link rel="stylesheet" href="assets/css/yuria.css?v=ec462948">
 <link rel="stylesheet" href="assets/css/stories.css?v=b1e2988b">
 <script>try{var s=JSON.parse(localStorage.getItem("acf-settings")||"{}");if(s.theme)document.documentElement.dataset.theme=s.theme;if(s.fontsize)document.documentElement.dataset.fontsize=s.fontsize;if(s.quotes===false)document.documentElement.classList.add("no-quotes");if(s.ticker===false)document.documentElement.classList.add("no-ticker")}catch(e){}try{var d=document.documentElement,q=sessionStorage;if(matchMedia("(display-mode: standalone)").matches||navigator.standalone||/[?&]source=app/.test(location.search))q.setItem("acf-app","1");if(q.getItem("acf-app")){d.classList.add("app-mode");if(q.getItem("acf-splash"))d.classList.add("splash-seen");else q.setItem("acf-splash","1")}}catch(e){}</script>
-<script defer src="assets/vendor/supabase.js?v=43b205e2"></script><script defer src="assets/js/config.js?v=e54df0f3"></script><script defer src="assets/js/auth.js?v=1cadbd85"></script><script defer src="assets/js/site.js?v=5a4e56c1"></script><script defer src="assets/js/editorial-interactions.js?v=7697e0a6"></script><script defer src="assets/js/app-shell.js?v=4e8f6e26"></script><script defer src="assets/js/quotes.js?v=b4430eb0"></script><script defer src="assets/js/stories.js?v=5ff4e0d6"></script><script defer src="assets/js/yuria.js?v=ae4c3171"></script>
+<script>try{if(sessionStorage.getItem("yuria-arrive"))document.documentElement.classList.add("yuria-arrive")}catch(e){}</script>
+<script defer src="assets/vendor/supabase.js?v=43b205e2"></script><script defer src="assets/js/config.js?v=e54df0f3"></script><script defer src="assets/js/auth.js?v=1cadbd85"></script><script defer src="assets/js/site.js?v=5a4e56c1"></script><script defer src="assets/js/editorial-interactions.js?v=7697e0a6"></script><script defer src="assets/js/app-shell.js?v=f48d70a6"></script><script defer src="assets/js/yuria-intro.js?v=2e7d0f20"></script><script defer src="assets/js/quotes.js?v=b4430eb0"></script><script defer src="assets/js/stories.js?v=5ff4e0d6"></script><script defer src="assets/js/yuria.js?v=919b745a"></script>
 </head>
 <body class="page-yuria">
 <div id="app-splash" aria-hidden="true"><div class="app-splash-ring"></div><img src="assets/app/emblem-splash-sm.webp" alt="" width="180" height="180" loading="lazy">
@@ -56,7 +57,7 @@
   <button type="button" class="yuria-icon-btn" id="yuria-list-btn" aria-label="محادثاتي" aria-expanded="false" aria-controls="yuria-drawer" hidden>
    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
   </button>
-  <!--BRAND--><h1 class="yuria-brand"><span class="sr-only">يوريا</span><img class="yuria-logo dark-only" src="assets/app/yuria-logo.webp" alt="" height="40" width="117"><img class="yuria-logo light-only" src="assets/app/yuria-logo-light.webp" alt="" height="40" width="117"></h1><!--/BRAND-->
+  <h1 class="yuria-brand"><span class="sr-only">يوريا</span><img class="yuria-mark" src="assets/app/yuria-badge-96.webp" srcset="assets/app/yuria-badge-64.webp 64w, assets/app/yuria-badge-96.webp 96w" sizes="34px" alt="" width="34" height="34"><i class="yuria-live" aria-hidden="true"></i></h1>
   <button type="button" class="yuria-icon-btn" id="yuria-new" aria-label="محادثة جديدة" title="محادثة جديدة" hidden>
    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
   </button>

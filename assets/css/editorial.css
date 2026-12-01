@@ -804,27 +804,37 @@ body.page-book .page-hero .wrap::before { content: "ARTOVIA / LIBRARY"; display:
 :root[data-theme="light"].app-mode .app-tabbar { background: #fbfaf7f2; border-color: #deddd9; }
 :root[data-theme="light"] .app-tabbar a { color: #5b5e64; }
 :root[data-theme="light"] .app-tabbar a[aria-current="page"] { color: #8f6b00; }
-/* يوريا: زر بارز مرفوع في منتصف الشريط، مع لمعة خفيفة كل بضع ثوانٍ */
-.app-tabbar a.tab-yuria { position: relative; padding-top: 0; color: #e9fbf6; background: none; }
-.tab-yuria-orb {
-  position: relative; display: grid; place-items: center; width: 58px; height: 58px; margin-top: -24px; border-radius: 50%; overflow: hidden;
-  background: radial-gradient(circle at 50% 35%, #10313a, #06121c 72%);
-  box-shadow: 0 0 0 2px #19c9a8, 0 0 0 5px #0c0e11, 0 8px 22px -6px #19c9a8aa, 0 2px 10px -2px #f2a81d66;
-  transition: transform .2s ease;
-}
-.tab-yuria-orb img { width: 34px; height: 34px; object-fit: contain; }
-.tab-yuria-orb::after {
-  content: ""; position: absolute; inset: -20%; pointer-events: none; opacity: 0;
-  background: linear-gradient(115deg, transparent 38%, #ffffff55 50%, transparent 62%);
-  transform: translateX(-120%); animation: yuria-sweep 7s ease-in-out 2s infinite;
-}
-@keyframes yuria-sweep { 0%, 78% { transform: translateX(-120%); opacity: 0; } 80% { opacity: .55; } 92% { transform: translateX(120%); opacity: .4; } 100% { transform: translateX(120%); opacity: 0; } }
-.app-tabbar a.tab-yuria:active .tab-yuria-orb { transform: scale(.94); }
-.app-tabbar a.tab-yuria[aria-current="page"] { color: var(--editorial-yellow); background: none; }
-.app-tabbar a.tab-yuria[aria-current="page"] .tab-yuria-orb { box-shadow: 0 0 0 2px #f2a81d, 0 0 0 5px #0c0e11, 0 8px 22px -6px #f2a81daa; }
-:root[data-theme="light"] .app-tabbar a.tab-yuria { color: #0b6f5e; }
-:root[data-theme="light"] .tab-yuria-orb { box-shadow: 0 0 0 2px #19c9a8, 0 0 0 5px #fbfaf7, 0 8px 20px -6px #19c9a888; }
-@media (prefers-reduced-motion: reduce) { .tab-yuria-orb::after { animation: none; display: none; } }
+/* يوريا: الشارة هي الزر (دائري، مرفوع)، مع لمعة خفيفة كل ٧ ثوانٍ، وحلقة تقدّم حمراء أثناء الضغط المطوّل */
+.app-tabbar a.tab-yuria { position: relative; padding-top: 0; color: #f1f2f6; background: none; overflow: visible;
+  -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.app-tabbar a.tab-yuria img { -webkit-touch-callout: none; -webkit-user-drag: none; pointer-events: none; }
+.tab-yuria-orb { position: relative; display: block; width: 60px; height: 60px; margin-top: -26px; transition: transform .25s cubic-bezier(.2,.8,.2,1); }
+.tab-yuria-face { position: absolute; inset: 0; display: block; border-radius: 50%; overflow: hidden;
+  filter: drop-shadow(0 6px 14px rgba(229,37,63,.32)) drop-shadow(0 2px 4px rgba(0,0,0,.5)); }
+.tab-yuria-face img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.tab-yuria-face::after { content: ""; position: absolute; inset: -30%; pointer-events: none; opacity: 0;
+  background: linear-gradient(115deg, transparent 40%, rgba(255,255,255,.42) 50%, transparent 60%);
+  transform: translateX(-110%); animation: yuria-sweep 7s ease-in-out 2.5s infinite; }
+@keyframes yuria-sweep { 0%, 80% { transform: translateX(-110%); opacity: 0; } 82% { opacity: .5; } 93% { transform: translateX(110%); opacity: .35; } 100% { transform: translateX(110%); opacity: 0; } }
+.app-tabbar a.tab-yuria .tab-yuria-ring { position: absolute; inset: -8px; width: 76px; height: 76px; max-width: none; transform: rotate(-90deg); overflow: visible; pointer-events: none; }
+.tab-yuria-ring circle { fill: none; stroke-width: 3.4; stroke-linecap: round; }
+.tab-yuria-ring .trk { stroke: rgba(255,255,255,.08); opacity: 0; transition: opacity .2s; }
+.tab-yuria-ring .bar { stroke: url(#yr-g); stroke-dasharray: 219.9; stroke-dashoffset: 219.9; filter: drop-shadow(0 0 4px rgba(255,64,88,.7)); transition: stroke-dashoffset .35s cubic-bezier(.4,0,.2,1); }
+.tab-yuria.holding .tab-yuria-ring .trk { opacity: 1; }
+.tab-yuria.holding .tab-yuria-ring .bar { transition: none; }
+.tab-yuria.holding .tab-yuria-orb { transform: scale(.94); }
+.tab-yuria.entered .tab-yuria-orb { transform: scale(1.12); }
+.tab-yuria.wobble .tab-yuria-orb { animation: yuria-wobble .5s cubic-bezier(.36,.07,.19,.97); }
+@keyframes yuria-wobble { 0%,100% { transform: rotate(0); } 20% { transform: rotate(-9deg) scale(.97); } 45% { transform: rotate(7deg); } 70% { transform: rotate(-4deg); } 85% { transform: rotate(2deg); } }
+.app-tabbar a.tab-yuria[aria-current="page"] { color: #ff6b7a; background: none; }
+:root[data-theme="light"] .app-tabbar a.tab-yuria { color: #b0172f; }
+.yuria-hint { position: fixed; z-index: 140; left: 50%; bottom: calc(104px + env(safe-area-inset-bottom)); transform: translate(-50%, 8px); opacity: 0; pointer-events: none;
+  padding: 9px 16px; border-radius: 999px; font: 600 .84rem/1.4 var(--sans); color: #f4f5f8; white-space: nowrap;
+  background: rgba(16,17,22,.94); border: 1px solid rgba(229,37,63,.55); box-shadow: 0 10px 30px -10px rgba(229,37,63,.55), 0 2px 10px rgba(0,0,0,.4);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transition: opacity .25s, transform .25s cubic-bezier(.2,.8,.2,1); }
+.yuria-hint::after { content: ""; position: absolute; left: 50%; bottom: -6px; width: 10px; height: 10px; transform: translateX(-50%) rotate(45deg); background: inherit; border: inherit; border-top: 0; border-left: 0; }
+.yuria-hint.on { opacity: 1; transform: translate(-50%, 0); }
+@media (prefers-reduced-motion: reduce) { .tab-yuria-face::after { animation: none; display: none; } .tab-yuria.wobble .tab-yuria-orb { animation: none; } }
 .app-mode body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
 .app-mode .site-header { padding-top: env(safe-area-inset-top); }
 .app-mode .site-footer .foot-grid > div:not(.foot-brand) { display: none; }

@@ -59,8 +59,8 @@
   const items = [
     ["index.html", "./", "الرئيسية", icon('<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/>')],
     ["maalouma.html", "maalouma.html", "معلومة", icon('<rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="m21 16-5.5-5.5L8 18"/>')],
-    // يوريا في المنتصف: زر بارز مرفوع (مساعد إرتوفيا الذكي)
-    ["yuria.html", "yuria.html", "يوريا", '<i class="tab-yuria-orb" aria-hidden="true"><img src="assets/app/yuria-icon-128.webp" alt="" width="34" height="34" decoding="async"></i>', "tab-yuria"],
+    // يوريا في المنتصف: الشارة نفسها هي الزر، والدخول بضغط مطوّل (انظر yuria-intro.js)
+    ["yuria.html", "yuria.html", "يوريا", '<i class="tab-yuria-orb" aria-hidden="true"><svg class="tab-yuria-ring" viewBox="0 0 76 76"><defs><linearGradient id="yr-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a6a"/><stop offset=".55" stop-color="#e5253f"/><stop offset="1" stop-color="#a3132e"/></linearGradient></defs><circle class="trk" cx="38" cy="38" r="35"/><circle class="bar" cx="38" cy="38" r="35"/></svg><b class="tab-yuria-face"><img src="assets/app/yuria-badge-128.webp" srcset="assets/app/yuria-badge-96.webp 96w, assets/app/yuria-badge-128.webp 128w, assets/app/yuria-badge-192.webp 192w" sizes="60px" alt="" width="60" height="60" decoding="async" draggable="false"></b></i>', "tab-yuria"],
     ["library.html", "library.html", "المكتبة", icon('<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 7h6"/>')],
     ["news.html", "news.html", "الأخبار", icon('<path d="M3 12h4l3-8 4 16 3-8h4"/>')],
   ];
