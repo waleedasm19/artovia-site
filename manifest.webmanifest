@@ -18,6 +18,7 @@
   { "src": "assets/app/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
  ],
  "shortcuts": [
+  { "name": "يوريا", "url": "yuria.html?source=app", "icons": [{ "src": "assets/app/yuria-badge-192.png", "sizes": "192x192" }] },
   { "name": "خدماتنا", "url": "services.html?source=app", "icons": [{ "src": "assets/app/icon-192.png", "sizes": "192x192" }] },
   { "name": "معلومة وصورة", "url": "maalouma.html?source=app", "icons": [{ "src": "assets/app/icon-192.png", "sizes": "192x192" }] },
   { "name": "المكتبة", "url": "library.html?source=app", "icons": [{ "src": "assets/app/icon-192.png", "sizes": "192x192" }] },

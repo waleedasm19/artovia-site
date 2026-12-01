@@ -4,7 +4,7 @@
    - JS/CSS ذات البصمة (?v=): من المحفوظ مباشرة (البصمة تتغير مع كل تعديل). الخطوط والصور: المحفوظة فورًا مع تحديثها في الخلفية.
    - المقاطع: تمر للمتصفح مباشرة (طلبات Range وجزئية 206 لا تُخزَّن، وكان تخزينها يُفشل التشغيل).
    غيّر VERSION عند تغيير قائمة SHELL أو منطق هذا الملف. */
-const VERSION = "artovia-v19";
+const VERSION = "artovia-v20";
 const SHELL = [
   "./", "index.html", "services.html", "library.html", "news.html", "maalouma.html", "magazine.html", "world.html", "account.html", "app.html", "offline.html", "yuria.html",
   "reader.html", "field.html", "book.html", "article.html", "assets/js/reader.mjs", "assets/js/field.js", "assets/js/book.js",
@@ -12,7 +12,8 @@ const SHELL = [
   "assets/js/stories.js", "assets/js/maalouma.js", "assets/js/home.js", "assets/js/hero-slides.js", "assets/js/explorers.js", "assets/js/fields-icons.js",
   "assets/js/library.js", "assets/js/news.js", "assets/js/editorial-home.js", "assets/js/showcase.js",
   "assets/css/main.css", "assets/css/editorial.css", "assets/css/stories.css", "assets/css/yuria.css", "assets/js/yuria.js",
-  "assets/app/yuria-icon-64.webp", "assets/app/yuria-icon-128.webp", "assets/app/yuria-icon-192.webp", "assets/js/site.js", "assets/js/app-shell.js",
+  "assets/js/yuria-intro.js", "assets/app/yuria-badge-64.webp", "assets/app/yuria-badge-96.webp", "assets/app/yuria-badge-128.webp", "assets/app/yuria-badge-192.webp",
+  "assets/app/yuria-badge-256.webp", "assets/app/yuria-badge-512.webp", "assets/app/yuria-wordmark-light.webp", "assets/js/site.js", "assets/js/app-shell.js",
   "assets/js/editorial-interactions.js", "assets/js/quotes.js", "assets/js/config.js", "assets/js/auth.js", "assets/vendor/supabase.js",
   "assets/fonts/Amiri-Bold.woff2", "assets/fonts/IBMPlexSansArabic-Regular.woff2", "assets/fonts/IBMPlexSansArabic-SemiBold.woff2", "assets/fonts/IBMPlexSansArabic-Bold.woff2",
   "assets/img/emblem-sm.png?v=2", "assets/img/artovia-digital-badge.svg", "assets/app/icon-192.png", "assets/app/emblem-splash-sm.webp", "assets/img/solar/earth-orb.jpg",

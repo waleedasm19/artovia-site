@@ -142,7 +142,7 @@ def build():
         if not meta.get("bare"):
             extra_css += css_link("stories.css") + "\n"
         scripts = "".join(js(s) for s in ("assets/vendor/supabase.js", "config.js", "auth.js", "site.js",
-                                           "editorial-interactions.js", "app-shell.js", "quotes.js"))
+                                           "editorial-interactions.js", "app-shell.js", "yuria-intro.js", "quotes.js"))
         if not meta.get("bare"):
             scripts += js("stories.js")
         scripts += "".join(
@@ -172,6 +172,7 @@ def build():
 <link rel="stylesheet" href="assets/css/main.css?v={CSSV}">
 <link rel="stylesheet" href="assets/css/editorial.css?v={EDITORIALV}">
 {extra_css}<script>try{{var s=JSON.parse(localStorage.getItem("acf-settings")||"{{}}");if(s.theme)document.documentElement.dataset.theme=s.theme;if(s.fontsize)document.documentElement.dataset.fontsize=s.fontsize;if(s.quotes===false)document.documentElement.classList.add("no-quotes");if(s.ticker===false)document.documentElement.classList.add("no-ticker")}}catch(e){{}}{APP_MODE}</script>
+{'<script>try{if(sessionStorage.getItem("yuria-arrive"))document.documentElement.classList.add("yuria-arrive")}catch(e){}</script>' if name == "yuria.html" else ""}
 {scripts}
 </head>
 <body class="page-{name[:-5]}">
