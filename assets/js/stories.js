@@ -12,7 +12,6 @@
   const ICON_CLOSE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
   const ICON_MUTED = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="m16 9 6 6M22 9l-6 6"/></svg>';
   const ICON_ON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M18.5 7a8 8 0 0 1 0 10"/></svg>';
-  const ICON_PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8.5 6.8v10.4L18 12 8.5 6.8z"/></svg>';
 
   function riyadhToday(now = new Date()) {
     return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Riyadh" }).format(now);
@@ -47,7 +46,40 @@
     const keys = Object.keys(all);
     if (keys.length > 300) keys.slice(0, keys.length - 300).forEach((k) => delete all[k]);
     try { localStorage.setItem(SEEN_KEY, JSON.stringify(all)); } catch { /* وضع خاص */ }
-    document.querySelectorAll(".story-bubble").forEach((btn) => { if (btn.dataset.id === id) btn.classList.add("is-seen"); });
+    syncTodayRing();
+  }
+  function firstUnseenIndex(items, seen = readSeen()) {
+    const i = (items || []).findIndex((item) => item && item.id && !seen[item.id]);
+    return i < 0 ? 0 : i;
+  }
+  function todayAllSeen(items, seen = readSeen()) {
+    return !!(items && items.length && items.every((item) => item && item.id && seen[item.id]));
+  }
+  function ringSegments(items, seen) {
+    const n = (items || []).length;
+    if (!n) return "";
+    const r = 45;
+    const circ = 2 * Math.PI * r;
+    const gap = n <= 1 ? 0 : Math.min(5.2, circ * 0.028);
+    const dash = Math.max(1, (circ - n * gap) / n);
+    return items.map((item, i) => {
+      const color = item && item.id && seen[item.id] ? "#7a7f87" : "#FFC530";
+      const offset = circ * 0.25 - i * (dash + gap);
+      return `<circle cx="50" cy="50" r="${r}" fill="none" stroke="${color}" stroke-width="5.2" stroke-linecap="butt" stroke-dasharray="${dash} ${Math.max(0, circ - dash)}" stroke-dashoffset="${offset}"/>`;
+    }).join("");
+  }
+  function syncTodayRing() {
+    const btn = document.querySelector(".story-today");
+    const svg = btn?.querySelector(".story-ring-segs");
+    if (!btn || !svg || !todayItems.length) return;
+    const seen = readSeen();
+    const done = todayAllSeen(todayItems, seen);
+    const unseen = firstUnseenIndex(todayItems, seen);
+    btn.classList.toggle("is-seen", done);
+    btn.dataset.count = String(todayItems.length);
+    const count = `${arNum(todayItems.length)} ${todayItems.length === 1 ? "منشور" : todayItems.length === 2 ? "منشوران" : todayItems.length >= 3 && todayItems.length <= 10 ? "منشورات" : "منشورًا"}`;
+    btn.setAttribute("aria-label", done ? `معلومة اليوم، ${count}، شُوهدت كلّها` : `معلومة اليوم، ${count}، ابدأ من المنشور ${arNum(unseen + 1)}`);
+    svg.innerHTML = ringSegments(todayItems, seen);
   }
   function wantSound() {
     try { return localStorage.getItem(SOUND_KEY) === "on"; } catch { return false; }
@@ -418,15 +450,17 @@
     else resumeFor("hidden");
   });
 
-  function bubble(item, fields, seen) {
-    const field = fields[item.field] || {};
-    const image = safeAsset(item.image);
-    const video = safeAsset(item.video);
-    const title = item.title || field.name || "معلومة وصورة";
-    const label = `${title}${field.name ? `، ${field.name}` : ""}${video ? "، مقطع" : ""}${seen[item.id] ? "، شوهدت" : ""}`;
-    return `<div role="listitem"><button type="button" class="story-bubble${seen[item.id] ? " is-seen" : ""}" data-id="${esc(item.id || "")}" style="--c:${esc(field.color || "#FFC530")}" aria-label="${esc(label)}">
-      <span class="story-ring">${image ? `<img src="${esc(image)}" alt="" loading="lazy" decoding="async" width="74" height="74">` : ""}${video ? `<span class="story-play">${ICON_PLAY}</span>` : ""}</span>
-      <span class="story-label">${esc(title)}</span>
+  function todayButton() {
+    const first = todayItems[0] || {};
+    const cover = safeAsset(first.image) || `${ACF.BASE || ""}assets/img/emblem-sm.png`;
+    const emblem = `${ACF.BASE || ""}assets/img/emblem-sm.png`;
+    const photo = cover !== emblem;
+    return `<div role="listitem"><button type="button" class="story-bubble story-today" aria-label="معلومة اليوم">
+      <span class="story-ring">
+        <svg class="story-ring-segs" viewBox="0 0 100 100" aria-hidden="true" focusable="false"></svg>
+        <span class="story-avatar${photo ? " has-photo" : ""}"><img src="${esc(cover)}" alt="" loading="lazy" decoding="async" width="74" height="74"></span>
+      </span>
+      <span class="story-label">معلومة اليوم</span>
     </button></div>`;
   }
   async function renderHome() {
@@ -440,18 +474,17 @@
     open.fields = fields;
     todayItems = (data.items || []).filter((item) => item && item.date === today);
     if (!todayItems.length) { bar.hidden = true; tray.replaceChildren(); return; }
-    const seen = readSeen();
-    tray.innerHTML = todayItems.map((item) => bubble(item, fields, seen)).join("");
+    tray.innerHTML = todayButton();
+    syncTodayRing();
     bar.hidden = false;
   }
   const tray = document.getElementById("stories-tray");
   if (tray) {
     tray.addEventListener("click", (e) => {
-      const btn = e.target.closest(".story-bubble");
+      const btn = e.target.closest(".story-today, .story-bubble");
       if (!btn) return;
       e.preventDefault();
-      const index = todayItems.findIndex((item) => item.id === btn.dataset.id);
-      open(todayItems, index < 0 ? 0 : index, btn);
+      open(todayItems, firstUnseenIndex(todayItems), btn);
     });
     renderHome();
     document.addEventListener("acf:riyadh-day", renderHome);
