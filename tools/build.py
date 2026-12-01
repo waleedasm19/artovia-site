@@ -21,8 +21,23 @@ ICONS = {
  "pause": '<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>',
 }
 
+FAMILY_URL = "https://arto-via.org"
+FAMILY_NAME = "إرتوفيا للحلول الرقمية"
+FAMILY_DESC = "متاجر سلة وزد، مواقع وأنظمة، أتمتة وشات بوت، وتصميم هويات… حلول رقمية متكاملة لنمو مشروعك."
+FAMILY_BADGE = "assets/img/artovia-digital-badge.svg"
+FAMILY_CARD = f'''<aside class="family-card" aria-label="من عائلة إرتوفيا">
+ <img src="{FAMILY_BADGE}" alt="" width="64" height="64">
+ <div class="family-copy">
+  <span class="family-kicker">من عائلة إرتوفيا</span>
+  <strong>{FAMILY_NAME}</strong>
+  <p>{FAMILY_DESC}</p>
+ </div>
+ <a class="btn btn-ghost" href="{FAMILY_URL}" target="_blank" rel="noopener">تعرّف عليها</a>
+</aside>'''
+
 def header(nav):
     links = "".join(f'<li><a href="{h}"{" aria-current=\"page\"" if k == nav else ""}>{t}</a></li>' for k, t, h in NAV)
+    links += f'<li class="nav-family"><a href="{FAMILY_URL}" target="_blank" rel="noopener" aria-label="{FAMILY_NAME}، تُفتح في نافذة جديدة">{FAMILY_NAME}</a></li>'
     return f'''<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 <div class="nebula" aria-hidden="true"></div><canvas id="stars" aria-hidden="true"></canvas>
 <header class="site-header"><div class="wrap nav">
@@ -56,6 +71,7 @@ FOOTER = f'''<footer class="site-footer"><div class="wrap">
   <div><h4>الحقوق</h4><ul><li><a href="rights.html">حقوق النشر والترخيص</a></li><li><a href="terms.html">شروط الاستخدام</a></li><li><a href="privacy.html">سياسة الخصوصية</a></li></ul></div>
   <div><h4>تواصل معنا</h4><ul><li><a href="mailto:artoviacentr@gmail.com" class="mail-link">{ICONS["mail"]}<span class="en">artoviacentr@gmail.com</span></a></li><li><a href="contact.html">صفحة التواصل</a></li><li><a href="about.html">عن المؤسسة</a></li><li class="insta" hidden><a href="#" target="_blank" rel="noopener">إنستغرام</a></li></ul></div>
  </div>
+ {FAMILY_CARD}
  <div class="foot-bottom"><span>© <span class="yr">٢٠٢٦</span> {SITE} (ACF). جميع الحقوق محفوظة وفق <a href="rights.html" style="text-decoration:underline">شروط الترخيص</a>.</span><span>خامات الكواكب: <a href="https://www.solarsystemscope.com/textures/" target="_blank" rel="noopener" class="en" style="text-decoration:underline">Solar System Scope</a> (CC BY 4.0)، وصور الكويكبات والنيازك: NASA وJAXA وNOIRLab · صُنع بعناية للقارئ العربي</span></div>
 </div></footer>'''
 
@@ -117,6 +133,7 @@ def build():
             f'<script type="module" src="assets/js/{s}"></script>' if s.endswith(".mjs") or s == "hero.js" else js(s)
             for s in meta.get("scripts", []) if s != "stories.js")
         if name == "index.html": body = hero_picture(body)
+        body = body.replace("<!--FAMILY_CARD-->", FAMILY_CARD)
         html = f'''<!doctype html>
 <html lang="ar" dir="rtl" data-theme="dark">
 <head>

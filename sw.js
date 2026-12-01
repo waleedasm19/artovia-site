@@ -4,7 +4,7 @@
    - JS/CSS ذات البصمة (?v=): من المحفوظ مباشرة (البصمة تتغير مع كل تعديل). الخطوط والصور: المحفوظة فورًا مع تحديثها في الخلفية.
    - المقاطع: تمر للمتصفح مباشرة (طلبات Range وجزئية 206 لا تُخزَّن، وكان تخزينها يُفشل التشغيل).
    غيّر VERSION عند تغيير قائمة SHELL أو منطق هذا الملف. */
-const VERSION = "artovia-v16";
+const VERSION = "artovia-v17";
 const SHELL = [
   "./", "index.html", "library.html", "news.html", "maalouma.html", "magazine.html", "world.html", "account.html", "app.html", "offline.html",
   "reader.html", "field.html", "book.html", "article.html", "assets/js/reader.mjs", "assets/js/field.js", "assets/js/book.js",
@@ -14,7 +14,7 @@ const SHELL = [
   "assets/css/main.css", "assets/css/editorial.css", "assets/css/stories.css", "assets/js/site.js", "assets/js/app-shell.js",
   "assets/js/editorial-interactions.js", "assets/js/quotes.js", "assets/js/config.js", "assets/js/auth.js", "assets/vendor/supabase.js",
   "assets/fonts/Amiri-Bold.woff2", "assets/fonts/IBMPlexSansArabic-Regular.woff2", "assets/fonts/IBMPlexSansArabic-SemiBold.woff2", "assets/fonts/IBMPlexSansArabic-Bold.woff2",
-  "assets/img/emblem-sm.png?v=2", "assets/app/icon-192.png", "assets/app/emblem-splash-sm.webp", "assets/img/solar/earth-orb.jpg",
+  "assets/img/emblem-sm.png?v=2", "assets/img/artovia-digital-badge.svg", "assets/app/icon-192.png", "assets/app/emblem-splash-sm.webp", "assets/img/solar/earth-orb.jpg",
   "data/books.json", "data/news.json", "data/maalouma.json", "data/fields.json", "data/magazine.json", "data/world.json", "data/hero-slides.json", "data/knowledge.json", "data/showcase.json", "data/quotes.json", "data/references.json",
 ];
 const PAGES = `${VERSION}-pages`, STATIC = `${VERSION}-static`, IMAGES = `${VERSION}-images`, DATA = `${VERSION}-data`;
