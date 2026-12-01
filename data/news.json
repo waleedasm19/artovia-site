@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-01T03:32:48Z",
+ "updated": "2026-12-01T06:44:27Z",
  "items": [
+  {
+   "field": "space",
+   "title": "2026، 1 ديسمبر – الكويكبات ديديموس وديمورفوس بعد الاصطدام",
+   "summary": "APOD Science APOD APOD: 2026 1 ديسمبر -... فهرس التقديمات لأرشيف APOD اليوم، فهرس البحث، التقويم RSS التعليم حول مناقشة APOD علم الفلك، صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact"
+  },
+  {
+   "field": "space",
+   "title": "نوريستر يحرك مياه المحيط الأطلسي",
+   "summary": "تبدو المياه الساحلية قبالة ولاية كارولينا الشمالية ومنطقة وسط المحيط الأطلسي ملونة بالرواسب في أعقاب عاصفة نوفمبر 2026 القوية.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Nor’easter Churns Atlantic Waters"
+  },
   {
    "field": "space",
    "title": "هابل يدرس مجرة شبيهة بدرب التبانة",
@@ -960,6 +980,26 @@
    "lang": "ar",
    "date": "2026-11-25",
    "orig": "Ultrathin 'rainbow' sails could power spacecraft and shade the Earth"
+  },
+  {
+   "field": "chemistry",
+   "title": "يخفي معدن بسيط شكلاً جديدًا وغريبًا من المغناطيسية",
+   "summary": "اكتشف العلماء شكلاً غريبًا من المغناطيسية في معدن عادي المظهر لا يحتوي على مغنطة شاملة ولكنه يغير بشكل عميق سلوك الإلكترونات. يقدم هذا الاختراق طريقًا جديدًا واعدًا نحو فهم المواد الكمومية الغريبة و...",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261123005341.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-24",
+   "orig": "A simple metal is hiding a strange new form of magnetism"
+  },
+  {
+   "field": "tech",
+   "title": "يحل الكمبيوتر الكمي من شركة IBM مشكلة لا تستطيع أجهزة الكمبيوتر التقليدية حلها في 15 دقيقة فقط",
+   "summary": "أثبت باحثون من شركة IBM وجامعة شيكاغو أن الكمبيوتر الكمي يمكنه إكمال عملية حسابية معقدة للغاية في 15 دقيقة فقط، وهو ما يتجاوز متناول اليد العملية لأساليب الحوسبة الكلاسيكية الرائدة. تقنية جديدة لكشف الأخطاء...",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261123231244.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-11-24",
+   "orig": "IBM quantum computer solves problem classical computers can’t in just 15 minutes"
   },
   {
    "field": "health",
