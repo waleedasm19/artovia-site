@@ -31,6 +31,9 @@ def header(nav):
  <div class="nav-tools">
   <button class="icon-btn theme-btn" type="button" aria-label="تبديل المظهر الليلي والنهاري">{ICONS["moon"]}</button>
   <a class="icon-btn" href="settings.html" aria-label="الإعدادات"{" aria-current=\"page\"" if nav == "settings" else ""}>{ICONS["gear"]}</a>
+  <button class="story-today" id="header-story" type="button" hidden aria-label="معلومة اليوم" title="معلومة اليوم">
+   <span class="story-ring"><svg class="story-ring-segs" viewBox="0 0 100 100" aria-hidden="true" focusable="false"></svg><span class="story-avatar"><img src="assets/img/emblem-sm.png?v=2" alt="" width="40" height="40"></span></span>
+  </button>
   <a class="icon-btn account-btn" href="account.html" aria-label="تسجيل الدخول" data-icon='{ICONS["user"]}'>{ICONS["user"]}</a>
   <button class="icon-btn menu-btn" type="button" aria-label="القائمة" aria-controls="nav-links" aria-expanded="false">{ICONS["menu"]}</button>
  </div></div></header>
@@ -83,11 +86,18 @@ def build():
         meta = json.loads(m.group(1)); body = src[m.end():]
         name = os.path.basename(path)
         title = meta["title"] if name == "index.html" else f'{meta["title"]} | {SITE}'
-        extra_css = "".join(css_link(s) + "\n" for s in meta.get("styles", []))
+        styles = [s for s in meta.get("styles", []) if s != "stories.css"]
+        extra_css = "".join(css_link(s) + "\n" for s in styles)
+        if not meta.get("bare"):
+            extra_css += css_link("stories.css") + "\n"
         scripts = ('<script src="assets/vendor/supabase.js" defer></script><script src="assets/js/config.js" defer></script>'
                    '<script src="assets/js/auth.js" defer></script><script src="assets/js/site.js" defer></script>'
-                   '<script src="assets/js/editorial-interactions.js" defer></script><script src="assets/js/app-shell.js" defer></script><script src="assets/js/quotes.js" defer></script>') + "".join(
-            f'<script {"type=\"module\"" if s.endswith(".mjs") or s == "hero.js" else "defer"} src="assets/js/{s}"></script>' for s in meta.get("scripts", []))
+                   '<script src="assets/js/editorial-interactions.js" defer></script><script src="assets/js/app-shell.js" defer></script><script src="assets/js/quotes.js" defer></script>')
+        if not meta.get("bare"):
+            scripts += '<script defer src="assets/js/stories.js"></script>'
+        scripts += "".join(
+            f'<script {"type=\"module\"" if s.endswith(".mjs") or s == "hero.js" else "defer"} src="assets/js/{s}"></script>'
+            for s in meta.get("scripts", []) if s != "stories.js")
         html = f'''<!doctype html>
 <html lang="ar" dir="rtl" data-theme="dark">
 <head>
