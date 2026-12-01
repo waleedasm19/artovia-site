@@ -59,17 +59,17 @@
   const items = [
     ["index.html", "./", "الرئيسية", icon('<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/>')],
     ["maalouma.html", "maalouma.html", "معلومة", icon('<rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="m21 16-5.5-5.5L8 18"/>')],
+    // يوريا في المنتصف: زر بارز مرفوع (مساعد إرتوفيا الذكي)
+    ["yuria.html", "yuria.html", "يوريا", '<i class="tab-yuria-orb" aria-hidden="true"><img src="assets/app/yuria-icon-128.webp" alt="" width="34" height="34" decoding="async"></i>', "tab-yuria"],
     ["library.html", "library.html", "المكتبة", icon('<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 7h6"/>')],
     ["news.html", "news.html", "الأخبار", icon('<path d="M3 12h4l3-8 4 16 3-8h4"/>')],
-    ["magazine.html", "magazine.html", "المدار", icon('<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>')],
-    ["world.html", "world.html", "مقالات", icon('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>')],
   ];
   const related = { "book.html": "library.html", "article.html": "news.html", "essay.html": "world.html" };
   const active = related[here] || here;
   const nav = document.createElement("nav");
   nav.className = "app-tabbar";
   nav.setAttribute("aria-label", "التنقل في التطبيق");
-  nav.innerHTML = items.map(([page, href, label, svg]) =>
-    `<a href="${href}"${page === active ? ' aria-current="page"' : ""}>${svg}<span>${label}</span></a>`).join("");
+  nav.innerHTML = items.map(([page, href, label, svg, cls]) =>
+    `<a href="${href}"${cls ? ` class="${cls}"` : ""}${page === active ? ' aria-current="page"' : ""}>${svg}<span>${label}</span></a>`).join("");
   document.body.append(nav);
 })();

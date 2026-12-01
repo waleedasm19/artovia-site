@@ -65,3 +65,12 @@ python3 tools/build.py
 python3 -m http.server 8000
 ```
 ثم افتح http://localhost:8000
+
+## يوريا: المساعد الذكي (للمسجّلين فقط)
+- الواجهة: `tools/pages/yuria.html` و`assets/js/yuria.js` و`assets/css/yuria.css`، وزر بارز في منتصف شريط التطبيق السفلي (`assets/js/app-shell.js`).
+- الخادم: دالة Supabase `supabase/functions/yuria` (تتحقق من جلسة العضو، وتأخذ من الحد اليومي العام ١٠٠٠ سؤال بتوقيت الرياض، وتبحث في `data/ai-index.json`، وتبث الرد SSE، وتحفظ المحادثة).
+- الجداول والصلاحيات: `supabase/yuria.sql` (ai_conversations وai_messages بـ RLS، وai_usage_daily مع ai_take_quota).
+- النموذج قابل للتبديل من الأسرار: `AI_PROVIDER=gemini|openai_compat` و`AI_MODEL` (ومع openai_compat: `AI_BASE_URL` و`AI_API_KEY` لنموذج مفتوح على خادم خاص).
+- الفهرس `data/ai-index.json` يُبنى تلقائيًّا مع `python3 tools/build.py` من المقالات ومعلومة وصورة.
+- النشر: `python3 tools/deploy_yuria.py all` ثم `python3 tools/test_yuria.py` (يحتاجان SUPABASE_ACCESS_TOKEN بصلاحيات كتابة وGEMINI_API_KEY في البيئة).
+- الأيقونة: `python3 tools/make_yuria_icons.py /path/logo.jpg` يقصّ الرمز ويزيل الخلفية ويحدّث ترويسة الصفحة.

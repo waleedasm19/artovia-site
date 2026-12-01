@@ -8,7 +8,7 @@ APP_STARTUP = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "مؤسسة إرتوفيا الخيرية"
 NAV = [("index", "الرئيسية", "./"), ("library", "المكتبة", "library.html"), ("magazine", "مجلة المدار", "magazine.html"),
-       ("rawaq", "الرواق", "rawaq.html"), ("news", "الأخبار العلمية", "news.html"), ("maalouma", "معلومة وصورة", "maalouma.html"), ("world", "مقالات عالمية", "world.html"), ("writers", "الكتّاب", "writers.html"), ("knowledge", "معلومات عامة", "knowledge.html"), ("about", "عن المؤسسة", "about.html"), ("services", "خدماتنا", "services.html")]
+       ("rawaq", "الرواق", "rawaq.html"), ("news", "الأخبار العلمية", "news.html"), ("maalouma", "معلومة وصورة", "maalouma.html"), ("world", "مقالات عالمية", "world.html"), ("writers", "الكتّاب", "writers.html"), ("knowledge", "معلومات عامة", "knowledge.html"), ("about", "عن المؤسسة", "about.html"), ("services", "خدماتنا", "services.html"), ("yuria", "يوريا", "yuria.html")]
 
 ICONS = {
  "moon": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>',
@@ -205,4 +205,6 @@ if __name__ == "__main__":
         print("thumbs made:", make_thumbs.make())
     except ImportError as e:
         print("thumbs skipped (Pillow غير متاح):", e)
+    import build_ai_index
+    print("ai-index docs:", build_ai_index.make())
     build()

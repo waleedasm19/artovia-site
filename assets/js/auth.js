@@ -96,6 +96,9 @@
       const x = Object.fromEntries((extra || []).map((p) => [p.id, p]));
       return (data || []).map((m) => ({ ...m, bio: x[m.id]?.bio || "", country: x[m.id]?.country || "", avatar_url: x[m.id]?.avatar_url || "" }));
     },
+    /* يوريا: رمز الجلسة يُرسل إلى الدالة، والعميل لقراءة المحادثات وحذفها (RLS) */
+    client() { return sb; },
+    async token() { const { data } = await sb.auth.getSession(); return data.session?.access_token || null; },
     async setRole(id, role) { const { error } = await sb.rpc("admin_set_role", { target: id, new_role: role }); if (error) throw new Error(arErr(error)); },
     async fileUrl(bucket, path, view) { const { data, error } = await sb.storage.from(bucket).createSignedUrl(path, view ? 6 * 3600 : 600, view ? {} : { download: true }); if (error) throw new Error("الملف غير متاح الآن."); return data.signedUrl; }
   };
@@ -147,6 +150,8 @@
     async deleteArticle(id) { const d = db.get(); d.articles = d.articles.filter((a) => a.id != id); db.set(d); },
     async adminMembers() { const d = db.get(); return d.users.map((u) => ({ id: u.id, email: u.email, display_name: u.name, role: u.role, created_at: u.since, last_sign_in_at: null, bio: u.bio || "", country: u.country || "", avatar_url: u.avatar || "", articles: d.articles.filter((a) => a.author_id === u.id).length, approved: d.articles.filter((a) => a.author_id === u.id && a.status === "approved").length })); },
     async setRole(id, role) { if (id === user.id) throw new Error("لا يمكنك تغيير صلاحيتك أنت."); const d = db.get(); d.users.find((u) => u.id === id).role = role; db.set(d); },
+    client() { return null; },
+    async token() { return null; },
     async fileUrl(bucket, path) { const u = `${bucket}/${path}`; const r = await fetch(u, { method: "HEAD" }).catch(() => null); if (!r || !r.ok) throw new Error("سيُتاح التنزيل بعد رفع الملف إلى المخزن."); return u; }
   };
 
