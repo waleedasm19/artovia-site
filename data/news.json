@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:31:55Z",
+ "updated": "2026-12-01T18:24:45Z",
  "items": [
   {
    "field": "health",
@@ -240,6 +240,36 @@
    "orig": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
    "slug": "cygnus-xl-crs25-launch",
    "cover": "assets/img/news/cygnus-xl-crs25-launch.jpg"
+  },
+  {
+   "field": "space",
+   "title": "ما الأمر: نصائح مراقبة السماء لشهر ديسمبر 2026 من وكالة ناسا",
+   "summary": "زيارة مركبة فضائية، وزخة شهب، والقمر العملاق يوروبا كليبر يتأرجح بالقرب من الأرض، ويبلغ زخة شهب الجوزاء ذروتها تحت سماء مظلمة، وينتهي القمر العملاق في نهاية العام. يسلط الضوء على مراقبة السماء - نسخة طبق الأصل - مركبة فضائية متجهة إلى كوكب المشتري تتأرجح بالقرب من الأرض، ...",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "What’s Up: December 2026 Skywatching Tips from NASA"
+  },
+  {
+   "field": "space",
+   "title": "هابل يرصد بحر النجوم",
+   "summary": "مساحة من النجوم تلمع في قوس قزح من الألوان في هذه الصورة الملتقطة في 25 نوفمبر 2026 من تلسكوب هابل الفضائي التابع لناسا. تركز هذه الصورة، بالإضافة إلى صورتين أخريين، على منطقة من السماء باتجاه الانتفاخ المجري، وهي منطقة كروية مكتظة بالنجوم...",
+   "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Hubble Spots Sea of Stars"
+  },
+  {
+   "field": "physics",
+   "title": "هل يمكن أن تنقلب الجاذبية يومًا ما؟ تشير دراسة جديدة إلى أن ذلك قد يكون ممكنًا، في عالم الكم",
+   "summary": "في الأساس، الجاذبية تجذب. ولكن ماذا لو كان يمكن صد؟ تشير ورقة بحثية جديدة نُشرت في الأول من ديسمبر في مجلة Physical Review A إلى أن هذا قد يكون ممكنًا. وتعتمد الفكرة على ظاهرة التراكب الكمي، حيث يمكن للجسيم أن يتواجد في مزيج من اثنين…",
+   "url": "https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-01",
+   "orig": "Could gravity ever be flipped? New study suggests it could be possible—in the quantum realm"
   },
   {
    "field": "space",
