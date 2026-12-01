@@ -19,6 +19,7 @@
     const reduce = s.motion === "reduce" || (s.motion === "auto" && matchMedia("(prefers-reduced-motion: reduce)").matches);
     root.dataset.motion = reduce ? "reduce" : "full";
     const t = $(".ticker"); if (t) t.hidden = !s.ticker;
+    root.classList.toggle("no-ticker", !s.ticker);
     document.dispatchEvent(new CustomEvent("acf:settings", { detail: s }));
   }
   apply();
@@ -69,34 +70,41 @@
       W = cv.width = innerWidth * DPR; H = cv.height = innerHeight * DPR;
       cv.style.width = innerWidth + "px"; cv.style.height = innerHeight + "px";
       const n = Math.min(420, Math.round((innerWidth * innerHeight) / 4200));
-      stars = Array.from({ length: n }, () => ({ x: Math.random() * W, y: Math.random() * H, z: Math.random() * .9 + .1, r: Math.random() * 1.2 + .2, t: Math.random() * 6.28, s: Math.random() * .02 + .004, h: Math.random() < .08 ? (Math.random() < .5 ? "255,214,140" : "160,190,255") : "255,255,255" }));
+      stars = Array.from({ length: n }, () => ({ x: Math.random() * W, y: Math.random() * H, z: Math.random() * .9 + .1, r: Math.random() * 1.2 + .2, t: Math.random() * 6.28, s: Math.random() * .02 + .004, h: Math.random() < .08 ? (Math.random() < .5 ? "rgb(255,214,140)" : "rgb(160,190,255)") : "#fff" }));
     }
-    let shoot = null;
-    function frame() {
+    // أداء: ٣٠ إطارًا في الثانية بخطوة مضاعفة (السرعة المرئية نفسها)، وبلا إنشاء نصوص ألوان في كل إطار،
+    // ويبدأ الرسم بعد أن يهدأ المعالج حتى لا يزاحم أول ظهور للصفحة.
+    let shoot = null, last = 0;
+    const FRAME_MS = 1000 / 30, STEP = 2;
+    function frame(now = performance.now()) {
+      raf = requestAnimationFrame(frame);
+      if (now - last < FRAME_MS - 2) return;
+      last = now;
       ctx.clearRect(0, 0, W, H);
       const still = root.dataset.motion === "reduce";
       for (const s of stars) {
-        if (!still) s.t += s.s;
-        const a = .35 + Math.sin(s.t) * .3 * s.z + .3 * s.z;
-        ctx.fillStyle = `rgba(${s.h},${a})`;
+        if (!still) s.t += s.s * STEP;
+        ctx.globalAlpha = Math.max(0, Math.min(1, .35 + Math.sin(s.t) * .3 * s.z + .3 * s.z));
+        ctx.fillStyle = s.h;
         ctx.beginPath(); ctx.arc(s.x + mx * s.z * 18 * DPR, s.y + my * s.z * 18 * DPR, s.r * s.z * DPR * 1.2, 0, 6.283); ctx.fill();
       }
+      ctx.globalAlpha = 1;
       if (!still) {
-        if (!shoot && Math.random() < .003) shoot = { x: Math.random() * W, y: Math.random() * H * .5, l: 0, v: 14 * DPR };
+        if (!shoot && Math.random() < .003 * STEP) shoot = { x: Math.random() * W, y: Math.random() * H * .5, l: 0, v: 14 * DPR };
         if (shoot) {
-          shoot.l += 1; const x = shoot.x - shoot.l * shoot.v, y = shoot.y + shoot.l * shoot.v * .45;
+          shoot.l += STEP; const x = shoot.x - shoot.l * shoot.v, y = shoot.y + shoot.l * shoot.v * .45;
           const g = ctx.createLinearGradient(x, y, x + 120 * DPR, y - 54 * DPR);
           g.addColorStop(0, "rgba(255,240,200,.9)"); g.addColorStop(1, "rgba(255,240,200,0)");
           ctx.strokeStyle = g; ctx.lineWidth = 1.4 * DPR; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + 120 * DPR, y - 54 * DPR); ctx.stroke();
           if (shoot.l > 40) shoot = null;
         }
       }
-      raf = requestAnimationFrame(frame);
     }
-    size(); frame();
+    size();
+    (window.requestIdleCallback || ((f) => setTimeout(f, 200)))(() => { if (!document.hidden) frame(); }, { timeout: 1500 });
     addEventListener("resize", size);
     addEventListener("pointermove", (e) => { mx = e.clientX / innerWidth - .5; my = e.clientY / innerHeight - .5; }, { passive: true });
-    document.addEventListener("visibilitychange", () => { if (document.hidden) cancelAnimationFrame(raf); else frame(); });
+    document.addEventListener("visibilitychange", () => { cancelAnimationFrame(raf); if (!document.hidden) frame(); });
   }
 
   /* ---------- الظهور عند التمرير ---------- */
@@ -164,15 +172,24 @@
        <span class="btn btn-primary book-cta">${b.status === "done" && !b.review ? "اقرأ الكتاب الآن" : "تفاصيل الكتاب"}</span></div>
       <div class="book-meta"><span>${esc(b.type)}</span><span style="color:${f.color}">${esc(f.name || "")}</span><span>${esc(b.level)}</span></div></div></a>`;
   }
+  /* مصغّر WebP خفيف (tools/make_thumbs.py) بدل الصورة الأصلية في البطاقات، مع الرجوع للأصل إن لم يوجد بعد */
+  function thumb(url) {
+    const m = /^(.*?)assets\/img\/(maalouma|news)\/([\w.-]+)\.(?:jpe?g|png|webp)$/.exec(String(url || ""));
+    return m ? `${m[1]}assets/img/thumb/${m[2]}/${m[3]}.webp` : url;
+  }
+  function thumbImg(url, attrs = "") {
+    const t = thumb(url), fb = t !== url ? ` data-full="${esc(url)}" onerror="this.onerror=null;this.src=this.dataset.full"` : "";
+    return `<img src="${esc(t)}"${fb} ${attrs}>`;
+  }
   function newsCard(i, F, feature = false) {
     const f = F[i.field] || {};
     return `<a class="news-card reveal${feature ? " news-feature" : ""}${i.cover ? " has-cover" : ""}" href="article.html?id=${esc(i.slug)}" style="--c:${f.color}">
-      ${i.cover ? `<div class="cover"><img src="${esc(i.cover)}" alt="" loading="lazy" width="1600" height="900"></div>` : ""}
+      ${i.cover ? `<div class="cover">${thumbImg(i.cover, 'alt="" loading="lazy" decoding="async" width="1600" height="900"')}</div>` : ""}
       <div class="top"><span class="chip">${esc(f.name || i.field)}</span><time datetime="${esc(i.date)}">${ago(i.date)}</time></div>
       <h3>${esc(i.title)}</h3>
       ${i.summary ? `<p>${esc(i.summary)}</p>` : ""}
       <div class="src"><span>اقرأ المقال كاملًا</span>${ICON.arrow || ""}</div></a>`;
   }
 
-  window.ACF = { $, $$, store, apply, getJSON, fieldsP, arNum, arDate, ago, esc, toast, observe, tilt, bookCard, newsCard, ICON, BASE };
+  window.ACF = { $, $$, store, apply, getJSON, fieldsP, arNum, arDate, ago, esc, toast, observe, tilt, bookCard, newsCard, thumb, thumbImg, ICON, BASE };
 })();

@@ -473,7 +473,10 @@
     const img = btn.querySelector(".story-avatar img");
     const avatar = btn.querySelector(".story-avatar");
     if (img) {
-      img.src = cover || `${ACF.BASE || ""}assets/img/emblem-sm.png`;
+      // الأيقونة صغيرة (40px): نكتفي بالمصغّر بدل الصورة الكاملة، ونرجع للأصل إن لم يوجد بعد
+      const small = cover && ACF.thumb ? ACF.thumb(cover) : cover;
+      img.onerror = small !== cover ? () => { img.onerror = null; img.src = cover; } : null;
+      img.src = small || `${ACF.BASE || ""}assets/img/emblem-sm.png`;
       img.width = 40;
       img.height = 40;
     }

@@ -11,7 +11,12 @@
   const show = () => { try { return JSON.parse(localStorage.getItem("acf-settings") || "{}").quotes !== false; } catch { return true; } };
 
   let items = [], i = 0, timer = 0, start = 0, left = 0, dur = 0, hold = false;
-  document.addEventListener("acf:settings", (e) => { bar.hidden = e.detail.quotes === false || !items.length; });
+  // الشريط ظاهر بمساحته المحجوزة من أول رسم (لا يدفع الصفحة للأسفل عند وصول الاقتباسات)، ويختفي فقط إن أُطفئ أو تعذّر التحميل
+  let loaded = false;
+  document.addEventListener("acf:settings", (e) => {
+    root.classList.toggle("no-quotes", e.detail.quotes === false);
+    bar.hidden = e.detail.quotes === false || (loaded && !items.length);
+  });
 
   function slide(q, n) {
     const words = esc(q.q).split(/\s+/).map((w, k) => `<span style="--i:${k}">${w}</span>`).join(" ");
@@ -51,10 +56,10 @@
   document.addEventListener("visibilitychange", () => setHold(document.hidden));
 
   fetch(`${BASE}data/quotes.json`, { cache: "no-cache" }).then((r) => r.json()).then((d) => {
-    items = (d.items || []).filter((q) => q.q && q.href);
-    if (!items.length) return;
+    items = (d.items || []).filter((q) => q.q && q.href); loaded = true;
+    if (!items.length) { bar.hidden = true; return; }
     bar.hidden = !show();
     // يبدأ كل زائر من موضع مختلف قليلًا في اليوم، فلا يرى الجميع الاقتباس نفسه أولًا
     go(Math.floor(Math.random() * items.length));
-  }).catch(() => {});
+  }).catch(() => { loaded = true; bar.hidden = true; });
 })();

@@ -10,14 +10,19 @@
   const src = (s) => (narrow && s.small) ? s.small : s.img;
 
   const stage = document.createElement("div"); stage.className = "hero-slides"; stage.setAttribute("aria-hidden", "true");
-  stage.innerHTML = S.map((s, i) => `<img alt="" decoding="async" data-src="${esc(src(s))}" style="object-position:${esc(s.pos || "50% 50%")}"${i === 0 ? ` src="${esc(src(s))}" class="on"` : ""}>`).join("");
-  hero.querySelector(".front-hero-image")?.replaceWith(stage);
+  // الصورة الأولى مكتوبة في الصفحة (tools/build.py) وتُرسم فورًا: إن طابقت الشريحة الأولى صارت هي الشريحة الأولى نفسها
+  // (فلا تُنزَّل مرتين ولا يتأخر أول رسم)، وتبقى في مكانها تحت بقية الشرائح.
+  const first = hero.querySelector(".front-hero-image"), pic = first?.closest("picture");
+  const reuse = !!(pic && first.currentSrc && first.currentSrc.endsWith(src(S[0])));
+  stage.innerHTML = S.map((s, i) => reuse && i === 0 ? "" : `<img alt="" decoding="async" data-src="${esc(src(s))}" style="object-position:${esc(s.pos || "50% 50%")}"${i === 0 ? ` src="${esc(src(s))}" class="on"` : ""}>`).join("");
+  if (reuse) { pic.after(stage); stage.classList.add("over-first"); } else (pic || first)?.replaceWith(stage);
+  if (reuse) first.classList.add("hero-first", "on");
   const cap = document.createElement("a"); cap.className = "hero-cap"; cap.target = "_blank"; cap.rel = "noopener";
   const dots = document.createElement("div"); dots.className = "hero-dots"; dots.setAttribute("aria-hidden", "true");
   dots.innerHTML = S.map(() => "<i></i>").join("");
   hero.append(cap, dots);
 
-  const imgs = [...stage.children], marks = [...dots.children];
+  const imgs = reuse ? [first, ...stage.children] : [...stage.children], marks = [...dots.children];
   const load = (k) => new Promise((res) => {
     const im = imgs[k]; if (!im) return res();
     if (im.complete && im.src) return res();
