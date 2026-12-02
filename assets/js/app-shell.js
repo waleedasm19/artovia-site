@@ -2,6 +2,17 @@
 (() => {
   "use strict";
   const root = document.documentElement;
+  // زر الرجوع: إن جئنا من صفحة أخرى في الموقع نرجع في التاريخ (يحفظ موضع التمرير)، وإلا نذهب إلى الصفحة الأم
+  window.ACFBack = (fallback) => {
+    let same = false;
+    try { const r = document.referrer; same = !!r && new URL(r).origin === location.origin; } catch { /* */ }
+    if (same && history.length > 1) history.back(); else location.href = fallback || "./";
+  };
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest?.("[data-back]");
+    if (!b || e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return;
+    e.preventDefault(); window.ACFBack(b.getAttribute("href") || b.dataset.fallback);
+  });
   let inApp = false; try { inApp = !!sessionStorage.getItem("acf-app"); } catch { /* */ }
   const appMode = inApp || root.classList.contains("app-mode") || matchMedia("(display-mode: standalone)").matches || !!navigator.standalone;
   // بعد التثبيت لا نعرض أي دعوة للتثبيت: داخل التطبيق ولا في المتصفح نفسه
@@ -55,6 +66,7 @@
   if (!appMode) return;
 
   const here = (location.pathname.split("/").pop() || "index.html").replace(/\?.*$/, "");
+  if (here === "yuria.html") return; // يوريا بملء الشاشة: بلا شريط سفلي
   const icon = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   const items = [
     ["index.html", "./", "الرئيسية", icon('<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/>')],

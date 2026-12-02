@@ -40,7 +40,7 @@ Deno.serve(async (req) => {
   if (ue || !user) return json(req, 401, { error: "auth", message: "سجّل دخولك عشان تستخدم يوريا" });
 
   // ٢) الطلب
-  let body: { conversation_id?: string; message?: string };
+  let body: { conversation_id?: string; message?: string; length?: string };
   try { body = await req.json(); } catch { return json(req, 400, { error: "bad_json" }); }
   const message = String(body.message || "").trim();
   if (!message) return json(req, 400, { error: "empty", message: "اكتب سؤالك أولًا." });
@@ -84,6 +84,14 @@ Deno.serve(async (req) => {
 
   const { data: um } = await admin.from("ai_messages").insert({ conversation_id: convId, user_id: user.id, role: "user", content: message }).select("id").single();
 
+  // طول الإجابة المطلوب من إعدادات يوريا في التطبيق (تلميح فقط؛ الدقة تبقى الأولوية)
+  const len = ["short", "medium", "long"].includes(String(body.length)) ? String(body.length) : "medium";
+  const LEN = {
+    short: { max: 500, hint: "\n\nتعليمة الطول: أجب بإيجاز شديد: فقرة أو فقرتان قصيرتان على الأكثر، بلا مقدمات ولا تكرار." },
+    medium: { max: 1200, hint: "" },
+    long: { max: 2400, hint: "\n\nتعليمة الطول: فصّل الإجابة بعمق ومنهجية: أقسام قصيرة بعناوين أو نقاط، مع الأسباب والأمثلة والفروق الدقيقة، دون حشو." },
+  }[len]!;
+
   // ٧) البث
   const provider = getProvider();
   const enc = new TextEncoder();
@@ -95,7 +103,7 @@ Deno.serve(async (req) => {
       const usage: Usage = {};
       let text = "";
       try {
-        for await (const t of provider.stream({ system: SYSTEM, turns }, usage, ctrl.signal)) { text += t; send("delta", { t }); }
+        for await (const t of provider.stream({ system: SYSTEM + LEN.hint, turns, maxTokens: LEN.max }, usage, ctrl.signal)) { text += t; send("delta", { t }); }
         if (!text.trim()) throw new Error("empty answer");
         const used = sources.filter((s) => text.includes(`[${s.n}]`));
         const { data: m } = await admin.from("ai_messages").insert({

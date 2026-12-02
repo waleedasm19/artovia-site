@@ -8,9 +8,26 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const SUGGEST = ["ليش زحل يطفو لو وُجد حوض ماء كبير بما يكفي؟", "اشرح لي الصفر المطلق ببساطة", "وش آخر الأخبار العلمية في موقع إرتوفيا؟", "كيف اكتُشف البنسلين؟"];
   let A, sb, user, convs = [], current = null, busy = false, ctrl = null;
-  const LS = () => "yuria-current-" + (user?.id || "");
+  /* إعدادات يوريا (محفوظة في هذا الجهاز): طول الإجابة، حجم الخط، المقدّمة، الاهتزاز، المصادر */
+  const DEF = { len: "medium", font: "md", intro: true, vibrate: true, sources: true };
+  const load = () => { try { return { ...DEF, ...JSON.parse(localStorage.getItem("yuria-settings") || "{}") }; } catch { return { ...DEF }; } };
+  let S = load();
+  const save = () => { try { localStorage.setItem("yuria-settings", JSON.stringify(S)); } catch { /* */ } };
+  const applyPrefs = () => {
+    const r = $("yuria");
+    r.classList.toggle("f-sm", S.font === "sm"); r.classList.toggle("f-lg", S.font === "lg"); r.classList.toggle("nosrc", !S.sources);
+    document.querySelectorAll("#yuria-sheet .ys-seg").forEach((g) => g.querySelectorAll("button").forEach((b) => b.setAttribute("aria-checked", String(S[g.dataset.key] === b.dataset.v))));
+    document.querySelectorAll("#yuria-sheet .ys-switch").forEach((b) => b.setAttribute("aria-checked", String(!!S[b.dataset.key])));
+  };
+  try { localStorage.removeItem("yuria-current-" + (user?.id || "")); } catch { /* */ }
 
   document.addEventListener("DOMContentLoaded", init);
+  // الشاشة الفعلية فوق لوحة المفاتيح (iOS لا يصغّر نافذة الصفحة)
+  const vv = window.visualViewport;
+  const fit = () => { if (vv) { document.getElementById("yuria")?.style.setProperty("--yvh", vv.height + "px"); if (vv.offsetTop) scrollTo(0, 0); } };
+  vv?.addEventListener("resize", fit); vv?.addEventListener("scroll", fit);
+  // كل دخول إلى يوريا يبدأ بمحادثة جديدة (حتى عند الرجوع من الذاكرة المؤقتة للمتصفح)؛ المحادثات السابقة تبقى في القائمة
+  addEventListener("pageshow", (e) => { if (e.persisted && !busy && user) { setCurrent(null); showEmpty(); loadConvs(); } });
 
   async function init() {
     A = window.ACFAuth; if (!A) return;
@@ -23,6 +40,7 @@
     const body = $("yuria-body");
     const signed = !!user && A.live;
     document.body.classList.toggle("yuria-signed", signed);
+    applyPrefs(); fit(); wireSheet(); renderAccount();
     for (const id of ["yuria-form", "yuria-list-btn", "yuria-new", "yuria-note"]) $(id).hidden = !signed;
     if (!signed) {
       body.innerHTML = A.gate("تحدّث مع يوريا", "سجّل دخولك عشان تستخدم يوريا") +
@@ -31,10 +49,7 @@
     }
     sb = A.client();
     wire();
-    loadConvs().then(() => {
-      let keep = null; try { keep = localStorage.getItem(LS()); } catch { /* */ }
-      if (keep && convs.some((c) => c.id === keep)) openConv(keep); else showEmpty();
-    });
+    setCurrent(null); showEmpty(); loadConvs();   // دائمًا محادثة جديدة فارغة، ولا يُنشأ شيء في الخادم قبل أول رسالة
   }
 
   let wired = false;
@@ -49,13 +64,14 @@
     $("yuria-list-btn").addEventListener("click", () => ($("yuria-drawer").hidden ? openDrawer() : closeDrawer()));
     $("yuria-drawer-close").addEventListener("click", closeDrawer);
     $("yuria-scrim").addEventListener("click", closeDrawer);
-    addEventListener("keydown", (e) => { if (e.key === "Escape") closeDrawer(); });
-    $("yuria-clear-all").addEventListener("click", async () => {
+    addEventListener("keydown", (e) => { if (e.key === "Escape") { closeDrawer(); closeSheet(); } });
+    const clearAll = async () => {
       if (!convs.length || !confirm("حذف كل محادثاتك مع يوريا نهائيًّا؟")) return;
       const { error } = await sb.from("ai_conversations").delete().eq("user_id", user.id);
       if (error) return toast("تعذّر الحذف، حاول مجددًا.");
-      convs = []; setCurrent(null); renderConvs(); showEmpty(); closeDrawer(); toast("حُذفت كل المحادثات.");
-    });
+      convs = []; setCurrent(null); renderConvs(); showEmpty(); closeDrawer(); closeSheet(); toast("حُذفت كل المحادثات.");
+    };
+    $("yuria-clear-all").addEventListener("click", clearAll); $("ys-clear").addEventListener("click", clearAll);
     $("yuria-convs").addEventListener("click", async (e) => {
       const del = e.target.closest("[data-del]"), open = e.target.closest("[data-open]");
       if (del) {
@@ -69,9 +85,34 @@
     });
   }
 
+  /* ورقة الإعدادات */
+  let sheetWired = false;
+  function wireSheet() {
+    if (sheetWired) return; sheetWired = true;
+    $("yuria-settings-btn").addEventListener("click", () => { closeDrawer(); renderAccount(); applyPrefs(); $("yuria-sheet-wrap").hidden = false; $("ys-close").focus(); });
+    $("ys-close").addEventListener("click", closeSheet); $("yuria-sheet-scrim").addEventListener("click", closeSheet);
+    $("yuria-sheet").addEventListener("click", (e) => {
+      const seg = e.target.closest(".ys-seg button"), sw = e.target.closest(".ys-switch");
+      if (seg) { S[seg.parentNode.dataset.key] = seg.dataset.v; }
+      else if (sw) { S[sw.dataset.key] = !S[sw.dataset.key]; if (sw.dataset.key === "vibrate" && S.vibrate) { try { navigator.vibrate?.(20); } catch { /* */ } } }
+      else return;
+      save(); applyPrefs();
+    });
+  }
+  function closeSheet() { const w = $("yuria-sheet-wrap"); if (w) w.hidden = true; }
+  function renderAccount() {
+    const box = $("ys-account"); if (!box) return;
+    const signed = !!user && A?.live;
+    $("ys-clear").hidden = !signed;
+    box.innerHTML = signed
+      ? `<div><b>${esc(user.name || "حسابي")}</b><small>${esc(user.email || "")}</small></div><button type="button" id="ys-out">تسجيل الخروج</button>`
+      : `<div><b>لم تسجّل دخولك</b><small>سجّل دخولك لتستخدم يوريا وتحفظ محادثاتك</small></div><a href="account.html?next=yuria.html">دخول</a>`;
+    $("ys-out")?.addEventListener("click", async () => { await A.signOut(); closeSheet(); });
+  }
+
   function openDrawer() { $("yuria-drawer").hidden = false; $("yuria-scrim").hidden = false; $("yuria-list-btn").setAttribute("aria-expanded", "true"); loadConvs(); }
   function closeDrawer() { $("yuria-drawer").hidden = true; $("yuria-scrim").hidden = true; $("yuria-list-btn")?.setAttribute("aria-expanded", "false"); }
-  function setCurrent(id) { current = id; try { id ? localStorage.setItem(LS(), id) : localStorage.removeItem(LS()); } catch { /* */ } renderConvs(); }
+  function setCurrent(id) { current = id; renderConvs(); }
   const toast = (m) => window.ACF?.toast ? window.ACF.toast(m) : alert(m);
 
   async function loadConvs() {
@@ -153,8 +194,8 @@
     return out.join("");
   }
   function scrollEnd(force) {
-    const se = document.scrollingElement;
-    const near = se.scrollHeight - se.scrollTop - innerHeight < 220;
+    const se = $("yuria-body"); if (!se) return;
+    const near = se.scrollHeight - se.scrollTop - se.clientHeight < 220;
     if (force || near) se.scrollTo({ top: se.scrollHeight, behavior: force ? "auto" : "smooth" });
   }
 
@@ -171,7 +212,7 @@
       ctrl = new AbortController();
       const res = await fetch(FN, { method: "POST", signal: ctrl.signal,
         headers: { "Content-Type": "application/json", Authorization: "Bearer " + token, apikey: C.supabaseKey },
-        body: JSON.stringify({ conversation_id: current, message: q }) });
+        body: JSON.stringify({ conversation_id: current, message: q, length: S.len }) });
       if (!res.ok || !res.body) {
         const j = await res.json().catch(() => ({}));
         if (res.status === 401) { toast(j.message || "سجّل دخولك عشان تستخدم يوريا"); user = null; start(); return; }

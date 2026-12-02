@@ -9,7 +9,13 @@
   const here = (location.pathname.split("/").pop() || "index.html");
   const onYuria = here === PAGE;
   const reduced = () => matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.dataset.motion === "reduce";
-  const buzz = (p) => { try { navigator.vibrate && navigator.vibrate(p); } catch { /* */ } };
+  const prefs = () => { try { return JSON.parse(localStorage.getItem("yuria-settings") || "{}"); } catch { return {}; } };
+  const buzz = (p) => { if (prefs().vibrate === false) return; try { navigator.vibrate && navigator.vibrate(p); } catch { /* */ } };
+  // الدخول: بمقدّمة سينمائية، أو مباشرة إن أطفأها المستخدم من إعدادات يوريا
+  const enter = () => {
+    if (prefs().intro === false) { try { sessionStorage.setItem("yuria-arrive", "1"); } catch { /* */ } location.href = PAGE; return; }
+    play();
+  };
 
   /* ===== المقدّمة ===== */
   const CSS = `
@@ -163,7 +169,7 @@
     const complete = () => {
       active = false; fired = true; btn.classList.remove("holding"); btn.classList.add("entered");
       buzz([80, 40, 160]);
-      setTimeout(() => play(), 90);
+      setTimeout(enter, 90);
       setTimeout(() => { btn.classList.remove("entered"); bar.style.strokeDashoffset = ""; }, 3200);
     };
     btn.addEventListener("contextmenu", (e) => e.preventDefault());
@@ -175,14 +181,14 @@
     btn.addEventListener("lostpointercapture", () => { if (active) cancel(); });
     btn.addEventListener("click", (e) => {
       e.preventDefault();
-      if (e.detail === 0 && !fired) { play(); return; }      // نقرة من لوحة المفاتيح: دخول مباشر
+      if (e.detail === 0 && !fired) { enter(); return; }      // نقرة من لوحة المفاتيح: دخول مباشر
       if (btn._tap) { btn._tap = false; if (!onYuria) hint(btn); }
     });
     btn.addEventListener("keydown", (e) => {
       if ((e.key === "Enter" || e.key === " ") && !e.repeat) { e.preventDefault(); begin(true); }
     });
     btn.addEventListener("keyup", (e) => {
-      if ((e.key === "Enter" || e.key === " ") && viaKey) { const was = active; cancel(); if (was && !fired) play(); } // الإفلات المبكر من لوحة المفاتيح يدخل أيضًا
+      if ((e.key === "Enter" || e.key === " ") && viaKey) { const was = active; cancel(); if (was && !fired) enter(); } // الإفلات المبكر من لوحة المفاتيح يدخل أيضًا
     });
   }
 
@@ -193,9 +199,9 @@
     document.addEventListener("click", (e) => {
       const a = e.target.closest?.(`a[href="${PAGE}"]`);
       if (!a || a.classList.contains("tab-yuria") || onYuria || e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return;
-      e.preventDefault(); play();
+      e.preventDefault(); enter();
     });
   };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
-  window.YuriaIntro = { play };
+  window.YuriaIntro = { play, enter };
 })();

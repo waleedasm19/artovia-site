@@ -1,28 +1,59 @@
-<!--{"title":"يوريا: مساعد إرتوفيا الذكي","desc":"اسأل يوريا، المساعد الذكي لمؤسسة إرتوفيا الخيرية: إجابات علمية دقيقة بالعربية مع روابط مقالات الموقع.","nav":"yuria","scripts":["yuria.js"],"styles":["yuria.css"]}-->
+<!--{"title":"يوريا: مساعد إرتوفيا الذكي","desc":"اسأل يوريا، المساعد الذكي لمؤسسة إرتوفيا الخيرية: إجابات علمية دقيقة بالعربية مع روابط مقالات الموقع.","nav":"yuria","bare":true,"themeColor":"#0b0c10","viewportExtra":", interactive-widget=resizes-content","scripts":["yuria.js"],"styles":["yuria.css"]}-->
 <section class="yuria" id="yuria">
  <header class="yuria-top">
-  <button type="button" class="yuria-icon-btn" id="yuria-list-btn" aria-label="محادثاتي" aria-expanded="false" aria-controls="yuria-drawer" hidden>
-   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+  <button type="button" class="yuria-icon-btn back-btn" data-back data-fallback="./" id="yuria-exit" aria-label="خروج من يوريا" title="خروج">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
   </button>
   <h1 class="yuria-brand"><span class="sr-only">يوريا</span><img class="yuria-mark" src="assets/app/yuria-badge-96.webp" srcset="assets/app/yuria-badge-64.webp 64w, assets/app/yuria-badge-96.webp 96w" sizes="34px" alt="" width="34" height="34"><i class="yuria-live" aria-hidden="true"></i></h1>
-  <button type="button" class="yuria-icon-btn" id="yuria-new" aria-label="محادثة جديدة" title="محادثة جديدة" hidden>
-   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
-  </button>
+  <div class="yuria-tools">
+   <button type="button" class="yuria-icon-btn" id="yuria-new" aria-label="محادثة جديدة" title="محادثة جديدة" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+   </button>
+   <button type="button" class="yuria-icon-btn" id="yuria-list-btn" aria-label="محادثاتي" aria-expanded="false" aria-controls="yuria-drawer" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+   </button>
+   <button type="button" class="yuria-icon-btn" id="yuria-settings-btn" aria-label="إعدادات يوريا" title="إعدادات يوريا" aria-controls="yuria-sheet">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>
+   </button>
+  </div>
  </header>
+ <div class="yuria-body" id="yuria-body" aria-live="polite">
+  <div class="yuria-loading">جارٍ التحميل…</div>
+ </div>
+ <form class="yuria-composer" id="yuria-form" hidden>
+  <textarea id="yuria-input" rows="1" maxlength="2000" placeholder="اسأل يوريا عن أي شيء في العلم…" aria-label="سؤالك" dir="auto" enterkeyhint="send"></textarea>
+  <button type="submit" class="yuria-send" id="yuria-send" aria-label="إرسال">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>
+  </button>
+ </form>
+ <p class="yuria-note" id="yuria-note" hidden>يوريا يجتهد في الدقة وقد يخطئ؛ تحقّق من المصادر المرفقة في المسائل المهمة.</p>
+
  <aside class="yuria-drawer" id="yuria-drawer" aria-label="محادثاتي" hidden>
   <div class="yuria-drawer-head"><b>محادثاتي</b><button type="button" class="yuria-icon-btn" id="yuria-drawer-close" aria-label="إغلاق">×</button></div>
   <ul class="yuria-convs" id="yuria-convs"></ul>
   <button type="button" class="yuria-clear" id="yuria-clear-all">حذف كل المحادثات</button>
  </aside>
  <div class="yuria-scrim" id="yuria-scrim" hidden></div>
- <div class="yuria-body" id="yuria-body" aria-live="polite">
-  <div class="yuria-loading">جارٍ التحميل…</div>
+
+ <div class="yuria-sheet-wrap" id="yuria-sheet-wrap" hidden>
+  <div class="yuria-scrim on" id="yuria-sheet-scrim"></div>
+  <section class="yuria-sheet" id="yuria-sheet" role="dialog" aria-modal="true" aria-labelledby="ys-title">
+   <div class="ys-grab" aria-hidden="true"></div>
+   <div class="ys-head"><h2 id="ys-title">إعدادات يوريا</h2><button type="button" class="yuria-icon-btn" id="ys-close" aria-label="إغلاق">×</button></div>
+   <div class="ys-body">
+    <div class="ys-row"><div class="ys-label"><b>طول الإجابة</b><small>يوجّه يوريا إلى الإيجاز أو التفصيل</small></div>
+     <div class="ys-seg" data-key="len" role="radiogroup" aria-label="طول الإجابة"><button type="button" role="radio" data-v="short">موجز</button><button type="button" role="radio" data-v="medium">متوسط</button><button type="button" role="radio" data-v="long">مفصّل</button></div></div>
+    <div class="ys-row"><div class="ys-label"><b>حجم الخط</b></div>
+     <div class="ys-seg" data-key="font" role="radiogroup" aria-label="حجم الخط"><button type="button" role="radio" data-v="sm">صغير</button><button type="button" role="radio" data-v="md">عادي</button><button type="button" role="radio" data-v="lg">كبير</button></div></div>
+    <div class="ys-row"><div class="ys-label"><b>مقدّمة الدخول</b><small>الحركة السينمائية عند الدخول إلى يوريا</small></div>
+     <button type="button" class="ys-switch" role="switch" data-key="intro" aria-label="مقدّمة الدخول"><i></i></button></div>
+    <div class="ys-row"><div class="ys-label"><b>الاهتزاز</b><small>نبضات الضغط المطوّل على زر يوريا</small></div>
+     <button type="button" class="ys-switch" role="switch" data-key="vibrate" aria-label="الاهتزاز"><i></i></button></div>
+    <div class="ys-row"><div class="ys-label"><b>إظهار المصادر</b><small>بطاقات روابط المقالات تحت الإجابة</small></div>
+     <button type="button" class="ys-switch" role="switch" data-key="sources" aria-label="إظهار المصادر"><i></i></button></div>
+    <div class="ys-account" id="ys-account"></div>
+    <button type="button" class="yuria-clear" id="ys-clear" hidden>حذف كل محادثاتي</button>
+   </div>
+  </section>
  </div>
- <form class="yuria-composer" id="yuria-form" hidden>
-  <textarea id="yuria-input" rows="1" maxlength="2000" placeholder="اسأل يوريا عن أي شيء في العلم…" aria-label="سؤالك" dir="auto"></textarea>
-  <button type="submit" class="yuria-send" id="yuria-send" aria-label="إرسال">
-   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>
-  </button>
- </form>
- <p class="yuria-note" id="yuria-note" hidden>يوريا يجتهد في الدقة وقد يخطئ؛ تحقّق من المصادر المرفقة في المسائل المهمة.</p>
 </section>

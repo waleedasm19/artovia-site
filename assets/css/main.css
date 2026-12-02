@@ -669,3 +669,8 @@ p{margin:0 0 1em}
 .ref-list a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px}
 .ref-list a:hover{color:var(--accent);text-decoration-color:var(--accent)}
 .ref-meta{display:block;font-size:.78rem;color:var(--ink-3);margin-top:2px}
+
+/* زر الرجوع في الترويسة (الصفحات الداخلية): عند بداية السطر، سهم يشير لليمين في RTL */
+.site-header .back-btn{flex:0 0 auto;margin-inline-end:-6px}
+.site-header .back-btn svg{width:22px;height:22px}
+@media (max-width:760px){.site-header .back-btn+.brand>span small{display:none}.site-header .back-btn+.brand b{font-size:.9rem}}

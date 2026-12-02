@@ -46,7 +46,18 @@ def services_grid():
         return '<p class="empty">لا توجد خدمات معروضة حاليًا.</p>'
     return '<div class="services-grid">' + "".join(cards) + "</div>"
 
-def header(nav):
+# أين يعود زر الرجوع حين لا يوجد تاريخ تصفّح داخل الموقع (فتح مباشر من رابط خارجي أو إشعار)
+BACK_PARENT = {"article.html": "news.html", "essay.html": "world.html", "book.html": "library.html", "field.html": "library.html",
+               "reader.html": "library.html"}
+BACK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+
+def back_btn(page):
+    """زر الرجوع في كل صفحة داخلية (ليس الرئيسية): يعمل في المتصفح وفي التطبيق المثبّت حيث لا زر رجوع للمتصفح."""
+    if not page or page == "index.html":
+        return ""
+    return f'<a class="icon-btn back-btn" href="{BACK_PARENT.get(page, "./")}" data-back aria-label="رجوع" title="رجوع">{BACK_ICON}</a>\n '
+
+def header(nav, page=""):
     parts = []
     for k, title, href in NAV:
         cur = ' aria-current="page"' if k == nav else ""
@@ -58,7 +69,7 @@ def header(nav):
     return f'''<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 <div class="nebula" aria-hidden="true"></div><canvas id="stars" aria-hidden="true"></canvas>
 <header class="site-header"><div class="wrap nav">
- <a class="brand" href="./" aria-label="{SITE}، الصفحة الرئيسية"><img src="assets/img/emblem-sm.png?v=2" alt="" width="46" height="46"><span><b>{SITE}</b><small>ACF</small></span></a>
+ {back_btn(page)}<a class="brand" href="./" aria-label="{SITE}، الصفحة الرئيسية"><img src="assets/img/emblem-sm.png?v=2" alt="" width="46" height="46"><span><b>{SITE}</b><small>ACF</small></span></a>
  <ul class="nav-links" id="nav-links">{links}</ul>
  <div class="nav-tools">
   <button class="icon-btn theme-btn" type="button" aria-label="تبديل المظهر الليلي والنهاري">{ICONS["moon"]}</button>
@@ -154,10 +165,10 @@ def build():
 <html lang="ar" dir="rtl" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover{meta.get("viewportExtra", "")}">
 <title>{title}</title>
 <meta name="description" content="{meta["desc"]}">
-<meta name="theme-color" content="#0c0e11">
+<meta name="theme-color" content="{meta.get("themeColor", "#0c0e11")}">
 <meta property="og:title" content="{title}"><meta property="og:description" content="{meta["desc"]}">
 {"" if name in PARAM_PAGES else f'<link rel="canonical" href="{DOMAIN}{"" if name == "index.html" else name}"><meta property="og:url" content="{DOMAIN}{"" if name == "index.html" else name}">'}
 <meta property="og:type" content="website"><meta property="og:locale" content="ar_AR"><meta property="og:image" content="{DOMAIN}assets/img/og.jpg?v=2">
@@ -177,7 +188,7 @@ def build():
 </head>
 <body class="page-{name[:-5]}">
 {SPLASH}
-{"" if meta.get("bare") else header(meta.get("nav", ""))}
+{"" if meta.get("bare") else header(meta.get("nav", ""), name)}
 <main id="main">
 {body.strip()}
 </main>
