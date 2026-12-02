@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:59:58Z",
+ "updated": "2026-12-02T07:07:40Z",
  "items": [
   {
    "field": "health",
@@ -240,6 +240,26 @@
    "orig": "How life recovered from Earth's worst one-day disaster",
    "slug": "kpg-corral-bluffs-trace-fossils",
    "cover": "assets/img/news/kpg-corral-bluffs-trace-fossils.jpg"
+  },
+  {
+   "field": "space",
+   "title": "2026 2 ديسمبر – حالة أبيل الغريبة 35",
+   "summary": "APOD Science APOD APOD: 2026 2 ديسمبر - ... فهرس التقديمات لأرشيف APOD اليوم، فهرس البحث، التقويم RSS التعليم حول مناقشة APOD علم الفلك صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-02",
+   "orig": "APOD: 2026 December 2 – The Curious Case of Abell 35"
+  },
+  {
+   "field": "space",
+   "title": "ظلال الخريف والشتاء في اليابان",
+   "summary": "تساقطت الثلوج في بداية الموسم على الجبال التي كانت منحدراتها لا تزال مشوبة بلون الخريف.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-02",
+   "orig": "Shades of Autumn and Winter in Japan"
   },
   {
    "field": "health",
