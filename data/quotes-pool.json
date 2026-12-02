@@ -900,6 +900,132 @@
    "href": "essay.html?id=boredom-on-mars",
    "kind": "world",
    "added": "2026-11-29"
+  },
+  {
+   "id": "w-on-saving-time-1",
+   "q": "لا شيء لنا يا لوكيليوس إلا الوقت.",
+   "by": "لوكيوس أنّايوس سينيكا",
+   "src": "في ادّخار الوقت",
+   "href": "essay.html?id=on-saving-time",
+   "kind": "world",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "w-on-saving-time-2",
+   "q": "بينما نؤجّل، تمضي الحياة مسرعة.",
+   "by": "لوكيوس أنّايوس سينيكا",
+   "src": "في ادّخار الوقت",
+   "href": "essay.html?id=on-saving-time",
+   "kind": "world",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "w-on-saving-time-3",
+   "q": "أشد الخسارة عارًا ما كان سببه الإهمال.",
+   "by": "لوكيوس أنّايوس سينيكا",
+   "src": "في ادّخار الوقت",
+   "href": "essay.html?id=on-saving-time",
+   "kind": "world",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "w-one-leg-1",
+   "q": "حكمة «أصغر الهموم أسوؤها» يستعملها، أو يسيء استعمالها، أحيانًا أناس ليس لديهم إلا أصغر الهموم.",
+   "by": "جي. كي. تشسترتون",
+   "src": "مزايا الساق الواحدة",
+   "href": "essay.html?id=one-leg",
+   "kind": "world",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "w-darwin-among-machines-1",
+   "q": "الآلات تكسب أرضًا علينا يومًا بعد يوم.",
+   "by": "صامويل بتلر",
+   "src": "داروين بين الآلات",
+   "href": "essay.html?id=darwin-among-machines",
+   "kind": "world",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "w-darwin-among-machines-2",
+   "q": "في مسار العصور سنجد أنفسنا الجنس الأدنى.",
+   "by": "صامويل بتلر",
+   "src": "داروين بين الآلات",
+   "href": "essay.html?id=darwin-among-machines",
+   "kind": "world",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "w-of-innovations-1",
+   "q": "من لا يأخذ بالعلاجات الجديدة فليتوقع شرورًا جديدة.",
+   "by": "فرانسيس بيكون",
+   "src": "في التجديد",
+   "href": "essay.html?id=of-innovations",
+   "kind": "world",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "w-of-innovations-2",
+   "q": "التمسك العنيد بالعادة أمر مضطرب كالتجديد.",
+   "by": "فرانسيس بيكون",
+   "src": "في التجديد",
+   "href": "essay.html?id=of-innovations",
+   "kind": "world",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "w-mathematics-new-dawn-1",
+   "q": "نهاية البطل البشري الوحيد ليست نهاية الرياضيين البشر.",
+   "by": "أتوسا كاسرزاده",
+   "src": "حين تبرهن الآلة: فجر جديد للرياضيات",
+   "href": "essay.html?id=mathematics-new-dawn",
+   "kind": "world",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "w-warped-time-1",
+   "q": "حتى حين يملك الناس الوقت، فإنهم لا يستعملونه لكي لا يفعلوا شيئًا.",
+   "by": "مايك مارياني",
+   "src": "لماذا يبدو أن الزمن صار يركض؟",
+   "href": "essay.html?id=warped-time",
+   "kind": "world",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "w-celestial-nuisance-1",
+   "q": "أولويات أي حقل ليست حقائق ثابتة، بل اختيار.",
+   "by": "ديلان جاو",
+   "src": "في مديح «الإزعاج» الكوني",
+   "href": "essay.html?id=celestial-nuisance",
+   "kind": "world",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "w-cells-master-builders-1",
+   "q": "الكائن الحي من عمل الخلايا. والجينات لا تقدم إلا المواد لعملها.",
+   "by": "ألفونسو مارتينيث أرياس",
+   "src": "الخلية لا الجين: من يبني الكائن الحي؟",
+   "href": "essay.html?id=cells-master-builders",
+   "kind": "world",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "w-rules-of-home-1",
+   "q": "بيوتنا سِيَر ذاتية تجسدت ماديًّا.",
+   "by": "أوليفر سويت",
+   "src": "البيت مدرسة الثقافة الأولى",
+   "href": "essay.html?id=rules-of-home",
+   "kind": "world",
+   "added": "2026-12-02"
+  },
+  {
+   "id": "w-rules-of-home-2",
+   "q": "التحولات الثقافية تظهر في البيوت كثيرًا قبل أن تظهر في العناوين الرئيسة.",
+   "by": "أوليفر سويت",
+   "src": "البيت مدرسة الثقافة الأولى",
+   "href": "essay.html?id=rules-of-home",
+   "kind": "world",
+   "added": "2026-12-02"
   }
  ]
 }

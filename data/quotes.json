@@ -2,6 +2,86 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "w-rules-of-home-2",
+   "q": "التحولات الثقافية تظهر في البيوت كثيرًا قبل أن تظهر في العناوين الرئيسة.",
+   "by": "أوليفر سويت",
+   "src": "البيت مدرسة الثقافة الأولى",
+   "href": "essay.html?id=rules-of-home",
+   "kind": "world"
+  },
+  {
+   "id": "w-of-innovations-1",
+   "q": "من لا يأخذ بالعلاجات الجديدة فليتوقع شرورًا جديدة.",
+   "by": "فرانسيس بيكون",
+   "src": "في التجديد",
+   "href": "essay.html?id=of-innovations",
+   "kind": "world"
+  },
+  {
+   "id": "w-on-saving-time-3",
+   "q": "أشد الخسارة عارًا ما كان سببه الإهمال.",
+   "by": "لوكيوس أنّايوس سينيكا",
+   "src": "في ادّخار الوقت",
+   "href": "essay.html?id=on-saving-time",
+   "kind": "world"
+  },
+  {
+   "id": "w-darwin-among-machines-1",
+   "q": "الآلات تكسب أرضًا علينا يومًا بعد يوم.",
+   "by": "صامويل بتلر",
+   "src": "داروين بين الآلات",
+   "href": "essay.html?id=darwin-among-machines",
+   "kind": "world"
+  },
+  {
+   "id": "w-mathematics-new-dawn-1",
+   "q": "نهاية البطل البشري الوحيد ليست نهاية الرياضيين البشر.",
+   "by": "أتوسا كاسرزاده",
+   "src": "حين تبرهن الآلة: فجر جديد للرياضيات",
+   "href": "essay.html?id=mathematics-new-dawn",
+   "kind": "world"
+  },
+  {
+   "id": "w-cells-master-builders-1",
+   "q": "الكائن الحي من عمل الخلايا. والجينات لا تقدم إلا المواد لعملها.",
+   "by": "ألفونسو مارتينيث أرياس",
+   "src": "الخلية لا الجين: من يبني الكائن الحي؟",
+   "href": "essay.html?id=cells-master-builders",
+   "kind": "world"
+  },
+  {
+   "id": "w-celestial-nuisance-1",
+   "q": "أولويات أي حقل ليست حقائق ثابتة، بل اختيار.",
+   "by": "ديلان جاو",
+   "src": "في مديح «الإزعاج» الكوني",
+   "href": "essay.html?id=celestial-nuisance",
+   "kind": "world"
+  },
+  {
+   "id": "w-one-leg-1",
+   "q": "حكمة «أصغر الهموم أسوؤها» يستعملها، أو يسيء استعمالها، أحيانًا أناس ليس لديهم إلا أصغر الهموم.",
+   "by": "جي. كي. تشسترتون",
+   "src": "مزايا الساق الواحدة",
+   "href": "essay.html?id=one-leg",
+   "kind": "world"
+  },
+  {
+   "id": "w-warped-time-1",
+   "q": "حتى حين يملك الناس الوقت، فإنهم لا يستعملونه لكي لا يفعلوا شيئًا.",
+   "by": "مايك مارياني",
+   "src": "لماذا يبدو أن الزمن صار يركض؟",
+   "href": "essay.html?id=warped-time",
+   "kind": "world"
+  },
+  {
+   "id": "r-1-1",
+   "q": "الفرد نتيجة مجتمعه، والمجتمع نتيجة أفراده.",
+   "by": "وليد الأسمري",
+   "src": "كلمة المؤسس",
+   "href": "rawaq.html?id=1",
+   "kind": "rawaq"
+  },
+  {
    "id": "w-moral-equivalent-of-war-1",
    "q": "«السلام» في أفواه العسكريين اليوم مرادف لـ«الحرب المتوقَّعة».",
    "by": "وليام جيمس",
@@ -16,86 +96,6 @@
    "src": "الشيخوخة النكدة والشباب",
    "href": "essay.html?id=crabbed-age-and-youth",
    "kind": "world"
-  },
-  {
-   "id": "w-ignorance-of-the-learned-1",
-   "q": "العالم المحض، الذي لا يعرف إلا الكتب، لا بدّ أن يجهل حتى الكتب.",
-   "by": "وليام هازلت",
-   "src": "في جهل المتعلّمين",
-   "href": "essay.html?id=ignorance-of-the-learned",
-   "kind": "world"
-  },
-  {
-   "id": "w-on-noise-1",
-   "q": "عند أهل الفكر فالضجيج عذاب.",
-   "by": "آرثر شوبنهاور",
-   "src": "في الضجيج",
-   "href": "essay.html?id=on-noise",
-   "kind": "world"
-  },
-  {
-   "id": "w-illegible-benefits-1",
-   "q": "قابلية القياس والأهمية ليستا الشيء نفسه.",
-   "by": "كارلو كورداسكو",
-   "src": "ما لا نستطيع قياسه بعد في الذكاء الاصطناعي",
-   "href": "essay.html?id=illegible-benefits",
-   "kind": "world"
-  },
-  {
-   "id": "w-meritocracy-is-bad-2",
-   "q": "محاولات تطبيق الجدارة تقود إلى نوع اللامساواة نفسه الذي تسعى إلى إزالته.",
-   "by": "كليفتون مارك",
-   "src": "الإيمان بالجدارة ليس خاطئًا فقط بل مؤذٍ",
-   "href": "essay.html?id=meritocracy-is-bad",
-   "kind": "world"
-  },
-  {
-   "id": "w-how-ai-will-change-us-1",
-   "q": "يستطيع الذكاء الاصطناعي أن يفسّر حزني. لكنه لا يستطيع أن يحزن.",
-   "by": "هدى نايت البرج",
-   "src": "كيف سيغيّرنا الذكاء الاصطناعي؟ ما الذي سنظل نحتاجه من بعضنا",
-   "href": "essay.html?id=how-ai-will-change-us",
-   "kind": "world"
-  },
-  {
-   "id": "w-of-cannibals-1",
-   "q": "كل إنسان يسمّي بربرية كل ما ليس مألوفًا في بلده.",
-   "by": "ميشيل دي مونتين",
-   "src": "عن آكلي لحوم البشر",
-   "href": "essay.html?id=of-cannibals",
-   "kind": "world"
-  },
-  {
-   "id": "w-bullshit-jobs-1",
-   "q": "إنها ندبة على روحنا الجماعية.",
-   "by": "ديفيد غريبر",
-   "src": "ظاهرة الوظائف التافهة",
-   "href": "essay.html?id=bullshit-jobs",
-   "kind": "world"
-  },
-  {
-   "id": "w-asimov-new-ideas-1",
-   "q": "الفكرة الجديدة لا تبدو معقولة إلا بعد ظهورها؛ أما في البداية فتبدو غير معقولة في العادة.",
-   "by": "إسحاق أسيموف",
-   "src": "كيف يأتي الناس بأفكار جديدة؟",
-   "href": "essay.html?id=asimov-new-ideas",
-   "kind": "world"
-  },
-  {
-   "id": "w-not-all-lightbulbs-1",
-   "q": "تاريخ التقنية أهم من أن يُترك للتقنيين.",
-   "by": "باتريك مكراي",
-   "src": "ليست كلها مصابيح: أسطورة المخترع العبقري",
-   "href": "essay.html?id=not-all-lightbulbs",
-   "kind": "world"
-  },
-  {
-   "id": "r-1-1",
-   "q": "الفرد نتيجة مجتمعه، والمجتمع نتيجة أفراده.",
-   "by": "وليد الأسمري",
-   "src": "كلمة المؤسس",
-   "href": "rawaq.html?id=1",
-   "kind": "rawaq"
   }
  ],
  "shown": {
@@ -106,37 +106,34 @@
   "w-after-the-human-1": "2026-11-26",
   "w-ai-changing-intelligence-1": "2026-11-28",
   "w-apology-for-idlers-1": "2026-11-26",
-  "w-asimov-new-ideas-1": "2026-12-02",
   "w-attention-alive-1": "2026-11-29",
   "w-attention-economy-1": "2026-12-01",
   "w-boredom-on-mars-1": "2026-11-29",
-  "w-bullshit-jobs-1": "2026-12-02",
   "w-cargo-cult-science-1": "2026-11-30",
+  "w-celestial-nuisance-1": "2026-12-02",
+  "w-cells-master-builders-1": "2026-12-02",
   "w-certain-blindness-2": "2026-11-27",
   "w-consciousness-creep-1": "2026-11-27",
   "w-consciousness-illusion-1": "2026-11-26",
   "w-corn-pone-opinions-1": "2026-11-27",
   "w-crabbed-age-and-youth-1": "2026-12-02",
+  "w-darwin-among-machines-1": "2026-12-02",
   "w-decay-of-lying-1": "2026-11-26",
   "w-digital-star-chamber-1": "2026-11-26",
   "w-dragon-tyrant-1": "2026-11-30",
   "w-el-dorado-1": "2026-11-29",
   "w-fragile-humanity-1": "2026-11-28",
   "w-free-will-ai-1": "2026-11-27",
-  "w-how-ai-will-change-us-1": "2026-12-02",
   "w-how-selfish-are-we-1": "2026-12-01",
   "w-hypercurious-mind-1": "2026-11-29",
-  "w-ignorance-of-the-learned-1": "2026-12-02",
-  "w-illegible-benefits-1": "2026-12-02",
+  "w-mathematics-new-dawn-1": "2026-12-02",
   "w-meritocracy-is-bad-1": "2026-11-27",
-  "w-meritocracy-is-bad-2": "2026-12-02",
   "w-misery-teaches-1": "2026-11-28",
   "w-moral-equivalent-of-war-1": "2026-12-02",
   "w-myth-of-freedom-1": "2026-11-26",
-  "w-not-all-lightbulbs-1": "2026-12-02",
-  "w-of-cannibals-1": "2026-12-02",
   "w-of-envy-1": "2026-11-28",
   "w-of-envy-2": "2026-11-30",
+  "w-of-innovations-1": "2026-12-02",
   "w-of-liars-1": "2026-11-30",
   "w-of-liars-2": "2026-11-29",
   "w-of-studies-1": "2026-11-29",
@@ -147,7 +144,8 @@
   "w-on-liberty-ch2-1": "2026-11-26",
   "w-on-men-of-learning-1": "2026-12-01",
   "w-on-men-of-learning-2": "2026-11-27",
-  "w-on-noise-1": "2026-12-02",
+  "w-on-saving-time-3": "2026-12-02",
+  "w-one-leg-1": "2026-12-02",
   "w-phd-octopus-1": "2026-12-01",
   "w-philosophy-of-composition-1": "2026-11-27",
   "w-philosophy-was-once-alive-1": "2026-11-28",
@@ -161,6 +159,7 @@
   "w-regulate-the-internet-1": "2026-11-30",
   "w-regulate-the-internet-2": "2026-11-27",
   "w-reliable-novelty-1": "2026-11-30",
+  "w-rules-of-home-2": "2026-12-02",
   "w-self-reliance-1": "2026-12-01",
   "w-singer-solution-poverty-1": "2026-11-26",
   "w-six-second-hug-1": "2026-11-28",
@@ -174,6 +173,7 @@
   "w-total-work-2": "2026-11-27",
   "w-tyranny-of-things-1": "2026-11-29",
   "w-united-by-feelings-1": "2026-11-26",
+  "w-warped-time-1": "2026-12-02",
   "w-we-need-raw-awe-1": "2026-12-01",
   "w-what-awaits-us-1": "2026-11-28",
   "w-what-you-cant-say-1": "2026-12-01",
