@@ -720,5 +720,96 @@
     "json": "data/world/boredom-on-mars.json",
     "field": "cover",
     "query": "Mars Desert Research Station"
+  },
+  {
+    "out": "assets/img/world/one-leg.jpg",
+    "title": "File:White stork standing on one leg in its nest.jpg",
+    "width": 1280,
+    "json": "data/world/one-leg.json",
+    "field": "cover"
+  },
+  {
+    "out": "assets/img/world/authors/g-k-chesterton.jpg",
+    "title": "File:Gilbert Chesterton.jpg",
+    "width": 500,
+    "json": "data/world/one-leg.json",
+    "field": "author"
+  },
+  {
+    "out": "assets/img/world/mathematics-new-dawn.jpg",
+    "title": "File:The board.jpg",
+    "width": 1280,
+    "json": "data/world/mathematics-new-dawn.json",
+    "field": "cover"
+  },
+  {
+    "out": "assets/img/world/on-saving-time.jpg",
+    "title": "File:Sand clock Enschede.jpg",
+    "width": 1280,
+    "json": "data/world/on-saving-time.json",
+    "field": "cover"
+  },
+  {
+    "out": "assets/img/world/authors/seneca.jpg",
+    "title": "File:Bust of Lucius Annaeus Seneca-Busts of philosophers in Sanssouci.jpg",
+    "width": 500,
+    "json": "data/world/on-saving-time.json",
+    "field": "author"
+  },
+  {
+    "out": "assets/img/world/warped-time.jpg",
+    "title": "File:Traffic light trails in LA (Unsplash).jpg",
+    "width": 1280,
+    "json": "data/world/warped-time.json",
+    "field": "cover"
+  },
+  {
+    "out": "assets/img/world/moral-algebra.jpg",
+    "title": "File:Balance scale IMGP9755.jpg",
+    "width": 1280,
+    "json": "data/world/moral-algebra.json",
+    "field": "cover"
+  },
+  {
+    "out": "assets/img/world/celestial-nuisance.jpg",
+    "title": "File:Orion Nebula - Hubble 2006 mosaic.jpg",
+    "width": 1280,
+    "json": "data/world/celestial-nuisance.json",
+    "field": "cover"
+  },
+  {
+    "out": "assets/img/world/darwin-among-machines.jpg",
+    "title": "File:Omega Cal. 1861 Chronograph Movement.jpg",
+    "width": 1280,
+    "json": "data/world/darwin-among-machines.json",
+    "field": "cover"
+  },
+  {
+    "out": "assets/img/world/authors/samuel-butler.jpg",
+    "title": "File:Samuel Butler by Charles Gogin.jpg",
+    "width": 500,
+    "json": "data/world/darwin-among-machines.json",
+    "field": "author"
+  },
+  {
+    "out": "assets/img/world/cells-master-builders.jpg",
+    "title": "File:SK8-18-2 human derived cells, fluorescence microscopy (29942101073).jpg",
+    "width": 1280,
+    "json": "data/world/cells-master-builders.json",
+    "field": "cover"
+  },
+  {
+    "out": "assets/img/world/of-innovations.jpg",
+    "title": "File:Museum of typography.jpg",
+    "width": 1280,
+    "json": "data/world/of-innovations.json",
+    "field": "cover"
+  },
+  {
+    "out": "assets/img/world/rules-of-home.jpg",
+    "title": "File:Arabic copper coffee Dallah (1).jpg",
+    "width": 1280,
+    "json": "data/world/rules-of-home.json",
+    "field": "cover"
   }
 ]
