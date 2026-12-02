@@ -1,14 +1,5 @@
 [
  {
-  "field": "space",
-  "title": "Astronomers may have discovered a black hole born before the first stars",
-  "summary": "A mysterious object named Phoebe, detected when it briefly magnified a distant star, could be a primordial black hole formed just after the Big Bang. With an estimated mass only three times that of the Moon, it may be a 13-billion-year-old cosmic relic that…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261122060346.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-26"
- },
- {
   "field": "biology",
   "title": "Scientists discover mysterious lakes more than a mile beneath the Red Sea",
   "summary": "More than a mile beneath the surface of the Red Sea, scientists have discovered rare underwater lakes that could reveal secrets about Earth's ancient oceans and the possibility of alien life. Known as brine pools, these extremely salty, oxygen-free…",
@@ -610,5 +601,122 @@
   "source": "Phys.org",
   "lang": "en",
   "date": "2026-12-01"
+ },
+ {
+  "field": "space",
+  "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+  "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-02"
+ },
+ {
+  "field": "space",
+  "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+  "summary": "NASA’s Europa Clipper is preparing for a high-speed flyby of Earth that will slingshot it toward Jupiter and one of the solar system’s most promising potentially habitable moons. The maneuver will conserve fuel while giving scientists a rare opportunity to…",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-02"
+ },
+ {
+  "field": "space",
+  "title": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+  "summary": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons. Clever framing and wide-angle…",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-02"
+ },
+ {
+  "field": "physics",
+  "title": "Missing ions create micropores that help a crystal take up water quickly",
+  "summary": "A team led by Hiroshima University researchers has revealed that 25% of the silicotungstate anions (Keggin heteropolyanions) in crystals of the chemical compound ammonium silicotungstate are missing; the resulting vacancies are clustered in specific regions,…",
+  "url": "https://phys.org/news/2026-12-ions-micropores-crystal-quickly.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-02"
+ },
+ {
+  "field": "physics",
+  "title": "New way to coat metal could improve infrastructure, microchips and cancer treatments",
+  "summary": "Metal is used in so many aspects of daily life—large projects like buildings and bridges, along with smaller everyday items like electronics and tools, not to mention hidden objects such as medical implants.",
+  "url": "https://phys.org/news/2026-12-coat-metal-infrastructure-microchips-cancer.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-02"
+ },
+ {
+  "field": "health",
+  "title": "Popular artificial sweetener contains a chemical that can break apart human DNA",
+  "summary": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health and gene activity, raising fresh…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-02"
+ },
+ {
+  "field": "health",
+  "title": "A common vitamin could help fight fatty liver disease at its roots",
+  "summary": "Researchers have identified a hidden genetic driver of fatty liver disease and discovered that a familiar vitamin may help counteract it. A small RNA molecule called miR-93 disrupts healthy liver metabolism, triggering fat accumulation, inflammation, and…",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-02"
+ },
+ {
+  "field": "earth",
+  "title": "NASA captures a restless Russian volcano rising above a sea of clouds",
+  "summary": "A break in the clouds gave NASA’s Landsat 9 satellite a remarkable view of Russia’s highly active Shivelyuch volcano and its enormous summit caldera. The volcano’s unstable lava domes can unleash scorching avalanches of ash and rock, while powerful eruptions…",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-02"
+ },
+ {
+  "field": "earth",
+  "title": "Earth’s soil is worth $325 trillion, but we’re treating it like dirt",
+  "summary": "Earth’s soil is a vast, interconnected planetary system worth an estimated $325 trillion, yet it lacks the international protections given to the oceans and atmosphere. Scientists are pushing for a landmark global treaty to protect this overlooked resource as…",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261129014718.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-02"
+ },
+ {
+  "field": "tech",
+  "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+  "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter…",
+  "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "date": "2026-12-02"
+ },
+ {
+  "field": "tech",
+  "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+  "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading…",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-02"
+ },
+ {
+  "field": "tech",
+  "title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+  "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with…",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-02"
+ },
+ {
+  "field": "space",
+  "title": "Billions of stars are revealed in latest map of the Milky Way by the Gaia space telescope",
+  "summary": "Europe's retired space telescope Gaia is finally getting its due with the long-awaited release of a Milky Way map beyond compare, revealing billions of stars, thousands of potential new worlds and dozens of lightless black holes.",
+  "url": "https://phys.org/news/2026-12-billions-stars-revealed-latest-milky.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-02"
  }
 ]
