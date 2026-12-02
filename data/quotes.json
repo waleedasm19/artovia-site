@@ -1,97 +1,97 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "items": [
   {
-   "id": "w-aes-triplex-1",
-   "q": "ليست لدينا أي فكرة عما هو الموت، بعيدًا عن ملابساته وبعض عواقبه على الآخرين.",
-   "by": "روبرت لويس ستيفنسون",
-   "src": "قلبٌ من نحاس مثلّث",
-   "href": "essay.html?id=aes-triplex",
-   "kind": "world"
-  },
-  {
-   "id": "w-on-men-of-learning-1",
-   "q": "عند الغالبية العظمى من أهل العلم، المعرفة وسيلة لا غاية.",
-   "by": "آرثر شوبنهاور",
-   "src": "في أهل العلم",
-   "href": "essay.html?id=on-men-of-learning",
-   "kind": "world"
-  },
-  {
-   "id": "w-superhuman-ai-1",
-   "q": "لكن أداة الذكاء الاصطناعي مظلمة من الداخل.",
-   "by": "شانون فالور",
-   "src": "خطر الذكاء الاصطناعي «الخارق للبشر» ليس ما تظن",
-   "href": "essay.html?id=superhuman-ai",
-   "kind": "world"
-  },
-  {
-   "id": "w-total-work-1",
-   "q": "ما يضيع هو البحث عن سبب وجودنا هنا.",
-   "by": "أندرو تاغارت",
-   "src": "لو التهم العمل كل لحظة، هل تستحق الحياة أن تُعاش؟",
-   "href": "essay.html?id=total-work",
-   "kind": "world"
-  },
-  {
-   "id": "w-we-need-raw-awe-1",
-   "q": "القلق هو ما يمكّننا من العيش مع عمق الوجود وغموضه، ومن استثماره على أفضل وجه.",
-   "by": "كيرك شنايدر",
-   "src": "نحتاج إلى الدهشة الخام",
-   "href": "essay.html?id=we-need-raw-awe",
-   "kind": "world"
-  },
-  {
-   "id": "w-world-awful-much-better-1",
-   "q": "إذا لم نرَ إلا المشكلات ولم نسمع إلا عمّا يسوء، فلن يبقى لنا أمل في أن يكون المستقبل أفضل.",
-   "by": "ماكس روزر",
-   "src": "العالم مُروِّع، والعالم أفضل بكثير، والعالم يمكن أن يكون أفضل بكثير",
-   "href": "essay.html?id=world-awful-much-better",
-   "kind": "world"
-  },
-  {
-   "id": "w-how-selfish-are-we-1",
-   "q": "لم نتطوّر لنتعاون أو لنتنافس، بل تطوّرنا ونحن نملك القدرة على الاثنين.",
-   "by": "جوناثان غودمان",
-   "src": "كم نحن أنانيون؟ نتعاون لنبقى، ونتنافس حين لا يرانا أحد",
-   "href": "essay.html?id=how-selfish-are-we",
-   "kind": "world"
-  },
-  {
-   "id": "w-self-reliance-1",
-   "q": "ثق بنفسك: كل قلب يهتزّ لهذا الوتر الحديدي.",
-   "by": "رالف والدو إمرسون",
-   "src": "الثقة بالنفس: من أراد أن يكون إنسانًا فليكن غير مُجارٍ",
-   "href": "essay.html?id=self-reliance",
-   "kind": "world"
-  },
-  {
-   "id": "w-attention-economy-1",
-   "q": "كلنا اقتصاديون هواة للانتباه، نكنز لحظاتنا ونقايض بها.",
-   "by": "توم تشاتفيلد",
-   "src": "هل تكلّفنا كل نقرة قطعة من أنفسنا؟",
-   "href": "essay.html?id=attention-economy",
-   "kind": "world"
-  },
-  {
-   "id": "w-phd-octopus-1",
-   "q": "هل يزعم أحد لحظة واحدة أن درجة الدكتوراه ضمان لنجاح حاملها مدرّسًا؟",
+   "id": "w-moral-equivalent-of-war-1",
+   "q": "«السلام» في أفواه العسكريين اليوم مرادف لـ«الحرب المتوقَّعة».",
    "by": "وليام جيمس",
-   "src": "أخطبوط الدكتوراه",
-   "href": "essay.html?id=phd-octopus",
+   "src": "البديل الأخلاقي للحرب",
+   "href": "essay.html?id=moral-equivalent-of-war",
    "kind": "world"
   },
   {
-   "id": "w-what-you-cant-say-1",
-   "q": "أهم شيء أن تستطيع التفكير فيما تريد، لا أن تقول ما تريد.",
-   "by": "بول غراهام",
-   "src": "ما لا تستطيع قوله",
-   "href": "essay.html?id=what-you-cant-say",
+   "id": "w-crabbed-age-and-youth-1",
+   "q": "الشباب الممتلئ المشغول هو التمهيد الوحيد لشيخوخة مكتفية مستقلة.",
+   "by": "روبرت لويس ستيفنسون",
+   "src": "الشيخوخة النكدة والشباب",
+   "href": "essay.html?id=crabbed-age-and-youth",
    "kind": "world"
   },
   {
-   "id": "r-1-3",
-   "q": "كل إنسان عربي مسؤول عن المجتمع الذي ينتمي إليه، فلا ينتظر أن يبدأ غيره لكي يبدأ هو.",
+   "id": "w-ignorance-of-the-learned-1",
+   "q": "العالم المحض، الذي لا يعرف إلا الكتب، لا بدّ أن يجهل حتى الكتب.",
+   "by": "وليام هازلت",
+   "src": "في جهل المتعلّمين",
+   "href": "essay.html?id=ignorance-of-the-learned",
+   "kind": "world"
+  },
+  {
+   "id": "w-on-noise-1",
+   "q": "عند أهل الفكر فالضجيج عذاب.",
+   "by": "آرثر شوبنهاور",
+   "src": "في الضجيج",
+   "href": "essay.html?id=on-noise",
+   "kind": "world"
+  },
+  {
+   "id": "w-illegible-benefits-1",
+   "q": "قابلية القياس والأهمية ليستا الشيء نفسه.",
+   "by": "كارلو كورداسكو",
+   "src": "ما لا نستطيع قياسه بعد في الذكاء الاصطناعي",
+   "href": "essay.html?id=illegible-benefits",
+   "kind": "world"
+  },
+  {
+   "id": "w-meritocracy-is-bad-2",
+   "q": "محاولات تطبيق الجدارة تقود إلى نوع اللامساواة نفسه الذي تسعى إلى إزالته.",
+   "by": "كليفتون مارك",
+   "src": "الإيمان بالجدارة ليس خاطئًا فقط بل مؤذٍ",
+   "href": "essay.html?id=meritocracy-is-bad",
+   "kind": "world"
+  },
+  {
+   "id": "w-how-ai-will-change-us-1",
+   "q": "يستطيع الذكاء الاصطناعي أن يفسّر حزني. لكنه لا يستطيع أن يحزن.",
+   "by": "هدى نايت البرج",
+   "src": "كيف سيغيّرنا الذكاء الاصطناعي؟ ما الذي سنظل نحتاجه من بعضنا",
+   "href": "essay.html?id=how-ai-will-change-us",
+   "kind": "world"
+  },
+  {
+   "id": "w-of-cannibals-1",
+   "q": "كل إنسان يسمّي بربرية كل ما ليس مألوفًا في بلده.",
+   "by": "ميشيل دي مونتين",
+   "src": "عن آكلي لحوم البشر",
+   "href": "essay.html?id=of-cannibals",
+   "kind": "world"
+  },
+  {
+   "id": "w-bullshit-jobs-1",
+   "q": "إنها ندبة على روحنا الجماعية.",
+   "by": "ديفيد غريبر",
+   "src": "ظاهرة الوظائف التافهة",
+   "href": "essay.html?id=bullshit-jobs",
+   "kind": "world"
+  },
+  {
+   "id": "w-asimov-new-ideas-1",
+   "q": "الفكرة الجديدة لا تبدو معقولة إلا بعد ظهورها؛ أما في البداية فتبدو غير معقولة في العادة.",
+   "by": "إسحاق أسيموف",
+   "src": "كيف يأتي الناس بأفكار جديدة؟",
+   "href": "essay.html?id=asimov-new-ideas",
+   "kind": "world"
+  },
+  {
+   "id": "w-not-all-lightbulbs-1",
+   "q": "تاريخ التقنية أهم من أن يُترك للتقنيين.",
+   "by": "باتريك مكراي",
+   "src": "ليست كلها مصابيح: أسطورة المخترع العبقري",
+   "href": "essay.html?id=not-all-lightbulbs",
+   "kind": "world"
+  },
+  {
+   "id": "r-1-1",
+   "q": "الفرد نتيجة مجتمعه، والمجتمع نتيجة أفراده.",
    "by": "وليد الأسمري",
    "src": "كلمة المؤسس",
    "href": "rawaq.html?id=1",
@@ -99,32 +99,42 @@
   }
  ],
  "shown": {
-  "r-1-1": "2026-11-29",
+  "r-1-1": "2026-12-02",
   "r-1-2": "2026-11-30",
   "r-1-3": "2026-12-01",
   "w-aes-triplex-1": "2026-12-01",
   "w-after-the-human-1": "2026-11-26",
   "w-ai-changing-intelligence-1": "2026-11-28",
   "w-apology-for-idlers-1": "2026-11-26",
+  "w-asimov-new-ideas-1": "2026-12-02",
   "w-attention-alive-1": "2026-11-29",
   "w-attention-economy-1": "2026-12-01",
   "w-boredom-on-mars-1": "2026-11-29",
+  "w-bullshit-jobs-1": "2026-12-02",
   "w-cargo-cult-science-1": "2026-11-30",
   "w-certain-blindness-2": "2026-11-27",
   "w-consciousness-creep-1": "2026-11-27",
   "w-consciousness-illusion-1": "2026-11-26",
   "w-corn-pone-opinions-1": "2026-11-27",
+  "w-crabbed-age-and-youth-1": "2026-12-02",
   "w-decay-of-lying-1": "2026-11-26",
   "w-digital-star-chamber-1": "2026-11-26",
   "w-dragon-tyrant-1": "2026-11-30",
   "w-el-dorado-1": "2026-11-29",
   "w-fragile-humanity-1": "2026-11-28",
   "w-free-will-ai-1": "2026-11-27",
+  "w-how-ai-will-change-us-1": "2026-12-02",
   "w-how-selfish-are-we-1": "2026-12-01",
   "w-hypercurious-mind-1": "2026-11-29",
+  "w-ignorance-of-the-learned-1": "2026-12-02",
+  "w-illegible-benefits-1": "2026-12-02",
   "w-meritocracy-is-bad-1": "2026-11-27",
+  "w-meritocracy-is-bad-2": "2026-12-02",
   "w-misery-teaches-1": "2026-11-28",
+  "w-moral-equivalent-of-war-1": "2026-12-02",
   "w-myth-of-freedom-1": "2026-11-26",
+  "w-not-all-lightbulbs-1": "2026-12-02",
+  "w-of-cannibals-1": "2026-12-02",
   "w-of-envy-1": "2026-11-28",
   "w-of-envy-2": "2026-11-30",
   "w-of-liars-1": "2026-11-30",
@@ -137,6 +147,7 @@
   "w-on-liberty-ch2-1": "2026-11-26",
   "w-on-men-of-learning-1": "2026-12-01",
   "w-on-men-of-learning-2": "2026-11-27",
+  "w-on-noise-1": "2026-12-02",
   "w-phd-octopus-1": "2026-12-01",
   "w-philosophy-of-composition-1": "2026-11-27",
   "w-philosophy-was-once-alive-1": "2026-11-28",
