@@ -1,6 +1,136 @@
 {
- "updated": "2026-12-04T08:00:11Z",
+ "updated": "2026-12-04T20:57:41Z",
  "items": [
+  {
+   "field": "space",
+   "title": "طاقم أرتميس الثالث يتفقد أوريون",
+   "summary": "في هذه الصورة الملتقطة في 17 نوفمبر 2026، يبتسم رائدا فضاء ناسا راندي بريسنيك (يسار) وفرانك روبيو (يسار الوسط)، ورائد فضاء وكالة الفضاء الأوروبية (وكالة الفضاء الأوروبية) لوكا بارميتانو (وسط يمين)، ورائد فضاء ناسا أندريه دوجلاس (يمين) أثناء فحصهم لنافذة مركبة أوريون الفضائية...",
+   "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-04",
+   "orig": "Artemis III Crew Inspects Orion"
+  },
+  {
+   "field": "space",
+   "title": "ناسا وإيطاليا تقدمان تحديثًا بشأن خطط القاعدة القمرية",
+   "summary": "ستشارك ناسا في يوم الفضاء الإيطالي، الذي تستضيفه سفارة إيطاليا في واشنطن يوم الثلاثاء 8 ديسمبر، لمشاركة التقدم نحو التواجد المستمر على سطح القمر مع الشركاء الدوليين والتجاريين. وفد الوكالة برئاسة ناسا...",
+   "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-04",
+   "orig": "NASA, Italy to Provide Update on Moon Base Plans"
+  },
+  {
+   "field": "space",
+   "title": "متطوعو ناسا يتتبعون Artemis II، ويمكن أن يساعدوا في البعثات المستقبلية",
+   "summary": "بينما تستعد وكالة ناسا لمهمات أرتميس المستقبلية والوجود البشري المستدام على القمر، تقوم الوكالة بتقييم طرق جديدة لتوسيع القدرات التي تحافظ على اتصال المركبات الفضائية بالأرض. تحليل البيانات التي تم جمعها خلال برنامج Artemis II التطوعي...",
+   "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-04",
+   "orig": "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
+  },
+  {
+   "field": "physics",
+   "title": "تساعد اهتزازات البلورات النانوية على تحويل ضوء الأشعة تحت الحمراء القريبة إلى ضوء مرئي بكفاءة قياسية",
+   "summary": "قام فريق بحث بقيادة البروفيسور لو هايبينج، الأستاذ المشارك في قسم الكيمياء بجامعة هونغ كونغ للعلوم والتكنولوجيا (HKUST)، بتطوير نظام خالٍ من الرصاص يستخدم الاهتزازات داخل البلورات النانوية للمساعدة في تحويل…",
+   "url": "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-04",
+   "orig": "Nanocrystal vibrations help turn near-infrared light into visible light at record efficiency"
+  },
+  {
+   "field": "physics",
+   "title": "الحركة المرنة لألياف ذيل البكتيريا تعدل العدوى",
+   "summary": "تجتذب العاثيات، التي تصيب البكتيريا بشكل انتقائي، اهتمامًا متزايدًا باعتبارها نهجًا علاجيًا واعدًا للتغلب على مسببات الأمراض البكتيرية المقاومة للأدوية المتعددة. كجزء من التعاون الدولي، قام فريق بحث بقيادة زميل…",
+   "url": "https://phys.org/news/2026-12-flexible-motion-bacteriophage-tail-fibers.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-04",
+   "orig": "Flexible motion of bacteriophage tail fibers modulates infection"
+  },
+  {
+   "field": "physics",
+   "title": "يمكن لمضخم النقطة المتوسطة أن يتغلب على عائق رئيسي أمام الاتصالات الكمومية بعيدة المدى",
+   "summary": "أظهر باحثون من جامعة جريفيث طريقة جديدة لتعزيز إشارات الاتصال الكمومية التي يمكن أن تساعد في التغلب على أحد أكبر العوائق أمام الشبكات الكمومية المستقبلية: فقدان الإشارة عبر مسافات طويلة.",
+   "url": "https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-04",
+   "orig": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication"
+  },
+  {
+   "field": "physics",
+   "title": "إعادة كتابة القواعد الخاصة بكيفية تشكل الزجاج الدوار",
+   "summary": "تعتبر النظارات المغزلية من بين المراحل المغناطيسية الأكثر غموضًا والأقل فهمًا للمادة. في المغناطيس التقليدي، تستقر العزوم المغناطيسية الصغيرة، أو السبينات، في ترتيب منظم تحت درجة حرارة معينة. ومع ذلك، في نظارات الدوران، فإن الدورات التي لها ...",
+   "url": "https://phys.org/news/2026-12-rewriting-glass.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-04",
+   "orig": "Rewriting the rules on how a spin glass can form"
+  },
+  {
+   "field": "tech",
+   "title": "إليكم كيف يقوم الذكاء الاصطناعي باختطاف صناعة الأدوية من الداخل",
+   "summary": "في فيلم الكابتن فيليبس مع توم هانكس، يصعد قرصان جائع على متن سفينة شحن ويلقي الجملة التي لا تُنسى والمهددة: \"أنا القبطان الآن\". في الآونة الأخيرة، يبدو أن أنثروبيك، مختبر الذكاء الاصطناعي الحدودي الذي تم طرحه للاكتتاب العام في أكبر طرح للأسهم في التاريخ...",
+   "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-04",
+   "orig": "Here’s how AI is hijacking the drug industry from the inside"
+  },
+  {
+   "field": "tech",
+   "title": "تتنافس محركات تنفس الهواء للوصول إلى أدنى مدارات الأرض",
+   "summary": "هناك سباق دولي للسيطرة على مدار أرضي منخفض للغاية، وهي المنطقة الفضائية الأقرب إلى الغلاف الجوي لكوكبنا. تعمل فرق متعددة على تكنولوجيا تسمح للأقمار الصناعية بالبقاء في هذا المدار لفترة طويلة، وذلك باستخدام تقنية جديدة...",
+   "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-04",
+   "orig": "Air-breathing engines are in a race for the lowest Earth orbits"
+  },
+  {
+   "field": "space",
+   "title": "وجدت عملية البحث عن الكنز في الأرشيف أن الثقوب السوداء لا تستنزف الغازات المكونة للنجوم في قلب مجراتها",
+   "summary": "لدى علماء الفلك شك طويل الأمد حول سبب توقف بعض المجرات عن تكوين نجوم جديدة: الثقب الأسود الهائل الموجود في مركزها. عندما يتغذى الثقب الأسود بشكل نشط على المواد المحيطة به، فإنه يمكن أن يطلق إشعاعًا ورياحًا قوية بما يكفي لدفع الغاز...",
+   "url": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-04",
+   "orig": "Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas"
+  },
+  {
+   "field": "space",
+   "title": "قام متطوعو ناسا بتتبع Artemis II، ويمكن أن يساعدوا في المهام المستقبلية",
+   "summary": "بينما تستعد وكالة ناسا لمهمات أرتميس المستقبلية والوجود البشري المستدام على القمر، تقوم الوكالة بتقييم طرق جديدة لتوسيع القدرات التي تحافظ على اتصال المركبات الفضائية بالأرض. تحليل البيانات التي تم جمعها خلال برنامج Artemis II التطوعي...",
+   "url": "https://phys.org/news/2026-12-nasa-volunteers-tracked-artemis-ii.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-04",
+   "orig": "NASA volunteers tracked Artemis II, could help future missions"
+  },
+  {
+   "field": "space",
+   "title": "يمكن أن يؤدي تنظيف أوساخ القمر بالكهرباء إلى إبقاء رواد الفضاء في المستقبل يتنفسون",
+   "summary": "لا يبدو الأكسجين عادةً ثقيلًا. ولكن عندما يتعين عليك نقل أطنان كبيرة منه إلى القمر ليتنفسها رواد الفضاء ويشغلون صواريخهم، سرعان ما يصبح من الواضح أنه من الأفضل عدم القيام بذلك. أدخل فكرة المورد في الموقع...",
+   "url": "https://phys.org/news/2026-12-zapping-moon-dirt-electricity-future.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-04",
+   "orig": "Zapping moon dirt with electricity could keep future astronauts breathing"
+  },
+  {
+   "field": "space",
+   "title": "تصميم \"عيون\" التلسكوب الفضائي الكبير القادم لناسا",
+   "summary": "يحتوي تلسكوب مرصد العوالم الصالحة للسكن (HWO) القادم على الكثير من الأشياء. بالإضافة إلى البحث عن علامات الحياة على كواكب بحجم الأرض حول النجوم القريبة، تحتاج أيضًا إلى استكشاف كل شيء بدءًا من المجرات الأولى وحتى أقمار المحيطات في كوكبنا...",
+   "url": "https://phys.org/news/2026-12-eyes-nasa-great-space-telescope.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-04",
+   "orig": "Designing the 'eyes' of NASA's next great space telescope"
+  },
   {
    "field": "space",
    "title": "APOD: 2026، 3 ديسمبر – بيضة التنين",
