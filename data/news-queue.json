@@ -1,158 +1,5 @@
 [
  {
-  "field": "physics",
-  "title": "Harvard’s tiny UV light chip could help shrink quantum computers",
-  "summary": "Harvard-led researchers have developed a microscopic device that generates 120 times more ultraviolet light than previous comparable approaches by efficiently converting red light into UV. The breakthrough could unlock smaller quantum computers, ultra-precise…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "biology",
-  "title": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
-  "summary": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery challenges a classic example of sexual dimorphism and raises…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "biology",
-  "title": "Scientists discover signs of a hidden extinction crisis deep beneath the ocean",
-  "summary": "The deep sea has long been considered a safe haven for marine life, but new genetic research suggests a hidden biodiversity crisis may be unfolding far beneath the waves. Scientists analyzing more than a decade of genetic data from five species of deep-sea…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261125045249.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "health",
-  "title": "A fat-burning molecule has an unexpected benefit for your muscles",
-  "summary": "Researchers have discovered that a naturally occurring molecule released during exercise helps muscles become stronger, resist fatigue, and withstand damage. The molecule, already available as a dietary supplement, could open new avenues for treating muscle…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261126063315.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "tech",
-  "title": "Scientists identify two ages when children may be most vulnerable to screen time",
-  "summary": "Scientists have identified two potentially critical periods when screen time may be especially detrimental to children's learning and memory: infancy and the start of formal schooling. Greater screen exposure during these developmental windows was linked to…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "space",
-  "title": "APOD: 2026 November 27 – The Moon Watchers",
-  "summary": "APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-  "url": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "space",
-  "title": "Shivelyuch Socked In",
-  "summary": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
-  "url": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "space",
-  "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-  "summary": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026. During Artemis III, four RS-25…",
-  "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "space",
-  "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-  "summary": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical…",
-  "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "physics",
-  "title": "ATLAS finds hints of the hidden structure of the vacuum",
-  "summary": "Researchers at the University of Bonn, together with colleagues from Oxford and Prague, played a leading role in analyzing particle collisions at CERN's Large Hadron Collider. The ATLAS Collaboration observed more proton collisions with the particle pattern…",
-  "url": "https://phys.org/news/2026-11-atlas-hints-hidden-vacuum.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "physics",
-  "title": "Nonlinear optical lattice boosts spatial coherence by concentrating light in a single mode",
-  "summary": "Light waves can have varying degrees of coherence, which means that the consistency of the relationship between their phases across space or time can differ. Reliable methods to enhance the coherence of light could pave the way for the development of…",
-  "url": "https://phys.org/news/2026-11-nonlinear-optical-lattice-boosts-spatial.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "tech",
-  "title": "Our 2027 Innovators Under 35 competition is now open",
-  "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.…",
-  "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
-  "source": "MIT Technology Review",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "tech",
-  "title": "How cutting-edge prosthetics can help probe the human mind",
-  "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide…",
-  "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-  "source": "MIT Technology Review",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "space",
-  "title": "Strawberries, cucumbers and lemon basil show promise for future moon and Mars menus",
-  "summary": "As NASA prepares for future missions to the moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition and variety far from Earth. Such crop variety can help with menus in deep space, something top of mind this week…",
-  "url": "https://phys.org/news/2026-11-strawberries-cucumbers-lemon-basil-future.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "space",
-  "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
-  "summary": "Arriving at the site of humankind's first planetary defense experiment, the European Space Agency's Hera mission has found a miniature world of surprises. Dimorphos—the small asteroid whose orbit around a second, larger asteroid was deflected by a spacecraft…",
-  "url": "https://phys.org/news/2026-11-hera-reveals-stadium-sized-asteroid.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "space",
-  "title": "Robots, not astronauts, will have to fix space data centers",
-  "summary": "Yesterday we explored some of the difficulties facing orbital data centers in our look at the bottleneck of launching enough solar panels and radiative cooling systems to power the AI computing boom in space. JPL physicist Dr. Slava Turyshev, who wrote the…",
-  "url": "https://phys.org/news/2026-11-robots-astronauts-space-centers.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
-  "field": "space",
-  "title": "Researchers develop mathematical model to estimate age and degradation of lunar impact craters",
-  "summary": "Researchers from the Aerospace Information Research Institute of the Chinese Academy of Sciences (AIRCAS) and their collaborators have developed a mathematical model that uses morphometric parameters to rapidly estimate the degradation state and age of lunar…",
-  "url": "https://phys.org/news/2026-11-mathematical-age-degradation-lunar-impact.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-27"
- },
- {
   "field": "space",
   "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
   "summary": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
@@ -617,6 +464,186 @@
   "summary": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and unlock long-standing…",
   "url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
   "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-03"
+ },
+ {
+  "field": "space",
+  "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+  "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+  "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-04"
+ },
+ {
+  "field": "space",
+  "title": "Major Storm Soaks Southern California",
+  "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+  "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-04"
+ },
+ {
+  "field": "space",
+  "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+  "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight…",
+  "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-03"
+ },
+ {
+  "field": "space",
+  "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+  "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
+  "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-03"
+ },
+ {
+  "field": "space",
+  "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+  "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest…",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-03"
+ },
+ {
+  "field": "physics",
+  "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+  "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under…",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-03"
+ },
+ {
+  "field": "physics",
+  "title": "Tiny liquid-filled 'blisters' give atom-thin channels a form of ionic memory",
+  "summary": "Researchers from the National Graphene Institute have directly observed the physical mechanism behind memory behavior in two-dimensional nanochannels, showing that tiny mechanical deformations can control how ions flow through them. The findings could help…",
+  "url": "https://phys.org/news/2026-12-tiny-liquid-blisters-atom-thin.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-04"
+ },
+ {
+  "field": "physics",
+  "title": "Measuring the nanoscale chemistry of airborne particles",
+  "summary": "When Akua Asa-Awuku gazes into the sky, she is looking for more than signs of the day's weather. The professor of chemical and biomolecular engineering at the University of Maryland is searching for the universe of tiny solid particles and liquid droplets…",
+  "url": "https://phys.org/news/2026-12-nanoscale-chemistry-airborne-particles.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-04"
+ },
+ {
+  "field": "physics",
+  "title": "With new microscopy method, scientists can observe processes in high resolution without electron beam damage",
+  "summary": "An international team led by researchers at the University of Vienna and Leiden University has demonstrated a new way to observe the nanoscale world. Optical Near-field Electron Microscopy (ONEM) uses light to probe samples and electrons to form images.",
+  "url": "https://phys.org/news/2026-12-microscopy-method-scientists-high-resolution.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-03"
+ },
+ {
+  "field": "physics",
+  "title": "Turning chaos into order: A new route to self-assembling smart materials",
+  "summary": "Researchers from Koç University and the University of Edinburgh have discovered that chaotic fluid motion, rather than simply disrupting structures, can drive soft particles to spontaneously assemble into stable, densely packed clusters. Published in Nature…",
+  "url": "https://phys.org/news/2026-12-chaos-route-smart-materials.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-03"
+ },
+ {
+  "field": "biology",
+  "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+  "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-03"
+ },
+ {
+  "field": "biology",
+  "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+  "summary": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branches. Remarkably,…",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-04"
+ },
+ {
+  "field": "health",
+  "title": "This popular fermented food could help flush nanoplastics from your body",
+  "summary": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions resembling the human intestine. Mice…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-03"
+ },
+ {
+  "field": "health",
+  "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+  "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-04"
+ },
+ {
+  "field": "tech",
+  "title": "Rethinking governance for AI at scale",
+  "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational…",
+  "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "date": "2026-12-03"
+ },
+ {
+  "field": "tech",
+  "title": "Building for two complementary modes of AI work",
+  "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where…",
+  "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "date": "2026-12-03"
+ },
+ {
+  "field": "space",
+  "title": "How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway",
+  "summary": "On Feb. 28, 2021, a massive fireball streaked across the skies of Gloucestershire in the U.K. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and captured in thousands of doorbell videos before finally crashing to Earth after…",
+  "url": "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-04"
+ },
+ {
+  "field": "space",
+  "title": "Swarm unveils the impacts of different geomagnetic storms",
+  "summary": "The sun is far more than a blazing ball of light. It is a dynamic and constantly changing star, capable of hurling enormous bursts of energy and electrically charged particles into space. These events, collectively known as solar activity, include solar…",
+  "url": "https://phys.org/news/2026-12-swarm-unveils-impacts-geomagnetic-storms.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-03"
+ },
+ {
+  "field": "space",
+  "title": "Simulations reveal the likely fate of Mercury's ejected mantle",
+  "summary": "Through new simulations, a team of astronomers in the U.K. has gathered promising evidence that Mercury was once far more massive than it is today and that much of its mantle was stripped away by a dramatic impact in the distant past. Led by Tuhin Ghosh at…",
+  "url": "https://phys.org/news/2026-12-simulations-reveal-fate-mercury-ejected.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-03"
+ },
+ {
+  "field": "space",
+  "title": "Milky Way's gravity is quietly making 'hot Jupiters,' study finds",
+  "summary": "The gentle gravitational pull of the galaxy on widely separated pairs of stars could explain up to 40% of \"hot Jupiters\" and some of the planets that drift between the stars, according to astronomers from Monash University and Australian Astronomical Optics,…",
+  "url": "https://phys.org/news/2026-12-milky-gravity-quietly-hot-jupiters.html",
+  "source": "Phys.org",
   "lang": "en",
   "date": "2026-12-03"
  }
