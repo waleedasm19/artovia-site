@@ -7,6 +7,7 @@ cr=json.load(open(CP))
 def credit(m):
     k=m.group(1); c=cr.get(k)
     if not c: return '<span class="cr">image: '+k+'</span>'
+    if c.get('raw'): return '<span class="cr">'+c['raw']+'</span>'
     OV={'sn-gemini.jpg':'International Gemini Observatory/NOIRLab/NSF/AURA','sn-beforeafter.jpg':'Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA','sn-decam.jpg':'CTIO/NOIRLab/NSF/AURA','geminids.jpg':'KPNO/NOIRLab/NSF/AURA/R. Sparks','earth-hayabusa.jpg':'JAXA','ngc1433-webb.jpg':'NASA, ESA, CSA, STScI, J. Lee, T. Williams, PHANGS','percy.jpg':'NASA/JPL-Caltech/MSSS'}
     LV={'percy.jpg':'Public domain'}
     a=OV.get(k) or c['author'].split('\n')[0]
