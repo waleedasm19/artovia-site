@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:37:38Z",
+ "updated": "2026-12-05T21:10:44Z",
  "items": [
   {
    "field": "space",
@@ -159,46 +159,6 @@
   },
   {
    "field": "space",
-   "title": "جايا تكشف عن خريطة 2 مليار نجم لمجرتنا وخارجها",
-   "summary": "أطلق غايا، مصمم خرائط درب التبانة التابع لوكالة الفضاء الأوروبية، منجمًا ذهبيًا استثنائيًا من البيانات الكونية: نصف الملاحظات التي تم جمعها على مدار عمر المهمة البالغ 11 عامًا. ويكشف عن الآلاف من الكواكب الخارجية المحتملة الجديدة وأكبر عدد من الكواكب \"النائمة\"...",
-   "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-05",
-   "orig": "Gaia unveils 2-billion-star map of our galaxy and beyond"
-  },
-  {
-   "field": "space",
-   "title": "تنتهي الأنهار الجليدية المخفية داخل الحفر المريخية بجدران شاهقة من الجليد والصخور",
-   "summary": "المريخ هو حلم الجيولوجيين، ببراكينه العملاقة، ووديانه الشاسعة، ومناظره الطبيعية المليئة بالحفر البركانية. وداخل بعض هذه الأنهار، حدد العلماء مجموعة غير عادية من الأنهار الجليدية التي يمكن أن تكشف المزيد عن الماضي المناخي للكوكب.",
-   "url": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-05",
-   "orig": "Hidden glaciers inside Martian craters end in towering walls of ice and rock"
-  },
-  {
-   "field": "space",
-   "title": "رائد فضاء ناسا يستعد لسباق الماراثون في المحطة الفضائية",
-   "summary": "قد يكون رائد الفضاء ناسا أنيل مينون يتجول بسرعة حول الأرض، ولكن سيتعين عليه بذل جهد كبير مثل أي عداء آخر عندما يتنافس في ماراثون سانت جود ممفيس في نهاية هذا الأسبوع من محطة الفضاء الدولية.",
-   "url": "https://phys.org/news/2026-12-nasa-astronaut-gears-marathon-space.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-05",
-   "orig": "NASA astronaut gears up to run a marathon on the space station"
-  },
-  {
-   "field": "space",
-   "title": "APOD: 2026، 5 ديسمبر – اليوم الأول لرسالة MESSENGER",
-   "summary": "APOD Science APOD APOD: 2026 5 ديسمبر -... فهرس التقديمات لأرشيف APOD اليوم، فهرس البحث، التقويم RSS التعليم حول مناقشة APOD علم الفلك صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
-   "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-05",
-   "orig": "APOD: 2026 December 5 – MESSENGER’s First Day"
-  },
-  {
-   "field": "space",
    "title": "طاقم «أرتميس 3» يتفقد نوافذ «أوريون» استعدادًا لاختبارات الالتحام بمركبات الهبوط القمري",
    "summary": "أربعة رواد من ناسا ووكالة الفضاء الأوروبية يفحصون لوحة نافذة لمركبتهم، في مهمة ستبقى في مدار الأرض لتجرّب الالتقاء بأنظمة الهبوط قبل العودة إلى سطح القمر.",
    "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
@@ -280,6 +240,46 @@
    "orig": "Shades of Autumn and Winter in Japan",
    "slug": "japan-alps-autumn-snow",
    "cover": "assets/img/news/japan-alps-autumn-snow.jpg"
+  },
+  {
+   "field": "space",
+   "title": "جايا تكشف عن خريطة 2 مليار نجم لمجرتنا وخارجها",
+   "summary": "أطلق غايا، مصمم خرائط درب التبانة التابع لوكالة الفضاء الأوروبية، منجمًا ذهبيًا استثنائيًا من البيانات الكونية: نصف الملاحظات التي تم جمعها على مدار عمر المهمة البالغ 11 عامًا. ويكشف عن الآلاف من الكواكب الخارجية المحتملة الجديدة وأكبر عدد من الكواكب \"النائمة\"...",
+   "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "orig": "Gaia unveils 2-billion-star map of our galaxy and beyond"
+  },
+  {
+   "field": "space",
+   "title": "تنتهي الأنهار الجليدية المخفية داخل الحفر المريخية بجدران شاهقة من الجليد والصخور",
+   "summary": "المريخ هو حلم الجيولوجيين، ببراكينه العملاقة، ووديانه الشاسعة، ومناظره الطبيعية المليئة بالحفر البركانية. وداخل بعض هذه الأنهار، حدد العلماء مجموعة غير عادية من الأنهار الجليدية التي يمكن أن تكشف المزيد عن الماضي المناخي للكوكب.",
+   "url": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "orig": "Hidden glaciers inside Martian craters end in towering walls of ice and rock"
+  },
+  {
+   "field": "space",
+   "title": "رائد فضاء ناسا يستعد لسباق الماراثون في المحطة الفضائية",
+   "summary": "قد يكون رائد الفضاء ناسا أنيل مينون يتجول بسرعة حول الأرض، ولكن سيتعين عليه بذل جهد كبير مثل أي عداء آخر عندما يتنافس في ماراثون سانت جود ممفيس في نهاية هذا الأسبوع من محطة الفضاء الدولية.",
+   "url": "https://phys.org/news/2026-12-nasa-astronaut-gears-marathon-space.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "orig": "NASA astronaut gears up to run a marathon on the space station"
+  },
+  {
+   "field": "space",
+   "title": "APOD: 2026، 5 ديسمبر – اليوم الأول لرسالة MESSENGER",
+   "summary": "APOD Science APOD APOD: 2026 5 ديسمبر -... فهرس التقديمات لأرشيف APOD اليوم، فهرس البحث، التقويم RSS التعليم حول مناقشة APOD علم الفلك صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
+   "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "orig": "APOD: 2026 December 5 – MESSENGER’s First Day"
   },
   {
    "field": "space",
