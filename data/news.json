@@ -2,34 +2,160 @@
  "updated": "2026-12-05T20:37:38Z",
  "items": [
   {
+   "field": "space",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "title": "سبعة أيام مريخية في خطة واحدة: كيوريوسيتي يعمل وحده خلال عطلة فريقه",
+   "summary": "خطط فريق كيوريوسيتي أسبوعًا كاملًا دفعة واحدة كي يستمتع زملاؤه الأمريكيون بعطلة عيد الشكر، في عام وصل فيه المسبار إلى «تكوينات الصندوق» وحفر ثقبه التاسع والأربعين.",
+   "slug": "curiosity-thanksgiving-boxwork",
+   "cover": "assets/img/news/curiosity-thanksgiving-boxwork.jpg",
+   "orig": "Curiosity Blog, Sols 5084-5090: A Thanksgiving Plan Overflowing With Great Science"
+  },
+  {
+   "field": "engineering",
+   "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "title": "محرك نفاث هجين يحرق وقودًا أقل بـ٦٪: ناسا تنهي المرحلة الأولى من مشروع «هايتك»",
+   "summary": "بعد خمس سنوات من العمل مع «برات آند ويتني» و«جي إي إيروسبيس»، تتوقع محاكاة ناسا أن يوفّر المحرك المستقبلي ٦٫٢٣٪ من الوقود مقارنة بأفضل المحركات الحالية.",
+   "slug": "nasa-hytec-hybrid-engine",
+   "cover": "assets/img/news/nasa-hytec-hybrid-engine.jpg",
+   "orig": "First Portion of NASA Hybrid Jet Engine Project Yields Successes"
+  },
+  {
    "field": "health",
-   "title": "ما يقرب من 10000 مريض يكشفون ما الذي ينجح حقًا في علاج آلام التهاب المفاصل في الركبة",
-   "summary": "وجد تحليل 139 تجربة سريرية شملت ما يقرب من 10000 شخص أن دعامات الركبة والعلاج المائي والتمارين الرياضية كانت أكثر العلاجات غير الدوائية الواعدة لالتهاب مفاصل الركبة. والمثير للدهشة أن هذه العلاجات البسيطة تفوقت على العديد من العلاجات عالية التقنية ...",
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/12/03/crew-studies-medicine-for-new-muscle-and-cancer-treatments-insights/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "title": "أدوية للعضلات والسرطان تُختبر على ارتفاع ٤٠٠ كم: تجارب جديدة على محطة الفضاء",
+   "summary": "بعد أيام من وصولها على متن «سيغنس إكس إل»، بدأ طاقم المحطة تجارب على خلايا عضلية وسرطانية وبلورات دوائية قد تفيد مرضى الأرض.",
+   "slug": "iss-muscle-cancer-medicine-dec3",
+   "cover": "assets/img/news/iss-muscle-cancer-medicine-dec3.jpg",
+   "orig": "Crew Studies Medicine for New Muscle and Cancer Treatments, Insights"
+  },
+  {
+   "field": "earth",
+   "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "title": "من البكسل إلى قطعة الأرض: نيومكسيكو تدير مياهها الشحيحة بنصف قرن من صور «لاندسات»",
+   "summary": "أداة جديدة طورتها الولاية مع ناسا تتيح لمديري المياه اختيار أي قطعة أرض ومعرفة كمية الماء المستهلكة فيها شهرًا بشهر منذ الثمانينيات.",
+   "slug": "new-mexico-water-landsat",
+   "cover": "assets/img/news/new-mexico-water-landsat.jpg",
+   "orig": "Pixels & Parcels – Managing New Mexico's Water with Landsat"
+  },
+  {
+   "field": "space",
+   "url": "https://science.nasa.gov/blogs/ezie/2026/12/03/team-investigates-communication-issue-with-nasas-ezie-mission/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "title": "ناسا تحاول استعادة الاتصال بأحد أقمار «إيزي» الثلاثة التي تقيس تيارات الشفق القطبي",
+   "summary": "توقف أحد الأقمار الصغيرة الثلاثة عن الاتصال بالمحطات الأرضية منذ أوائل أكتوبر، ويرجّح الفريق أنه دخل «الوضع الآمن»، بينما يواصل الآخران جمع البيانات.",
+   "slug": "ezie-cubesat-communication",
+   "cover": "assets/img/news/ezie-cubesat-communication.jpg",
+   "orig": "Team Investigates Communication Issue with NASA's EZIE Mission"
+  },
+  {
+   "field": "engineering",
+   "url": "https://www.nasa.gov/blogs/quesst/2026/12/03/nasa-x-59-explainer-science-behind-x-59s-quiet-supersonic-shape/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "title": "الشكل هو التقنية: لماذا تبدو طائرة X-59 الأسرع من الصوت بهذا الغرابة؟",
+   "summary": "أنف يشغل ثلث طولها، ومحرك فوق الظهر، وقمرة بلا نافذة أمامية: تشرح ناسا كيف صُممت كل تفصيلة في X-59 لتحويل دويّ اختراق حاجز الصوت إلى «طرقة» خافتة.",
+   "slug": "x59-quiet-supersonic-shape",
+   "cover": "assets/img/news/x59-quiet-supersonic-shape.jpg",
+   "orig": "NASA X-59 Explainer: Science Behind X-59's Quiet Supersonic Shape"
+  },
+  {
+   "field": "space",
+   "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "title": "«يوروبا كليبر» تمرّ قرب الأرض على ارتفاع ٣٢٢٨ كم وتنطلق بدفعة جاذبية نحو المشتري",
+   "summary": "أتمّت مركبة ناسا المتجهة إلى قمر المشتري الجليدي «يوروبا» تحليقها قرب الأرض، واستغل العلماء المرور لمعايرة أجهزتها العلمية قبل الوصول عام ٢٠٣٠.",
+   "slug": "europa-clipper-earth-flyby",
+   "cover": "assets/img/news/europa-clipper-earth-flyby.jpg",
+   "orig": "NASA's Europa Clipper Successfully Completes Earth Gravity Assist"
+  },
+  {
+   "field": "earth",
+   "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "title": "عاصفة تاريخية تُغرق جنوب كاليفورنيا: أرقام قياسية في لونغ بيتش ولانكستر ووادي الموت",
+   "summary": "نهر جوي ومنخفض اشتدّ فوق مياه ساحلية دافئة على نحو قياسي، فهطل في يوم واحد ما يفوق ٢٦ سنتيمترًا من المطر في إحدى البلدات، وتلقّى وادي الموت قرابة ٨٠٪ من مطره السنوي.",
+   "slug": "southern-california-storm-dec1",
+   "cover": "assets/img/news/southern-california-storm-dec1.jpg",
+   "orig": "Major Storm Soaks Southern California"
+  },
+  {
+   "field": "space",
+   "url": "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "title": "خلايا جذعية وعضلات تحت المجهر في المدار: أسبوع من علوم الحياة على محطة الفضاء الدولية",
+   "summary": "طاقم البعثة ٧٥ يراقب كيف تتحول خلايا جذعية إلى غضروف أو عضلات في انعدام الوزن، ويختبر دواءً تجريبيًّا لحماية العضلات، بينما يفرغ حمولة سفينتي شحن.",
+   "slug": "iss-stem-muscle-cells-dec4",
+   "cover": "assets/img/news/iss-stem-muscle-cells-dec4.jpg",
+   "orig": "Stem and Muscle Cell Observations on Station Advancing Human Health"
+  },
+  {
+   "field": "space",
+   "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "title": "الكاميرا الصغيرة التي لم يُطلب منها الكثير: كيف صارت «ماردي» عينًا دائمة لكيوريوسيتي على المريخ",
+   "summary": "صُممت كاميرا «ماردي» أسفل المسبار كيوريوسيتي لتصوير دقائق الهبوط فقط، ثم صارت بعد أكثر من ١٤ عامًا أداة جيولوجية تلتقط «أرصفة» من الصور على طول طريق المسبار.",
+   "slug": "curiosity-mardi-camera-sidewalk",
+   "cover": "assets/img/news/curiosity-mardi-camera-sidewalk.jpg",
+   "orig": "Sols 5091-5096: The Little Camera That Could"
+  },
+  {
+   "field": "health",
+   "title": "الدعامة والماء والرياضة: تحليل لـ١٣٩ تجربة يرتّب علاجات خشونة الركبة غير الدوائية",
+   "summary": "قارن تحليل شمل قرابة ١٠ آلاف مريض بين ١٢ علاجًا بلا أدوية لخشونة الركبة، فتصدّرت دعامات الركبة، وبرز العلاج المائي في تخفيف الألم، وجاءت الموجات فوق الصوتية في المرتبة الأخيرة.",
    "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
    "source": "ScienceDaily",
    "lang": "ar",
    "date": "2026-12-05",
-   "orig": "Nearly 10,000 patients reveal what really works for knee arthritis pain"
+   "orig": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+   "slug": "knee-osteoarthritis-nondrug",
+   "cover": "assets/img/news/knee-osteoarthritis-nondrug.jpg"
   },
   {
    "field": "biology",
-   "title": "علماء الآثار يكتشفون روائع عمرها 40 ألف عام تسمى \"اكتشاف العام\"",
-   "summary": "تم اكتشاف منحوتتين مفصلتين بشكل مذهل، يبلغ عمرهما 40 ألف عام، منحوتتين من عاج الماموث، في كهف ألماني. يبلغ طول التماثيل 2 سم فقط، وتلتقط سمات وسلوكيات نابضة بالحياة بشكل ملحوظ، وتعرض التطور المتطور...",
+   "title": "طائران من عاج الماموث بحجم ظفر الإصبع: «اكتشاف العام» في كهف هوله فيلس عمره ٤٠ ألف سنة",
+   "summary": "عُثر في كهف ألماني على تمثالين لطائرين نُحتا من عاج الماموث قبل نحو ٤٠ ألف عام، أحدهما يبدو طائرًا يحضن بيضه، وهما أصغر منحوتات تلك الحقبة المعروفة.",
    "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm",
    "source": "ScienceDaily",
    "lang": "ar",
    "date": "2026-12-05",
-   "orig": "Archaeologists discover 40,000-year-old masterpieces named “find of the year”"
+   "orig": "Archaeologists uncover 40,000-year-old masterpieces called the 'find of the year'",
+   "slug": "hohle-fels-ivory-birds",
+   "cover": "assets/img/news/hohle-fels-ivory-birds.jpg"
   },
   {
-   "field": "biology",
-   "title": "نجح العلماء أخيرًا في فك الرمز السري لقفل حطام سفينة عمره 400 عام",
-   "summary": "استخدم العلماء تقنية المسح المقطعي المحوسب المتقدمة لفك الرمز السري المكون من أربعة أحرف لقفل مركب تم انتشاله من حطام سفينة عمرها أكثر من 400 عام. يحل هذا الاكتشاف لغزًا عمره قرونًا ويثير أسئلة جديدة مثيرة للاهتمام حول...",
+   "field": "engineering",
+   "title": "«ANCE»: الأشعة المقطعية تكشف رمز قفل نحاسي من سفينة غرقت عام ١٥٨٣ دون أن تمسّه",
+   "summary": "استخدم باحثون من جامعة كارديف ومتحف ويلز التصوير المقطعي الدقيق لقراءة الرمز المكوّن من أربعة أحرف لقفل من حطام سفينة «آن فرانسيس».",
    "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
    "source": "ScienceDaily",
    "lang": "ar",
    "date": "2026-12-05",
-   "orig": "Scientists finally crack the secret code of a 400-year-old shipwreck lock"
+   "orig": "Scientists finally cracked the secret code of a 400-year-old shipwreck lock",
+   "slug": "ann-francis-padlock-code",
+   "cover": "assets/img/news/ann-francis-padlock-code.jpg"
   },
   {
    "field": "space",
@@ -73,13 +199,87 @@
   },
   {
    "field": "space",
-   "title": "طاقم أرتميس الثالث يتفقد أوريون",
-   "summary": "في هذه الصورة الملتقطة في 17 نوفمبر 2026، يبتسم رائدا فضاء ناسا راندي بريسنيك (يسار) وفرانك روبيو (يسار الوسط)، ورائد فضاء وكالة الفضاء الأوروبية (وكالة الفضاء الأوروبية) لوكا بارميتانو (وسط يمين)، ورائد فضاء ناسا أندريه دوجلاس (يمين) أثناء فحصهم لنافذة مركبة أوريون الفضائية...",
+   "title": "طاقم «أرتميس 3» يتفقد نوافذ «أوريون» استعدادًا لاختبارات الالتحام بمركبات الهبوط القمري",
+   "summary": "أربعة رواد من ناسا ووكالة الفضاء الأوروبية يفحصون لوحة نافذة لمركبتهم، في مهمة ستبقى في مدار الأرض لتجرّب الالتقاء بأنظمة الهبوط قبل العودة إلى سطح القمر.",
    "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
    "source": "NASA",
    "lang": "ar",
-   "date": "2026-12-04",
-   "orig": "Artemis III Crew Inspects Orion"
+   "date": "2026-12-05",
+   "orig": "Artemis III Crew Inspects Orion",
+   "slug": "artemis-iii-crew-orion",
+   "cover": "assets/img/news/artemis-iii-crew-orion.jpg"
+  },
+  {
+   "field": "space",
+   "title": "هواة ومحطات جامعية تتبّعوا «أرتميس 2» حول القمر… وناسا تفكر في الاستعانة بهم مستقبلًا",
+   "summary": "حلّلت ناسا بيانات ٣٤ جهة متطوعة رصدت المركبة «أوريون» في رحلتها حول القمر، فوجدت أن ١٢ منها تتبّعتها بدقة ثابتة بهوائيات لا يتجاوز قطر بعضها ٦ أمتار.",
+   "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "orig": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+   "slug": "artemis-ii-volunteer-tracking",
+   "cover": "assets/img/news/artemis-ii-volunteer-tracking.jpg"
+  },
+  {
+   "field": "earth",
+   "title": "رقعة شطرنج من الفضاء: «لاندسات» تصوّر أرض أول مطالبة بموجب قانون «المزارع الممنوحة» في أمريكا",
+   "summary": "صورة من القمر «لاندسات 9» لمحيط متنزه «هومستيد» في نبراسكا تكشف شبكة الطرق والحقول التي رسمها قانون عمره أكثر من ١٦٠ عامًا.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "orig": "America's First Homestead Claim",
+   "slug": "homestead-first-claim-landsat",
+   "cover": "assets/img/news/homestead-first-claim-landsat.jpg"
+  },
+  {
+   "field": "physics",
+   "title": "مخطوطة من عام ١٦٦٦ تنسب إلى غاليليو تلسكوبًا بأربع عدسات قبل ظهوره المعروف بأكثر من عقد",
+   "summary": "عثر مؤرخ في جامعة ليمريك على مخطوطة لراهب إسباني تصف تلسكوبًا أرضيًّا من أربع عدسات وتنسبه صراحة إلى غاليليو، لكن النسبة لم تُثبت بعد.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "orig": "Galileo may have built a remarkable telescope history forgot",
+   "slug": "galileo-four-lens-telescope",
+   "cover": "assets/img/news/galileo-four-lens-telescope.jpg"
+  },
+  {
+   "field": "physics",
+   "title": "مادة تمتص الضوء بقوة وتحتفظ بشحناتها طويلًا: كبريتيد البزموت يكسر مقايضة قديمة في الطاقة الشمسية",
+   "summary": "وجد فريق من أكسفورد أن كبريتيد البزموت يخفض معدل فقدان الشحنات بنحو ٧٥٪ مقارنة بأشباه موصلات مماثلة، بفضل «خزان» إلكتروني يحتجز الشحنات.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "orig": "Oxford scientists discover material that breaks a basic rule of solar energy",
+   "slug": "bismuth-sulfide-solar",
+   "cover": "assets/img/news/bismuth-sulfide-solar.jpg"
+  },
+  {
+   "field": "space",
+   "title": "«كنا سبعة… وخلفنا فريق حول العالم»: طاقم البعثة ٧٤ يكرّم من ساندوه من الأرض",
+   "summary": "١٤٠٠ ساعة من البحث، وثلاث مهمات سير في الفضاء، وامتلاء كل منافذ الالتحام بالمحطة لأول مرة: طاقم البعثة ٧٤ يستعيد مهمته في حفل بهيوستن.",
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "orig": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+   "slug": "expedition-74-ceremony",
+   "cover": "assets/img/news/expedition-74-ceremony.jpg"
+  },
+  {
+   "field": "earth",
+   "title": "حين يلتقي الخريف بالشتاء: ثلوج مبكرة فوق ألوان الأوراق في جبال الألب اليابانية",
+   "summary": "صورة من «لاندسات 9» تجمع قممًا بيضاء فوق ٣٠٠٠ متر وغابات ما زالت حمراء وصفراء، في موسم تأخر فيه ثلج جبل فوجي أربعة أسابيع عن موعده.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "orig": "Shades of Autumn and Winter in Japan",
+   "slug": "japan-alps-autumn-snow",
+   "cover": "assets/img/news/japan-alps-autumn-snow.jpg"
   },
   {
    "field": "space",
@@ -90,16 +290,6 @@
    "lang": "ar",
    "date": "2026-12-04",
    "orig": "NASA, Italy to Provide Update on Moon Base Plans"
-  },
-  {
-   "field": "space",
-   "title": "متطوعو ناسا يتتبعون Artemis II، ويمكن أن يساعدوا في البعثات المستقبلية",
-   "summary": "بينما تستعد وكالة ناسا لمهمات أرتميس المستقبلية والوجود البشري المستدام على القمر، تقوم الوكالة بتقييم طرق جديدة لتوسيع القدرات التي تحافظ على اتصال المركبات الفضائية بالأرض. تحليل البيانات التي تم جمعها خلال برنامج Artemis II التطوعي...",
-   "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-04",
-   "orig": "NASA Volunteers Tracked Artemis II, Could Help Future Missions"
   },
   {
    "field": "physics",
@@ -210,36 +400,6 @@
    "lang": "ar",
    "date": "2026-12-03",
    "orig": "APOD: 2026 December 3 – The Dragon’s Egg"
-  },
-  {
-   "field": "space",
-   "title": "المطالبة بالمنزل الأول في أمريكا",
-   "summary": "الشبكة المستطيلة التي تغطي أجزاء من منطقة السهول الكبرى بالولايات المتحدة هي جزئيًا نتيجة لقانون العزبة لعام 1862.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-03",
-   "orig": "America’s First Homestead Claim"
-  },
-  {
-   "field": "space",
-   "title": "ربما يكون جاليليو قد بنى تلسكوبًا رائعًا نسيه التاريخ",
-   "summary": "قد تكشف مخطوطة منسية تعود لعام 1666 عن إنجاز تكنولوجي لم يكن معروفًا من قبل لجاليليو جاليلي. اكتشف أحد الباحثين أوصافًا ورسومات تفصيلية لتلسكوب رباعي العدسات منسوبة صراحةً إلى العالم الشهير. وفي حال تأكيد…",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-03",
-   "orig": "Galileo may have built a remarkable telescope that history forgot"
-  },
-  {
-   "field": "physics",
-   "title": "اكتشف علماء أكسفورد مادة تكسر قاعدة أساسية للطاقة الشمسية",
-   "summary": "اكتشف العلماء شبه موصل غير عادي يمتص أشعة الشمس بقوة مع تقليل معدل فقدان الشحنة الكهربائية بنسبة 75% تقريبًا مقارنة بالمواد التقليدية ذات امتصاص الضوء المماثل. الاختراق يتحدى…",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-03",
-   "orig": "Oxford scientists discover a material that breaks a fundamental rule of solar energy"
   },
   {
    "field": "physics",
@@ -553,16 +713,6 @@
   },
   {
    "field": "space",
-   "title": "طاقم البعثة 74 يفكر في المهمة ويكرم الفرق على الأرض",
-   "summary": "في 17 نوفمبر، اجتمع رواد الفضاء ورواد الفضاء وعائلاتهم وأعضاء القوى العاملة في وكالة ناسا في مركز الفضاء في هيوستن للاحتفال بعودة طاقم البعثة 74 من رحلة استكشافية علمية على متن محطة الفضاء الدولية. كما اعترف الحدث…",
-   "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-02",
-   "orig": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth"
-  },
-  {
-   "field": "space",
    "title": "النهج فوق أفريقيا",
    "summary": "في هذه الصورة الملتقطة في 26 نوفمبر 2026، تقترب مركبة الشحن الفضائية Progress 97، التي تحمل حوالي ثلاثة أطنان من الطعام والوقود والإمدادات، من محطة الفضاء الدولية فوق الكثبان الرملية والهضاب الصخرية والتلال الصخرية المعزولة في وادي الساورة بالجزائر. ال…",
    "url": "https://www.nasa.gov/image-article/approach-above-africa/",
@@ -610,16 +760,6 @@
    "lang": "ar",
    "date": "2026-12-02",
    "orig": "APOD: 2026 December 2 – The Curious Case of Abell 35"
-  },
-  {
-   "field": "space",
-   "title": "ظلال الخريف والشتاء في اليابان",
-   "summary": "تساقطت الثلوج في بداية الموسم على الجبال التي كانت منحدراتها لا تزال مشوبة بلون الخريف.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-02",
-   "orig": "Shades of Autumn and Winter in Japan"
   },
   {
    "field": "health",
