@@ -1,23 +1,5 @@
 [
  {
-  "field": "space",
-  "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-  "summary": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-  "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-11-28"
- },
- {
-  "field": "space",
-  "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-  "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-  "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-11-29"
- },
- {
   "field": "physics",
   "title": "The squishy physics behind sticky notes",
   "summary": "Tim Atherton thinks sticky notes are a masterpiece of design and engineering. Consider the challenges they overcome: They adhere to all kinds of surfaces, stay put for long periods and don't leave marks when removed. These feats can be attributed to the…",
@@ -646,5 +628,95 @@
   "source": "Phys.org",
   "lang": "en",
   "date": "2026-12-03"
+ },
+ {
+  "field": "space",
+  "title": "Sols 5091-5096: The Little Camera That Could",
+  "summary": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec. 4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was…",
+  "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-05"
+ },
+ {
+  "field": "physics",
+  "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
+  "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel…",
+  "url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-04"
+ },
+ {
+  "field": "physics",
+  "title": "High-speed atomic force microscopy reveals how proteins reshape DNA for healthy cell division",
+  "summary": "Researchers at the Nano Life Science Institute (WPI-NanoLSI) at Kanazawa University have captured real-time images showing how proteins help fold and organize DNA. Using a powerful imaging technique that can follow individual molecules in motion, Keesiang Lim…",
+  "url": "https://phys.org/news/2026-12-high-atomic-microscopy-reveals-proteins.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-04"
+ },
+ {
+  "field": "physics",
+  "title": "Microcraters created by extreme-ultraviolet laser pulses offer a fast and precise way to process materials",
+  "summary": "Ultrashort, intense pulses of extreme-ultraviolet light could enable exceptionally precise, direct machining of material surfaces. A team of physicists from research institutions in Poland, Germany and Japan has demonstrated the potential of this innovative…",
+  "url": "https://phys.org/news/2026-12-microcraters-extreme-ultraviolet-laser-pulses.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-04"
+ },
+ {
+  "field": "physics",
+  "title": "Record-length nanopores hold molecules longer for improved detection",
+  "summary": "Oxford University chemists have built record-length protein nanopores that retain molecules for longer, which makes single-molecule sensing more precise.",
+  "url": "https://phys.org/news/2026-12-length-nanopores-molecules-longer.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-04"
+ },
+ {
+  "field": "biology",
+  "title": "An extinct human species survived where scientists thought it couldn’t",
+  "summary": "Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261201200721.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-04"
+ },
+ {
+  "field": "biology",
+  "title": "Scientists discover fish from the 1800s still swimming in an American river",
+  "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile,…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-04"
+ },
+ {
+  "field": "health",
+  "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+  "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-04"
+ },
+ {
+  "field": "tech",
+  "title": "Light reveals the invisible flaws in next-generation semiconductors",
+  "summary": "A new analytical technique reveals hidden imperfections in ultra-thin semiconductors by decoding subtle patterns in the light they emit. The discovery could help scientists engineer more reliable materials for advanced electronics, optical devices, and…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-04"
+ },
+ {
+  "field": "space",
+  "title": "Solar gusts can disrupt GPS and power grids. A new model estimates their likely speeds four days ahead",
+  "summary": "From electrical power grids to phone signals, from GPS satellites to radio communications, much of the infrastructure we rely on is vulnerable to high-speed solar wind streams. These streams occur when portions of the solar wind—charged particles constantly…",
+  "url": "https://phys.org/news/2026-12-solar-gusts-disrupt-gps-power.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-04"
  }
 ]
