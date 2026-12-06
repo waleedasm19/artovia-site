@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:44:06Z",
+ "updated": "2026-12-06T08:19:15Z",
  "items": [
   {
    "field": "health",
@@ -240,6 +240,16 @@
    "orig": "APOD: 2026 December 3 – The Dragon's Egg",
    "slug": "dragons-egg-nebula",
    "cover": "assets/img/news/dragons-egg-nebula.jpg"
+  },
+  {
+   "field": "space",
+   "title": "2026 6 ديسمبر: باركر: أصوات الرياح الشمسية",
+   "summary": "APOD Science APOD APOD: 2026 6 ديسمبر: باركر:... فهرس التقديمات لأرشيف APOD اليوم بحث التقويم RSS التعليم حول مناقشة APOD علم الفلك صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-06",
+   "orig": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind"
   },
   {
    "field": "space",
