@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:19:15Z",
+ "updated": "2026-12-06T20:38:56Z",
  "items": [
   {
    "field": "health",
@@ -240,6 +240,16 @@
    "orig": "APOD: 2026 December 3 – The Dragon's Egg",
    "slug": "dragons-egg-nebula",
    "cover": "assets/img/news/dragons-egg-nebula.jpg"
+  },
+  {
+   "field": "space",
+   "title": "نفس الفيزياء التي تجمع المادة معًا يمكن أن تؤدي إلى انفصال الكون",
+   "summary": "قد يكون لأحد أعظم الألغاز في الفيزياء الحديثة تفسير مألوف بشكل غير متوقع. يقترح الباحثون في جامعة كولومبيا البريطانية وجامعة شيفيلد أن الطاقة المظلمة، القوة الغامضة التي تحرك التوسع المتسارع...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-06",
+   "orig": "The same physics that holds matter together could be driving the universe apart"
   },
   {
    "field": "space",
@@ -490,6 +500,46 @@
    "orig": "Shades of Autumn and Winter in Japan",
    "slug": "japan-alps-autumn-snow",
    "cover": "assets/img/news/japan-alps-autumn-snow.jpg"
+  },
+  {
+   "field": "physics",
+   "title": "يمكن أن يساعد اختراق الاندماج النووي في إطلاق قوة الشمس على الأرض",
+   "summary": "طور العلماء في EPFL نظرية جديدة يمكن أن تساعد في التغلب على أحد أكبر التحديات في الاندماج النووي: الحفاظ على استقرار البلازما شديدة الحرارة بدرجة كافية لإنتاج الطاقة بكفاءة. على مدى أكثر من أربعة عقود، عرف الباحثون أن التسخين...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "orig": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth"
+  },
+  {
+   "field": "health",
+   "title": "قد يؤثر السبب الخفي الذي يمكن علاجه لارتفاع ضغط الدم على الملايين",
+   "summary": "اكتشف العلماء طفرات مخفية في الهرمونات الليلية يمكن أن تفسر سبب عدم تشخيص السبب الشائع والمحتمل لارتفاع ضغط الدم. يمكن لجهاز مبتكر يمكن ارتداؤه أن يساعد الأطباء على اكتشاف هذه التشوهات في وقت مبكر، ...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "orig": "A hidden and potentially curable cause of high blood pressure may affect millions"
+  },
+  {
+   "field": "health",
+   "title": "الأشخاص الذين يعيشون حتى 100 عام يتشاركون في سمة مدهشة من بكتيريا الأمعاء",
+   "summary": "اكتشف العلماء وظيفة وقائية محتملة لبكتيريا الأمعاء مرتبطة بطول عمر الإنسان الاستثنائي. وقد أدى تعزيز هذا النشاط باستخدام البكتيريا المهندسة إلى تحسين الصحة الأيضية لدى الفئران المسنة، مما يشير إلى استراتيجية جديدة واعدة…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "orig": "People who live to 100 share a surprising gut bacteria trait"
+  },
+  {
+   "field": "tech",
+   "title": "يكشف علماء معهد ماساتشوستس للتكنولوجيا عن عدد القتلى الخفي في مراكز البيانات الأمريكية",
+   "summary": "يقدر باحثو معهد ماساتشوستس للتكنولوجيا أن تلوث الهواء الناجم عن الطلب على الكهرباء في مراكز البيانات ساهم في 650 حالة وفاة مبكرة في جميع أنحاء الولايات المتحدة في عام 2023 وحده. من المثير للدهشة أن المجتمعات التي تبعد مئات الأميال عن مراكز البيانات الرئيسية قد تواجه بعضًا من ...",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-05",
+   "orig": "MIT scientists reveal the hidden death toll of America’s data centers"
   },
   {
    "field": "space",
