@@ -1,50 +1,5 @@
 [
  {
-  "field": "physics",
-  "title": "The squishy physics behind sticky notes",
-  "summary": "Tim Atherton thinks sticky notes are a masterpiece of design and engineering. Consider the challenges they overcome: They adhere to all kinds of surfaces, stay put for long periods and don't leave marks when removed. These feats can be attributed to the…",
-  "url": "https://phys.org/news/2026-11-squishy-physics-sticky.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-30"
- },
- {
-  "field": "physics",
-  "title": "Flashing hologram demonstrates a new type of optical meta-atom",
-  "summary": "Researchers have demonstrated a new type of optical meta-atom for visible light that can be switched on and off electrically. The technology was demonstrated with a hologram of a flashing star. According to the Linköping University researchers behind the…",
-  "url": "https://phys.org/news/2026-11-hologram-optical-meta-atom.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-30"
- },
- {
-  "field": "physics",
-  "title": "Modeling raindrops of all sizes—a quantum computing approach",
-  "summary": "Kazumasa Ueno and Hiroaki Miura from the University of Tokyo have developed a quantum computing approach to modeling rain droplet formation that achieves the same level of accuracy as conventional classical methods with lower computational costs. This…",
-  "url": "https://phys.org/news/2026-11-raindrops-sizes-quantum-approach.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-30"
- },
- {
-  "field": "physics",
-  "title": "No smooth fluid with one pressure holds open the classic wormhole in the simplest gravity coupling curvature to matter",
-  "summary": "Can a wormhole be held open by the simplest kind of matter, a fluid with the same pressure in every direction, if gravity is modified? My colleague Davide Batic, our doctoral student Mark Essa Sukaiti and I tested this in the simplest theory in which…",
-  "url": "https://phys.org/news/2026-11-smooth-fluid-pressure-classic-wormhole.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-30"
- },
- {
-  "field": "physics",
-  "title": "One microcomb does the work of two in picometer-precision distance measurements",
-  "summary": "Dissipative Kerr solitons in optical microresonators have revolutionized frequency comb technology, enabling chip-scale integration of spectrometers, optical frequency synthesizers, optical clocks and lidar systems. However, integrated solitons have…",
-  "url": "https://phys.org/news/2026-11-microcomb-picometer-precision-distance.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-30"
- },
- {
   "field": "biology",
   "title": "Ancient skulls challenge decades of thinking about human evolution",
   "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have…",
@@ -61,24 +16,6 @@
   "source": "ScienceDaily",
   "lang": "en",
   "date": "2026-12-01"
- },
- {
-  "field": "space",
-  "title": "A new legal framework for planet Earth",
-  "summary": "Why does the moon have legal protections that Earth lacks? Dr. Justin Sobion explores the surprising gap in international law and makes the case for a new model of Earth trusteeship to protect the planet for future generations.",
-  "url": "https://phys.org/news/2026-11-legal-framework-planet-earth.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-30"
- },
- {
-  "field": "space",
-  "title": "Six months in orbit will test whether wood can replace aluminum in satellites",
-  "summary": "Can wood replace aluminium in satellites and thereby help protect the atmosphere? To answer this question, four samples of densified wood were sent to the International Space Station (ISS) over the weekend. They will spend half a year there, braving the…",
-  "url": "https://phys.org/news/2026-11-months-orbit-wood-aluminum-satellites.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-11-30"
  },
  {
   "field": "space",
@@ -718,5 +655,41 @@
   "source": "Phys.org",
   "lang": "en",
   "date": "2026-12-04"
+ },
+ {
+  "field": "space",
+  "title": "APOD: 2026 December 7 – Deep Andromeda",
+  "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+  "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-07"
+ },
+ {
+  "field": "space",
+  "title": "A Greener Anatahan",
+  "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+  "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-07"
+ },
+ {
+  "field": "space",
+  "title": "Webb finds signs that hot Jupiters swallowed asteroid-like debris as they formed",
+  "summary": "\"Hot Jupiters\"—massive exoplanets that orbit their stars at really short distances—pose something of a challenge for models of planet formation. Planets form within a protoplanetary disk of gas and dust that surrounds the young star. Dust within the disk…",
+  "url": "https://phys.org/news/2026-12-webb-hot-jupiters-swallowed-asteroid.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-07"
+ },
+ {
+  "field": "space",
+  "title": "Gaia observes the movements of galaxies—millions of light-years away",
+  "summary": "Two billion stars. Hidden black holes and thousands of new exoplanets. Now the European Space Agency (ESA) is releasing the most detailed map of the Milky Way to date. The measurements even make it possible to study the movements of stars in galaxies millions…",
+  "url": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-06"
  }
 ]
