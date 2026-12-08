@@ -1,6 +1,186 @@
 {
- "updated": "2026-12-07T08:26:37Z",
+ "updated": "2026-12-08T02:12:54Z",
  "items": [
+  {
+   "field": "physics",
+   "title": "فريق يبني \"ساعة توقيت\" فائقة السرعة للكشف عن الجسيمات",
+   "summary": "إن معرفة متى وأين تحدث تفاعلات الجسيمات دون الذرية داخل الكاشف أمر ضروري للفيزيائيين لفهم ما حدث بالضبط ونوع الجسيمات المشاركة، والتمييز بين إشارة وأخرى. فيزياء الطاقة العالية المستقبلية...",
+   "url": "https://phys.org/news/2026-12-team-ultrafast-stopwatch-particle-detectors.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-08",
+   "orig": "Team builds ultrafast 'stopwatch' for particle detectors"
+  },
+  {
+   "field": "physics",
+   "title": "كشف التقزح اللوني لريش الطاووس: كيف يؤثر علم الوراثة على الهياكل النانوية",
+   "summary": "ترجع الألوان النابضة بالحياة للطيور إلى الهياكل النانوية الموجودة في الريش نفسه، وهذا أمر معروف كثيرًا. ولكن كيف تؤثر التغيرات الجينية على تكوين هذه البنى النانوية وتنتج مثل هذا الروعة الملونة؟ قام فريق من الباحثين في…",
+   "url": "https://phys.org/news/2026-12-unraveling-iridescence-peacock-feathers-genetics.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-08",
+   "orig": "Unraveling the iridescence of peacock feathers: How genetics influence nanostructures"
+  },
+  {
+   "field": "space",
+   "title": "الكشف عن الصور الأولى للتلسكوب الفضائي الروماني التابع لناسا",
+   "summary": "يقدم مدير ناسا جاريد إسحاقمان إحدى الصور الأولى من تلسكوب نانسي جريس الروماني الفضائي التابع لناسا إلى جمهور الاتحاد الجيوفيزيائي الأمريكي (AGU) في هذه الصورة الملتقطة في 7 ديسمبر 2026. تُظهر الصورة التي يبلغ حجمها مليار بكسل لسديم كارينا كيف يمكن للرومان أن…",
+   "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "NASA’s Roman Space Telescope First Images Revealed"
+  },
+  {
+   "field": "space",
+   "title": "ناسا تطلق الصور الأولى من تلسكوب نانسي جريس الفضائي الروماني",
+   "summary": "تعرض سبع مناظر جديدة من تلسكوب نانسي جريس رومان الفضائي التابع لناسا قوة المسح السريع للكون بدقة عالية وتثبت التقنيات الجديدة التي سيتم استخدامها في النهاية لتصوير الكواكب مباشرة خارج نظامنا الشمسي. هذه أول…",
+   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "NASA Releases First Images From Nancy Grace Roman Space Telescope"
+  },
+  {
+   "field": "space",
+   "title": "تُظهر الصورة الرومانية لسديم أوريون التابعة لناسا ولادة النجوم على نطاق واسع",
+   "summary": "استكشف صورة رومان أوريون لتتعرف على كيفية قيام المرصد بتوسيع خليط النوافذ الصغيرة عالية الدقة من التلسكوبات السابقة على السديم بأكمله، مما يكشف عن المزيد من النظام البيئي الكوني للمصنع النجمي بتفاصيل واضحة.",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth"
+  },
+  {
+   "field": "space",
+   "title": "رومان ناسا يكشف عن قلب درب التبانة، موطن الثقب الأسود الوحشي",
+   "summary": "تُظهر صورة جديدة التقطتها تلسكوب نانسي جريس رومان الفضائي التابع لناسا جزءًا كبيرًا من شريط درب التبانة، وهو منظرنا الجانبي لمجرتنا الحلزونية. الفسيفساء التي تم إصدارها يوم الاثنين هي لقطة من أفلام درب التبانة المستقبلية التي سيصورها رومان أثناء البحث عن…",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole"
+  },
+  {
+   "field": "space",
+   "title": "يبدو أورانوس ونبتون وكأنهما توأمان، لكن أصولهما قد تكون مختلفة تمامًا",
+   "summary": "قد يبدو أورانوس ونبتون وكأنهما توأم كوكبي، لكن كيمياءهما الخفية تشير إلى أنهما من أصول مختلفة بشكل ملحوظ. باستخدام ملاحظات الغلاف الجوي ونماذج الكمبيوتر المتطورة، اكتشف فريق دولي من الباحثين أن أعماق نبتون…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "Uranus and Neptune look like twins, but their origins may be worlds apart"
+  },
+  {
+   "field": "physics",
+   "title": "يؤدي تمديد الماس إلى فتح قوة كمية مخفية",
+   "summary": "يمكن أن تصبح العيوب الصغيرة في الماس الأساس لجيل جديد من أجهزة الاستشعار الكمومية فائقة الحساسية. اكتشف الباحثون أن تمديد أو ضغط الماس يغير الضوء المنبعث من هذه العيوب بشكل متوقع، مما يحولها بشكل فعال إلى…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "Stretching diamonds unlocks a hidden quantum power"
+  },
+  {
+   "field": "physics",
+   "title": "تعمل العملية فائقة السرعة على تحويل الأخشاب والمواد الزراعية غير المعالجة إلى بلورات نانوية من السليلوز",
+   "summary": "تجمع المواد النانوية، مثل بلورات السليلوز النانوية، بين تجدد النباتات والقوة غير العادية والصلابة وخفة الوزن. وهي مشتقة من الكتلة الحيوية مثل الخشب والخيزران وسيقان المحاصيل، وتوفر بديلاً مستدامًا وقابلاً للتحلل الحيوي لمنتج اليوم...",
+   "url": "https://phys.org/news/2026-12-ultrafast-untreated-wood-agricultural-materials.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "Ultrafast process turns untreated wood and agricultural materials into cellulose nanocrystals"
+  },
+  {
+   "field": "physics",
+   "title": "هل يستطيع فلوريد الفضة النانوية محاربة التجاويف دون ترك وصمة عار؟ ربما تبدأ الإجابة على الرف",
+   "summary": "اكتشف باحثون في جامعة ولاية أوريغون طرقًا لتحسين علاج جديد واعد وغير جراحي لتسوس الأسنان، وهو علاج يتضمن قيام طبيب أسنان بتطبيق خليط سائل من جزيئات الفضة النانوية والفلورايد على الأسنان المتحللة.",
+   "url": "https://phys.org/news/2026-12-nanosilver-fluoride-cavities-shelf.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "Can nanosilver fluoride fight cavities without leaving a stain? The answer may start on the shelf"
+  },
+  {
+   "field": "biology",
+   "title": "مضاد حيوي طبيعي ينزع سلاح الفطريات القاتلة دون قتلها",
+   "summary": "اكتشف الباحثون أن مضادًا حيويًا بكتيريًا طبيعيًا يسمى الجلاديولين يمكن أن يوقف بشكل فعال السلوك العدواني للفطريات التي قد تكون مميتة. إنه يخدع المبيضات البيضاء في استنفاد إمدادات الجلوكوز بسرعة، مما يجبرها...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "A natural antibiotic disarms a deadly fungus without killing it"
+  },
+  {
+   "field": "health",
+   "title": "تكشف دراسة مرض السكري التكلفة الخفية للحفاظ على نسبة السكر في الدم ثابتة للغاية",
+   "summary": "قد يتمتع الأشخاص المصابون بداء السكري بنوعية حياة أفضل عندما يسمحون ببعض التقلبات الطبيعية في نسبة السكر في الدم مع الحفاظ على مستويات الجلوكوز الصحية. يشير الباحثون إلى أن الضغط لتحقيق استقرار تام في نسبة السكر في الدم يمكن أن يؤدي إلى نشوء حالة غير ضرورية...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "Diabetes study reveals the hidden cost of keeping blood sugar too steady"
+  },
+  {
+   "field": "tech",
+   "title": "كشفت مخاوف التشفير التي يسببها الذكاء الاصطناعي عن مشكلة في الاتصال لن تنتهي",
+   "summary": "ظهرت هذه القصة في الأصل في The Algorithm، رسالتنا الإخبارية الأسبوعية حول الذكاء الاصطناعي. للحصول على قصص مثل هذه في بريدك الوارد أولاً، قم بالتسجيل هنا. التشفير - الذي يخفي البيانات الحساسة مثل المعلومات المصرفية وأسرار الدولة خلف عمليات حسابية صعبة للغاية - هو...",
+   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "AI’s cryptography scare exposed a communication problem that isn’t going away"
+  },
+  {
+   "field": "tech",
+   "title": "كبير علماء OpenAI: \"يجب علينا تحديد نقطة توقف\"",
+   "summary": "في كل مرة أتحدث فيها مع جاكوب باتشوكي، كبير العلماء في شركة OpenAI، يبدو أكثر قلقًا بشأن المستقبل مما كان عليه في المرة السابقة. قال لي يوم الثلاثاء الماضي: \"السيناريو الذي يقلقني أكثر هو أننا سندخل في سباق تسلح على الذكاء الاصطناعي\". \"أنا قلق من أن ...",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "OpenAI’s chief scientist: “We must establish a stopping point”"
+  },
+  {
+   "field": "space",
+   "title": "قد يشبه النظام الكوكبي البعيد نظامنا في مراحله المبكرة",
+   "summary": "وجدت دراسة أجراها معهد أبحاث الجنوب الغربي أوجه تشابه بين PDS 70، وهو نظام كوكبي أولي شاب يقع على بعد 370 سنة ضوئية من الأرض، ونظامنا الشمسي في مراحله المبكرة. PDS 70 هو نجم شاب نسبيًا في كوكبة قنطورس. انها…",
+   "url": "https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "A distant planetary system may resemble our own in its early stages"
+  },
+  {
+   "field": "space",
+   "title": "تشير خرائط جاذبية القمر إلى أربعة أنابيب حمم مخفية يمكن أن توفر يومًا ما ملاذًا آمنًا لرواد الفضاء",
+   "summary": "ويتعرض سطح القمر لتقلبات شديدة في درجات الحرارة وإشعاعات خطيرة، وكلاهما يتعارض مع حياة الإنسان. وعلى الرغم من عدم وجود خطة قوية لسكن الإنسان على سطح القمر في أي وقت قريب، فقد وضع برنامج أرتميس التابع لناسا مؤخرًا…",
+   "url": "https://phys.org/news/2026-12-gravity-moon-hint-hidden-lava.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "Gravity maps of the moon hint at four hidden lava tubes that could someday provide a safe haven for astronauts"
+  },
+  {
+   "field": "space",
+   "title": "قد تعطي الموجات الصوتية الرياح الشمسية أول دفعة من الحرارة",
+   "summary": "لأكثر من 50 عامًا، ظل علماء الفلك في صراع مع هذا اللغز. يجب أن تصبح البلازما المتدفقة بعيدًا عن سطح الشمس أكثر برودة أثناء تحركها عبر الهالة، وهي الطبقة الخارجية للغلاف الجوي للشمس.",
+   "url": "https://phys.org/news/2026-12-solar.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "Sound waves may give solar wind its first burst of heat"
+  },
+  {
+   "field": "space",
+   "title": "هل يوجد برق في كوكب الزهرة الجهنمي؟ العلماء ينطلقون من نظرية عمرها 50 عامًا",
+   "summary": "البرق هو أكثر عجائب الدنيا الطبيعية بريقًا. ولكن إذا كان موجودًا على كوكب الزهرة، فإنه سيبقى خجولًا.",
+   "url": "https://phys.org/news/2026-12-hellish-venus-lightning-scientists-zap.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-07",
+   "orig": "Does hellish Venus have lightning? Scientists zap a 50-year-old theory"
+  },
   {
    "field": "health",
    "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
@@ -240,6 +420,36 @@
    "orig": "APOD: 2026 December 3 – The Dragon's Egg",
    "slug": "dragons-egg-nebula",
    "cover": "assets/img/news/dragons-egg-nebula.jpg"
+  },
+  {
+   "field": "space",
+   "title": "ينفد الوقت لدى علماء الفلك لدراسة كوكب عملاق غريب",
+   "summary": "اكتشف علماء الفلك كوكبا متطرفا يدور حول نجم شديد الحرارة كل يومين في مدار غريب يشير إلى ماض كوني عنيف. يمكن أن يكشف هذا الاكتشاف النادر عن كيفية هجرة الكواكب العملاقة وتطورها، لكن العلماء ليس لديهم سوى وقت طويل...",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-06",
+   "orig": "Astronomers are running out of time to study a bizarre giant planet"
+  },
+  {
+   "field": "physics",
+   "title": "عيوب صغيرة في معدن غريب تفتح لغزًا كميًا عمره قرن من الزمان",
+   "summary": "تمكن علماء في جامعة كولومبيا من محاصرة موجات الإلكترون داخل معدن لأول مرة، مما يؤكد تنبؤًا كميًا عمره قرن تقريبًا. على الرغم من وجود عدد لا يحصى من طرق الهروب المحتملة، تظل الإلكترونات محصورة بسبب تداخل موجاتها...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-06",
+   "orig": "Tiny flaws in a strange metal unlock a century-old quantum mystery"
+  },
+  {
+   "field": "health",
+   "title": "ترتبط مكملات النوم الشائعة بزيادة خطر الإصابة بقصور القلب بنسبة 90٪",
+   "summary": "تم ربط استخدام الميلاتونين على المدى الطويل بزيادة خطر الإصابة بقصور القلب والاستشفاء والوفاة في دراسة أولية كبيرة للبالغين الذين يعانون من الأرق المزمن. وتثير النتائج المفاجئة مخاوف بشأن سلامة أحد…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-06",
+   "orig": "Popular sleep supplement linked to a 90% higher risk of heart failure"
   },
   {
    "field": "space",
