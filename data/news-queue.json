@@ -1,33 +1,6 @@
 [
  {
   "field": "space",
-  "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-  "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate…",
-  "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-12-03"
- },
- {
-  "field": "space",
-  "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-  "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of…",
-  "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-12-03"
- },
- {
-  "field": "biology",
-  "title": "Lab-grown human embryo models have a surprising problem",
-  "summary": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and unlock long-standing…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-03"
- },
- {
-  "field": "space",
   "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
   "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
   "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
@@ -43,42 +16,6 @@
   "source": "NASA",
   "lang": "en",
   "date": "2026-12-04"
- },
- {
-  "field": "space",
-  "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-  "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight…",
-  "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-12-03"
- },
- {
-  "field": "space",
-  "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-  "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-  "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-12-03"
- },
- {
-  "field": "space",
-  "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
-  "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-03"
- },
- {
-  "field": "physics",
-  "title": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
-  "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under…",
-  "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-03"
  },
  {
   "field": "physics",
@@ -99,33 +36,6 @@
   "date": "2026-12-04"
  },
  {
-  "field": "physics",
-  "title": "With new microscopy method, scientists can observe processes in high resolution without electron beam damage",
-  "summary": "An international team led by researchers at the University of Vienna and Leiden University has demonstrated a new way to observe the nanoscale world. Optical Near-field Electron Microscopy (ONEM) uses light to probe samples and electrons to form images.",
-  "url": "https://phys.org/news/2026-12-microscopy-method-scientists-high-resolution.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-12-03"
- },
- {
-  "field": "physics",
-  "title": "Turning chaos into order: A new route to self-assembling smart materials",
-  "summary": "Researchers from Koç University and the University of Edinburgh have discovered that chaotic fluid motion, rather than simply disrupting structures, can drive soft particles to spontaneously assemble into stable, densely packed clusters. Published in Nature…",
-  "url": "https://phys.org/news/2026-12-chaos-route-smart-materials.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-12-03"
- },
- {
-  "field": "biology",
-  "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-  "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-03"
- },
- {
   "field": "biology",
   "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
   "summary": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branches. Remarkably,…",
@@ -133,15 +43,6 @@
   "source": "ScienceDaily",
   "lang": "en",
   "date": "2026-12-04"
- },
- {
-  "field": "health",
-  "title": "This popular fermented food could help flush nanoplastics from your body",
-  "summary": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions resembling the human intestine. Mice…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-03"
  },
  {
   "field": "health",
@@ -153,24 +54,6 @@
   "date": "2026-12-04"
  },
  {
-  "field": "tech",
-  "title": "Rethinking governance for AI at scale",
-  "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational…",
-  "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-  "source": "MIT Technology Review",
-  "lang": "en",
-  "date": "2026-12-03"
- },
- {
-  "field": "tech",
-  "title": "Building for two complementary modes of AI work",
-  "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where…",
-  "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-  "source": "MIT Technology Review",
-  "lang": "en",
-  "date": "2026-12-03"
- },
- {
   "field": "space",
   "title": "How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway",
   "summary": "On Feb. 28, 2021, a massive fireball streaked across the skies of Gloucestershire in the U.K. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and captured in thousands of doorbell videos before finally crashing to Earth after…",
@@ -178,33 +61,6 @@
   "source": "Phys.org",
   "lang": "en",
   "date": "2026-12-04"
- },
- {
-  "field": "space",
-  "title": "Swarm unveils the impacts of different geomagnetic storms",
-  "summary": "The sun is far more than a blazing ball of light. It is a dynamic and constantly changing star, capable of hurling enormous bursts of energy and electrically charged particles into space. These events, collectively known as solar activity, include solar…",
-  "url": "https://phys.org/news/2026-12-swarm-unveils-impacts-geomagnetic-storms.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-12-03"
- },
- {
-  "field": "space",
-  "title": "Simulations reveal the likely fate of Mercury's ejected mantle",
-  "summary": "Through new simulations, a team of astronomers in the U.K. has gathered promising evidence that Mercury was once far more massive than it is today and that much of its mantle was stripped away by a dramatic impact in the distant past. Led by Tuhin Ghosh at…",
-  "url": "https://phys.org/news/2026-12-simulations-reveal-fate-mercury-ejected.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-12-03"
- },
- {
-  "field": "space",
-  "title": "Milky Way's gravity is quietly making 'hot Jupiters,' study finds",
-  "summary": "The gentle gravitational pull of the galaxy on widely separated pairs of stars could explain up to 40% of \"hot Jupiters\" and some of the planets that drift between the stars, according to astronomers from Monash University and Australian Astronomical Optics,…",
-  "url": "https://phys.org/news/2026-12-milky-gravity-quietly-hot-jupiters.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-12-03"
  },
  {
   "field": "space",
@@ -673,5 +529,194 @@
   "source": "Phys.org",
   "lang": "en",
   "date": "2026-12-08"
+ },
+ {
+  "field": "space",
+  "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+  "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young…",
+  "url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-09"
+ },
+ {
+  "field": "space",
+  "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+  "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and…",
+  "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-09"
+ },
+ {
+  "field": "space",
+  "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+  "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+  "url": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-09"
+ },
+ {
+  "field": "space",
+  "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+  "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its…",
+  "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-09"
+ },
+ {
+  "field": "space",
+  "title": "James Webb reveals the surprisingly rocky past of giant gas planets",
+  "summary": "James Webb observations reveal that seven giant exoplanets likely acquired most of their heavier elements by devouring asteroid-like objects. Their atmospheres preserve chemical clues to their formation and dramatic journeys across distant planetary systems…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261207182456.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-09"
+ },
+ {
+  "field": "physics",
+  "title": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
+  "summary": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-09"
+ },
+ {
+  "field": "physics",
+  "title": "Crowding history controls collective mechanics and muscle formation in myoblasts",
+  "summary": "A research team led by Professor K Jimmy Hsia, now at the Eastern Institute of Technology (EIT), Ningbo, China, together with collaborators at Nanyang Technological University (NTU), Singapore, has shown that the mechanical and functional state of crowded…",
+  "url": "https://phys.org/news/2026-12-crowding-history-mechanics-muscle-formation.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-10"
+ },
+ {
+  "field": "physics",
+  "title": "Researchers paint roses without pigments: Hot air makes the colors more vivid",
+  "summary": "Is it possible to paint a red rose or a purple flower without pigments? A research team led by Professor Shin-Hyun Kim of the Department of Chemical and Biomolecular Engineering at the Korea Advanced Institute of Science and Technology (KAIST) has developed a…",
+  "url": "https://phys.org/news/2026-12-roses-pigments-hot-air-vivid.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-10"
+ },
+ {
+  "field": "physics",
+  "title": "Stacked nanosheets produce laser-like emission at ultralow power",
+  "summary": "An advanced material developed by UCLA researchers produced continuous, laser-like emission at room temperature. The basis for the material, a semiconductor called molybdenum disulfide, interacts strongly with light when formed into an atomically thin sheet.…",
+  "url": "https://phys.org/news/2026-12-stacked-nanosheets-laser-emission-ultralow.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-09"
+ },
+ {
+  "field": "physics",
+  "title": "New transfer method brings graphene electronics closer to large-scale manufacturing",
+  "summary": "Graphene has long been regarded as a promising material for the electronics and quantum technologies of the future. However, one major obstacle has been the production of larger areas of graphene that meet the required quality standards and can be transferred…",
+  "url": "https://phys.org/news/2026-12-method-graphene-electronics-closer-large.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-09"
+ },
+ {
+  "field": "biology",
+  "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
+  "summary": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down. The findings…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-09"
+ },
+ {
+  "field": "biology",
+  "title": "Mysterious snake collected in 1965 turns out to be an entirely new species",
+  "summary": "A mysterious snake specimen collected in 1965 has turned out to be an entirely new species of garter snake. A university student’s keen observation launched a multiyear investigation involving expeditions to Mexico, detailed physical measurements, and DNA…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-09"
+ },
+ {
+  "field": "health",
+  "title": "Breakthrough drug reverses signs of skin aging and dramatically speeds healing",
+  "summary": "Researchers have discovered a promising way to restore the healing power of aging skin by clearing away old, damaged cells that accumulate over time. When applied directly to the skin of older mice, a drug called ABT-263 significantly accelerated wound…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261209014531.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-09"
+ },
+ {
+  "field": "health",
+  "title": "Popular salty snacks linked to 32% higher risk of chronic bowel disease",
+  "summary": "Teenagers who frequently eat salty snacks may face a substantially higher risk of developing inflammatory bowel disease in young adulthood. Meanwhile, diets rich in fruit and fish during certain stages of childhood and adolescence were linked to a…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261208005144.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-09"
+ },
+ {
+  "field": "earth",
+  "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+  "summary": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-09"
+ },
+ {
+  "field": "tech",
+  "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+  "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel…",
+  "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "date": "2026-12-09"
+ },
+ {
+  "field": "tech",
+  "title": "Fraud prevention as a catalyst for growth",
+  "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a…",
+  "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "date": "2026-12-09"
+ },
+ {
+  "field": "space",
+  "title": "NASA's EXCITE balloon mission ready for Antarctic flight",
+  "summary": "NASA's EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon mission has completed preparations for a multiday flight from Antarctica to study the atmospheres of exoplanets, or worlds beyond our solar system. It will launch during NASA's austral…",
+  "url": "https://phys.org/news/2026-12-nasa-balloon-mission-ready-antarctic.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-10"
+ },
+ {
+  "field": "space",
+  "title": "Webb survey spots unexpected flares on young worlds and three possible moons",
+  "summary": "Young planets across the galaxy harbor important clues to how different types of planets form and evolve—clues that could help us better understand our own solar system's history. Previously, however, astronomers were constrained to spotting and studying…",
+  "url": "https://phys.org/news/2026-12-webb-survey-unexpected-flares-young.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-10"
+ },
+ {
+  "field": "space",
+  "title": "Moroccan meteorite hints at how water-bearing asteroids formed their own heavy carbon",
+  "summary": "A meteorite that landed in a Moroccan desert two years ago has revealed new insights into how water and carbon—including unusually heavy carbon that scientists often use to track biological processes—changed over time inside the asteroids that may have…",
+  "url": "https://phys.org/news/2026-12-moroccan-meteorite-hints-asteroids-heavy.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-10"
+ },
+ {
+  "field": "space",
+  "title": "Rogue moons: The next frontier of habitability?",
+  "summary": "Rogue or free-floating planets (FFPs) are planets that roam interstellar space and are not attached to any solar system. Astronomers think many of them are ejected early in a solar system's life, when planets are still forming and shifting around. Researchers…",
+  "url": "https://phys.org/news/2026-12-rogue-moons-frontier-habitability.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-10"
  }
 ]
