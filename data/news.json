@@ -1,6 +1,246 @@
 {
- "updated": "2026-12-10T03:15:09Z",
+ "updated": "2026-12-10T22:57:59Z",
  "items": [
+  {
+   "field": "space",
+   "title": "تعمل أبحاث محطة الفضاء التابعة لناسا على تطوير البنية التحتية للقمر المستقبلي والمريخ",
+   "summary": "يعد نقل البشر إلى القمر والمريخ أحد التحديات. والبقاء هناك أمر آخر، حيث يتطلب طرقًا جديدة لبناء الموائل وتصنيع المواد وإصلاح المعدات بعيدًا عن الأرض. توفر محطة الفضاء الدولية بيئة فريدة لاختبار التكنولوجيا…",
+   "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure"
+  },
+  {
+   "field": "space",
+   "title": "نسخة طبق الأصل من بدلة الفضاء في سفارة إيطاليا",
+   "summary": "تظهر نسخة طبق الأصل من بدلة الفضاء في يوم الفضاء الإيطالي في سفارة إيطاليا في واشنطن، الثلاثاء، 8 ديسمبر 2026. وقع مدير ناسا جاريد إسحاقمان والسفير والمفوض الخاص ماريو كوسبيتو من وكالة الفضاء الإيطالية اتفاقية...",
+   "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "Replica Spacesuit at Embassy of Italy"
+  },
+  {
+   "field": "space",
+   "title": "يعمل مشروع HiCAM التابع لناسا على تطوير تقنيات تصنيع الطائرات",
+   "summary": "وصل مشروع تصنيع الطائرات المركبة عالي السرعة (HiCAM) التابع لناسا إلى مرحلة رئيسية في تطوير إنتاج الطائرات بشكل أسرع عندما توصلت فرق التصنيع التابعة لها إلى اتفاق بشأن تصميمات العروض التوضيحية واسعة النطاق للأجنحة وجسم الطائرة المخطط لها في عام 2028 و...",
+   "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies"
+  },
+  {
+   "field": "space",
+   "title": "2026 10 ديسمبر – نحو مركز المجرة الروماني",
+   "summary": "APOD Science APOD APOD: 2026 10 ديسمبر -... فهرس التقديمات لأرشيف APOD اليوم، فهرس البحث، التقويم RSS التعليم حول مناقشة APOD علم الفلك صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "APOD: 2026 December 10 – Toward the Galactic Center Roman"
+  },
+  {
+   "field": "space",
+   "title": "تكشف المركبة الفضائية أوروبا كليبر المتجهة إلى كوكب المشتري التابعة لناسا عن الجانب الخفي من الأرض",
+   "summary": "التقطت مركبة أوروبا كليبر التابعة لناسا مناظر مذهلة للأشعة تحت الحمراء والهلال للأرض أثناء تحليقها مما أدى إلى تسريع رحلتها إلى كوكب المشتري. قدم اللقاء اختبارًا قيمًا لقدرة المركبة الفضائية على استكشاف القشرة الجليدية لأوروبا والبحث عن...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth"
+  },
+  {
+   "field": "space",
+   "title": "علماء الفلك يكتشفون أول \"كوكب مختفي\" معروف",
+   "summary": "اكتشف علماء الفلك أول \"كوكب مختفي\" معروف، وهو عالم عملاق حارق يميل مداره بشكل كبير بسبب جاذبية جار غير مرئي. من المرجح أن يظل الكوكب مخفيًا عن عمليات رصد العبور لعقود من الزمن، مما يعرض…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "Astronomers discover the first known “disappearing planet”"
+  },
+  {
+   "field": "physics",
+   "title": "الكيوبت السطحي: مستشعر كمي جديد يقترب من أهدافه",
+   "summary": "يمكن لأجهزة الاستشعار الكمومية اكتشاف المجالات المغناطيسية الصغيرة والجزيئات الفردية ودوران الذرات والإلكترونات. ومع ذلك، لكي تعمل هذه الأجهزة بشكل أفضل، فإنها تحتاج إلى الاقتراب مما تقيسه، ومعظم أجهزة الاستشعار الحالية عالقة داخل البلورات التي تجعلها تعمل.",
+   "url": "https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "The surface qubit: New quantum sensor gets closer to its targets"
+  },
+  {
+   "field": "physics",
+   "title": "تساعد آلية كيميائية شائعة في تفسير سبب إطلاق جميع الكائنات الحية للحرارة",
+   "summary": "تستخدم جميع الكائنات الحية – سواء البشر أو الحيوانات الأخرى أو النباتات أو البكتيريا – جزءًا كبيرًا من طعامها لتوليد الحرارة. من الناحية الفيزيائية الحيوية، قد يبدو هذا غير فعال للوهلة الأولى: الحرارة عبارة عن طاقة \"مهدورة\" لا يمكن للمرء استعادتها. و...",
+   "url": "https://phys.org/news/2026-12-common-chemical-mechanism.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "A common chemical mechanism helps explain why all living things give off heat"
+  },
+  {
+   "field": "physics",
+   "title": "تُظهِر أشباه الموصلات المرتبطة بالسيليكون تأثيرات كمومية غير عادية",
+   "summary": "السيليكون هو أساس صناعة الرقائق الحديثة. ولكن يمكن أيضًا دمج عناصر المجموعة الرابعة الأخرى في الجدول الدوري بسهولة نسبية في عمليات CMOS بسبب خصائصها الكيميائية المتشابهة وبنيتها البلورية. الجرمانيوم مثلا...",
+   "url": "https://phys.org/news/2026-12-silicon-semiconductor-unusual-quantum-effects.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "Silicon-related semiconductor shows unusual quantum effects"
+  },
+  {
+   "field": "physics",
+   "title": "تظهر لقاحات الجسيمات النانوية الفسيفسائية حماية واسعة النطاق ضد الفيروسات التاجية",
+   "summary": "صمم فريق بحث لقاحات جسيمات بروتين الفسيفساء النانوية (NP) لتحفيز استجابات الأجسام المضادة في البلازما لفيروسات كورونا. ولوحظت استجابة مناعية قوية في الاختبارات المعملية لهذه اللقاحات المصممة للحماية من سلالات الفيروس الذي يسبب…",
+   "url": "https://phys.org/news/2026-12-mosaic-nanoparticle-vaccines-broad-coronaviruses.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "Mosaic nanoparticle vaccines show broad protection against coronaviruses"
+  },
+  {
+   "field": "chemistry",
+   "title": "السيارات الحديثة تصدر كميات أقل من التلوث، لكن عادمها يحمل مفاجأة سامة",
+   "summary": "كشف الباحثون عن مقايضة خفية في تكنولوجيا المركبات النظيفة: مع انخفاض الانبعاثات الإجمالية، يمكن أن تشكل المواد الكيميائية الضارة المحتملة حصة متزايدة من العادم. والمثير للدهشة أن أحد الهجين الذي تم اختباره أنتج كمية أكبر بكثير من بعض المواد السامة ...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "Modern cars emit less pollution, but their exhaust holds a toxic surprise"
+  },
+  {
+   "field": "biology",
+   "title": "يمكن أن يساعد أحد الأطعمة الفائقة الشعبية في مكافحة نقص فيتامين ب12",
+   "summary": "من خلال التلاعب بظروف الإضاءة، قام العلماء بتحويل السبيرولينا إلى مصدر مستدام لفيتامين ب 12 النشط بيولوجيًا والذي ينافس لحم البقر. يمكن أن يساعد هذا الاختراق في معالجة نقص التغذية واسع النطاق الذي يؤثر على أكثر من مليار شخص بينما...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "A popular superfood could help fight vitamin B12 deficiency"
+  },
+  {
+   "field": "health",
+   "title": "قد يكون هوسنا بالنوم المثالي هو ما يبقينا مستيقظين",
+   "summary": "يكشف استكشاف رائع لثلاثة آلاف عام من تاريخ النوم عن علاجات غريبة وعلاجات خطيرة وأساطير مدهشة تتحدى افتراضاتنا حول كيفية نوم البشر. كشف باحثون أن أسلافنا عانوا من الأرق تمامًا مثل...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "Our obsession with perfect sleep may be what’s keeping us awake"
+  },
+  {
+   "field": "health",
+   "title": "اكتشف العلماء طريقة لقتل الخلايا السرطانية عن طريق جعلها تستهلك المزيد من السكر",
+   "summary": "اكتشف العلماء طريقة مدهشة لقتل الخلايا السرطانية عن طريق إجبارها على تكسير المزيد من السكر مع منع قدرتها على استخدام الدهون للحصول على الطاقة. وأظهر الدواء التجريبي إمكانات ملحوظة ضد أنواع متعددة من الخلايا السرطانية و...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "Scientists discover a way to kill cancer cells by making them consume more sugar"
+  },
+  {
+   "field": "health",
+   "title": "اكتشف العلماء مفتاحًا خفيًا يمكنه إيقاف آلام التهاب المفاصل",
+   "summary": "اكتشف العلماء أن البروتين المسؤول عن استشعار الدفء غير المؤذي يعمل أيضًا كمفتاح قوي للألم المزمن. إن حجب هذا البروتين بحقنة واحدة أدى إلى عكس آلام التهاب المفاصل تمامًا في الفئران لمدة يومين، مما يكشف عن علاج جديد واعد.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060255.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "Scientists discover a hidden switch that could shut down arthritis pain"
+  },
+  {
+   "field": "health",
+   "title": "يثير الدواء الكبير التالي لإنقاص الوزن بالفعل أسئلة غير متوقعة تتعلق بالسلامة",
+   "summary": "Retatrutide، وهو دواء تجريبي من الجيل التالي لإنقاص الوزن، لم يحصل بعد على موافقة إدارة الغذاء والدواء، لكن آلاف الأشخاص يحصلون بالفعل على إصدارات غير معتمدة من خلال السوق الرمادية. استخدم باحثون من جامعة بنسلفانيا الذكاء الاصطناعي لتحليل ما يقرب من 150 ألف…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "The next big weight-loss drug is already raising unexpected safety questions"
+  },
+  {
+   "field": "earth",
+   "title": "تقوم الغواصة الآلية باكتشاف بركاني قياسي في أعمق خندق محيطي على الأرض",
+   "summary": "كشفت رحلة استكشافية إلى خندق ماريانا عن أدلة على أعمق الانفجارات البركانية المتفجرة تحت الماء التي تم تسجيلها على الإطلاق. اكتشف العلماء صخورًا بركانية في مكان غير متوقع، حيث تعتبر الظروف بشكل عام غير مواتية للصهارة…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench"
+  },
+  {
+   "field": "tech",
+   "title": "التحول EV قادم. ماذا يحدث لمحطات الوقود؟",
+   "summary": "تخيل مستقبلًا يتحول فيه معظم السائقين إلى السيارات الكهربائية، ولا يوجد سوى عدد قليل من السيارات المتطرفة التي تعمل بالغاز والتي تتجول في مدينتك. ستظل تلك المحطات بحاجة إلى التزود بالوقود، لكنها بالتأكيد لن تحتاج إلى جميع محطات الوقود العاملة اليوم.",
+   "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "The EV transition is coming. What happens to gas stations?"
+  },
+  {
+   "field": "tech",
+   "title": "الموائد المستديرة: ما الذي ينجح، ما الذي سيتغير، ما هي الخطوة التالية في عام 2027",
+   "summary": "استمع إلى الجلسة أو شاهد أدناه مع اقتراب عام 2026 من نهايته، ما هي أكبر الوقائع المنظورة التي تكشفت عبر الذكاء الاصطناعي وتكنولوجيا المناخ؟ وماذا سيأتي في عام 2027؟ انضم إلى المحرر التنفيذي لمعهد ماساتشوستس للتكنولوجيا MIT Technology Review، نيال فيرث، في محادثة مع أحد كبار مسؤولي المناخ...",
+   "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027"
+  },
+  {
+   "field": "tech",
+   "title": "يكشف الذكاء الاصطناعي عن الآثار الجانبية المخفية لـ Ozempic في 400000 منشور على Reddit",
+   "summary": "استخدم العلماء الذكاء الاصطناعي لتحليل أكثر من 400 ألف منشور على موقع Reddit، واكتشفوا الأعراض التي قد يتم التغاضي عنها بين مستخدمي أدوية إنقاص الوزن والسكري الشائعة مثل Ozempic، وWegovy، وMounjaro، وZepbound. أبلغت المرضى عن عدم انتظام الدورة الشهرية، قشعريرة، ...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts"
+  },
+  {
+   "field": "space",
+   "title": "لماذا ربما توقفت بعض المجرات في مجموعة Spiderweb الأولية عن تكوين النجوم في الكون المبكر؟",
+   "summary": "أظهرت دراستان شارك فيهما معهد جزر الكناري للفيزياء الفلكية (IAC) وجامعة لا لاغونا (ULL) ونشرتا في مجلة علم الفلك والفيزياء الفلكية أن بعض المجرات في مجموعة Spiderweb الأولية - وهي مجموعة كثيفة تضم أكثر من 100 مجرة...",
+   "url": "https://phys.org/news/2026-12-galaxies-spiderweb-protocluster-stars-early.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "Why some galaxies in the Spiderweb protocluster may have stopped forming stars in the early universe"
+  },
+  {
+   "field": "space",
+   "title": "تختبر عمليات المحاكاة العمل الجماعي للمركبة الجوالة قبل المهام القمرية",
+   "summary": "مع بقاء دقائق قليلة، تتوقف المركبة الفضائية القمرية مؤقتًا بينما يقوم السائق والملاح الموجود على الأرض بتقييم التضاريس الصخرية والمليئة بالحفر في الأمام. هل يمكنهم توجيه السيارة إلى وجهتها في الوقت المناسب دون تعرضها لأضرار جسيمة؟",
+   "url": "https://phys.org/news/2026-12-simulations-rover-teamwork-lunar-missions.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "Simulations test rover teamwork ahead of lunar missions"
+  },
+  {
+   "field": "space",
+   "title": "الفضاء السحيق أولاً: تتعلم مهمة الكويكب هيرا الطيران بنفسها",
+   "summary": "في سابقة هي الأولى من نوعها في أي مهمة أوروبية إلى الفضاء السحيق، أطلقت مركبة الفضاء هيرا التابعة لوكالة الفضاء الأوروبية دافعاتها لتغيير مسارها دون إشراف من التحكم الأرضي على الأرض، وذلك باستخدام الكاميرات الخاصة بها لحساب المناورة وتنفيذها.",
+   "url": "https://phys.org/news/2026-12-deep-space-hera-asteroid-mission.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "Deep-space first: Hera asteroid mission learns to fly itself"
+  },
+  {
+   "field": "space",
+   "title": "قد تكون زراعة الغذاء على القمر والمريخ أصعب من المتوقع",
+   "summary": "بينما يضع برنامج أرتميس التابع لوكالة ناسا الأسس لوجود بشري مستدام على القمر، فإن أحد التحديات يلوح في الأفق بشكل مدهش: العشاء.",
+   "url": "https://phys.org/news/2026-12-food-moon-mars-harder.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-10",
+   "orig": "Growing food on the moon and Mars could be harder than expected"
+  },
   {
    "field": "physics",
    "title": "فريق يبني \"ساعة توقيت\" فائقة السرعة للكشف عن الجسيمات",
@@ -1200,6 +1440,26 @@
    "orig": "How life recovered from Earth's worst one-day disaster",
    "slug": "kpg-corral-bluffs-trace-fossils",
    "cover": "assets/img/news/kpg-corral-bluffs-trace-fossils.jpg"
+  },
+  {
+   "field": "tech",
+   "title": "يكشف الذكاء الاصطناعي عن سبب صعوبة إيقاف سرطان الدماغ القاتل",
+   "summary": "تكشف تقنية جديدة مدعومة بالذكاء الاصطناعي كيف تغير خلايا سرطان الدماغ العدوانية شكلها وحركتها عندما تغزو الأنسجة السليمة وتستجيب للعلاج. يمكن أن تساعد النتائج العلماء على تطوير طرق أكثر فعالية لوقف انتشار الورم الأرومي الدبقي.",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-02",
+   "orig": "AI reveals why deadly brain cancer may be so difficult to stop"
+  },
+  {
+   "field": "tech",
+   "title": "قام علماء جامعة ييل بتطوير واجهة بين الدماغ والحاسوب تتيح لك ممارسة ألعاب الفيديو بعقلك",
+   "summary": "طور باحثون من جامعة ييل تقنية تتيح للأشخاص التحكم في ألعاب الفيديو بعقولهم في أقل من ساعة من التدريب. ويعمل هذا الاختراق من خلال الاستفادة من أنماط النشاط الطبيعي للدماغ، مما يؤدي إلى تسريع عملية التعلم بشكل كبير مقارنة…",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-02",
+   "orig": "Yale scientists develop brain-computer interface that lets you play video games with your mind"
   },
   {
    "field": "space",
