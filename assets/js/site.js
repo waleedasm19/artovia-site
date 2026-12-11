@@ -13,13 +13,24 @@
     get() { try { return { ...DEFAULTS, ...JSON.parse(localStorage.getItem("acf-settings") || "{}") }; } catch { return { ...DEFAULTS }; } },
     set(patch) { const s = { ...store.get(), ...patch }; try { localStorage.setItem("acf-settings", JSON.stringify(s)); } catch {} apply(s); return s; }
   };
+  /* إعلان الصيانة (2026-12-11): يظهر في الشريط الإخباري وشريط «اقتباس اليوم» وشاشة المعرفة وواجهة الرئيسية،
+     ويوقف «يوريا». لإزالته: اجعل MAINT = null هنا، وMAINT = false في yuria.js. */
+  const MAINT = {
+    label: "إعلان عاجل",
+    title: "الموقع مغلق مؤقتًا لأعمال الصيانة",
+    text: "تُعلن مؤسسة إرتوفيا الخيرية أن الموقع مغلق مؤقتًا لأعمال الصيانة والتطوير، وأن المساعد الذكي «يوريا» متوقف مؤقتًا إلى إشعار آخر. ويظل بإمكان الزوار الاستفادة من خدمات الموقع، كتصفّح المنصة وقراءة الكتب وتحميلها، كالمعتاد.",
+    short: "الموقع مغلق مؤقتًا لأعمال الصيانة والتطوير، و«يوريا» متوقف مؤقتًا إلى إشعار آخر. ويظل بإمكانكم تصفّح المنصة وقراءة الكتب وتحميلها كالمعتاد.",
+    by: "إدارة مؤسسة إرتوفيا الخيرية",
+    href: "library.html"
+  };
   function apply(s = store.get()) {
     root.dataset.theme = s.theme;
     root.dataset.fontsize = s.fontsize;
     const reduce = s.motion === "reduce" || (s.motion === "auto" && matchMedia("(prefers-reduced-motion: reduce)").matches);
     root.dataset.motion = reduce ? "reduce" : "full";
-    const t = $(".ticker"); if (t) t.hidden = !s.ticker;
-    root.classList.toggle("no-ticker", !s.ticker);
+    // أثناء الصيانة يبقى الشريط ظاهرًا لكل الزوار لأنه يحمل الإعلان العاجل
+    const tk = s.ticker || !!MAINT; const t = $(".ticker"); if (t) t.hidden = !tk;
+    root.classList.toggle("no-ticker", !tk);
     document.dispatchEvent(new CustomEvent("acf:settings", { detail: s }));
   }
   apply();
@@ -144,10 +155,11 @@
       const pref = store.get().fields;
       let items = news.items.filter((i) => !pref.length || pref.includes(i.field)).slice(0, 18);
       if (!items.length) items = news.items.slice(0, 18);
-      const html = items.map((i) => { const f = F[i.field] || {}; return `<a class="ticker-item" href="article.html?id=${esc(i.slug)}"><span class="tag" style="color:${f.color || "var(--accent)"}">${esc(f.name || "")}</span>${esc(i.title)}</a>`; }).join("");
+      const notice = MAINT ? `<a class="ticker-item ticker-notice" href="${esc(MAINT.href)}"><span class="tag">${esc(MAINT.label)}</span>${esc(MAINT.short)}</a>` : "";
+      const html = notice + items.map((i, k) => { const f = F[i.field] || {}; return `<a class="ticker-item" href="article.html?id=${esc(i.slug)}"><span class="tag" style="color:${f.color || "var(--accent)"}">${esc(f.name || "")}</span>${esc(i.title)}</a>` + ((k + 1) % 4 === 0 ? notice : ""); }).join("");
       t.innerHTML = html + html.replace(/<a /g, '<a aria-hidden="true" tabindex="-1" ');
       requestAnimationFrame(() => t.style.setProperty("--dur", Math.max(60, t.scrollWidth / 2 / 55) + "s"));
-    } catch { t.innerHTML = '<span class="ticker-item">تعذّر تحميل الأخبار الآن</span>'; }
+    } catch { t.innerHTML = MAINT ? `<a class="ticker-item ticker-notice" href="${esc(MAINT.href)}"><span class="tag">${esc(MAINT.label)}</span>${esc(MAINT.short)}</a>` : '<span class="ticker-item">تعذّر تحميل الأخبار الآن</span>'; }
     const pb = $(".ticker-pause");
     pb?.addEventListener("click", () => { const p = $(".ticker").classList.toggle("paused"); pb.setAttribute("aria-label", p ? "تشغيل الشريط" : "إيقاف الشريط"); pb.innerHTML = p ? ICON.play : ICON.pause; });
   }
@@ -191,5 +203,5 @@
       <div class="src"><span>اقرأ المقال كاملًا</span>${ICON.arrow || ""}</div></a>`;
   }
 
-  window.ACF = { $, $$, store, apply, getJSON, fieldsP, arNum, arDate, ago, esc, toast, observe, tilt, bookCard, newsCard, thumb, thumbImg, ICON, BASE };
+  window.ACF = { MAINT, $, $$, store, apply, getJSON, fieldsP, arNum, arDate, ago, esc, toast, observe, tilt, bookCard, newsCard, thumb, thumbImg, ICON, BASE };
 })();

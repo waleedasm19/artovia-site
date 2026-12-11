@@ -30,13 +30,32 @@
   addEventListener("pageshow", (e) => { if (e.persisted && !busy && user) { setCurrent(null); showEmpty(); loadConvs(); } });
 
   async function init() {
+    if (MAINT) { try { applyPrefs(); fit(); wireSheet(); } catch { /* */ } suspended(); }
     A = window.ACFAuth; if (!A) return;
     await A.ready;
     let started = false;
     A.onChange((u) => { if (!started || (u?.id || null) !== (user?.id || null)) { started = true; user = u; start(); } });
   }
 
+  /* إيقاف مؤقت (2026-12-11) ضمن أعمال صيانة الموقع، إلى إشعار آخر. لإعادة التشغيل اجعلها false. */
+  const MAINT = true;
+  function suspended() {
+    document.body.classList.add("yuria-suspended");
+    for (const id of ["yuria-form", "yuria-list-btn", "yuria-new", "yuria-note"]) $(id).hidden = true;
+    const input = $("yuria-input"); if (input) { input.disabled = true; input.value = ""; }
+    const send = $("yuria-send"); if (send) send.disabled = true;
+    $("yuria-body").innerHTML = `<div class="yuria-suspended-card" role="status">
+      <span class="ysc-badge">إشعار رسمي</span>
+      <h2>تم إيقاف «يوريا» مؤقتًا إلى إشعار آخر</h2>
+      <p>تُحيطكم مؤسسة إرتوفيا الخيرية علمًا بأنه قد تم إيقاف المساعد الذكي «يوريا» مؤقتًا، وذلك ضمن أعمال الصيانة والتطوير التي تُجرى حاليًّا على الموقع، وسيُعلَن عن عودته فور اكتمالها.</p>
+      <p>ونودّ التأكيد أن بإمكانكم الاستمرار في الاستفادة من خدمات الموقع الأخرى، كتصفّح المنصة وقراءة الكتب وتحميلها، كالمعتاد.</p>
+      <p class="ysc-thanks">نعتذر عن أي إزعاج، ونشكر لكم تفهّمكم.<br><b>إدارة مؤسسة إرتوفيا الخيرية</b></p>
+      <div class="ysc-actions"><a class="ysc-btn primary" href="library.html">تصفّح المكتبة وتحميل الكتب</a><a class="ysc-btn" href="./">العودة إلى الرئيسية</a></div>
+    </div>`;
+  }
+
   function start() {
+    if (MAINT) { applyPrefs(); fit(); wireSheet(); renderAccount(); suspended(); closeDrawer(); return; }
     const body = $("yuria-body");
     const signed = !!user && A.live;
     document.body.classList.toggle("yuria-signed", signed);

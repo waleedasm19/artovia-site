@@ -18,10 +18,15 @@
     bar.hidden = e.detail.quotes === false || (loaded && !items.length);
   });
 
+  const M = window.ACF?.MAINT;
+  const notice = M ? { q: M.short, by: M.by, src: M.title, href: M.href, kind: "notice" } : null;
+  // يُدرج الإعلان العاجل أولًا ثم بعد كل ثلاثة اقتباسات
+  const withNotice = (a) => { if (!notice) return a; const o = []; a.forEach((q, k) => { if (k % 3 === 0) o.push(notice); o.push(q); }); return o.length ? o : [notice]; };
+
   function slide(q, n) {
     const words = esc(q.q).split(/\s+/).map((w, k) => `<span style="--i:${k}">${w}</span>`).join(" ");
-    const kind = q.kind === "rawaq" ? "الرواق" : "مقالات عالمية";
-    return `<a class="qbar-slide" href="${BASE}${esc(q.href)}" aria-label="${esc(q.q)} — ${esc(q.by)}، من «${esc(q.src)}»">
+    const kind = q.kind === "notice" ? "إعلان عاجل" : q.kind === "rawaq" ? "الرواق" : "مقالات عالمية";
+    return `<a class="qbar-slide${q.kind === "notice" ? " qbar-notice" : ""}" href="${BASE}${esc(q.href)}" aria-label="${esc(q.q)} — ${esc(q.by)}، من «${esc(q.src)}»">
       <blockquote class="qbar-q" aria-hidden="true">${words}</blockquote>
       <span class="qbar-by" aria-hidden="true" style="--i:${n}"><b>${esc(q.by)}</b><span>«${esc(q.src)}»</span><em>${kind}</em></span></a>`;
   }
@@ -57,9 +62,10 @@
 
   fetch(`${BASE}data/quotes.json`, { cache: "no-cache" }).then((r) => r.json()).then((d) => {
     items = (d.items || []).filter((q) => q.q && q.href); loaded = true;
+    if (notice) { items = withNotice(items); bar.hidden = !show(); go(0); return; }
     if (!items.length) { bar.hidden = true; return; }
     bar.hidden = !show();
     // يبدأ كل زائر من موضع مختلف قليلًا في اليوم، فلا يرى الجميع الاقتباس نفسه أولًا
     go(Math.floor(Math.random() * items.length));
-  }).catch(() => { loaded = true; bar.hidden = true; });
+  }).catch(() => { loaded = true; if (notice) { items = [notice]; bar.hidden = !show(); go(0); } else bar.hidden = true; });
 })();

@@ -4,9 +4,11 @@
   const { $, getJSON, esc } = window.ACF;
   const host = $("#showcase"); if (!host) return;
   const data = await getJSON("data/showcase.json").catch(() => null); if (!data?.scenes?.length) return;
-  const S = data.scenes;
+  // إعلان الصيانة: لوحة أولى ثم بعد كل ثلاث لوحات
+  const M = window.ACF.MAINT, S = [];
+  data.scenes.forEach((s, k) => { if (M && k % 3 === 0) S.push({ notice: true, title: M.title, text: M.text, cite: M.by, dur: 10 }); S.push(s); });
   const slides = host.querySelector(".screen-slides"), txt = host.querySelector(".screen-text");
-  slides.innerHTML = S.map((s, i) => `<figure class="slide" data-i="${i}"><img src="${esc(s.img)}" alt="" loading="lazy" decoding="async"></figure>`).join("");
+  slides.innerHTML = S.map((s, i) => s.notice ? `<figure class="slide slide-notice" data-i="${i}"></figure>` : `<figure class="slide" data-i="${i}"><img src="${esc(s.img)}" alt="" loading="lazy" decoding="async"></figure>`).join("");
   const F = [...slides.children];
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches || ["reduce", "off"].includes(document.documentElement.dataset.motion);
   const words = (s) => esc(s).split(/\s+/).map((w, i) => `<span style="--i:${i}">${w}</span>`).join(" ");
@@ -14,9 +16,9 @@
   function show(i) {
     const first = idx < 0; idx = (i + S.length) % S.length; const s = S[idx];
     F.forEach((f, k) => f.classList.toggle("on", k === idx));
-    txt.classList.remove("on"); txt.classList.toggle("quote", !s.title);
+    txt.classList.remove("on"); txt.classList.toggle("quote", !s.title); txt.classList.toggle("notice", !!s.notice);
     setTimeout(() => {
-      txt.innerHTML = (s.title ? `<h3>${esc(s.title)}</h3>` : "") + `<p>${words(s.text)}</p>` + (s.cite ? `<cite>${esc(s.cite)}</cite>` : "") + (s.credit ? `<small class="credit">الصورة: ${esc(s.credit)}</small>` : "");
+      txt.innerHTML = (s.notice ? `<span class="screen-badge">${esc(M.label)}</span>` : "") + (s.title ? `<h3>${esc(s.title)}</h3>` : "") + `<p>${words(s.text)}</p>` + (s.cite ? `<cite>${esc(s.cite)}</cite>` : "") + (s.credit ? `<small class="credit">الصورة: ${esc(s.credit)}</small>` : "");
       requestAnimationFrame(() => txt.classList.add("on"));
     }, first ? 0 : 450);
     schedule();
