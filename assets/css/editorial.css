@@ -1210,3 +1210,24 @@ body.page-field .books { grid-template-columns: repeat(auto-fill, minmax(220px, 
   .xp-card { min-height: 0; }
   .front-explorer summary small { display: block; margin: 2px 0 0; }
 }
+
+/* ===== إعلان الصيانة (2026-12-11) ===== */
+.ticker-item.ticker-notice { color: #fff; font-weight: 700; }
+.ticker-item.ticker-notice .tag { color: #fff !important; background: #c8102e; padding: 1px 9px; border-radius: 4px; font-weight: 700; }
+.qbar-notice .qbar-q { color: #ffd529; }
+:root[data-theme="light"] .qbar-notice .qbar-q { color: #a1001a; }
+.qbar-notice .qbar-by b::before { content: ""; }
+.qbar-notice .qbar-by em { color: #fff; background: #c8102e; border-color: #c8102e; opacity: 1; }
+.front-hero-notice {
+  display: flex; align-items: flex-start; gap: 10px; max-width: 640px; margin: 0 0 18px;
+  padding: 10px 14px; border-radius: 8px; color: #fff; text-decoration: none;
+  background: rgba(200, 16, 46, .18); border: 1px solid rgba(255, 90, 110, .55);
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); font-size: .92rem; line-height: 1.7;
+}
+.front-hero-notice b { flex: none; background: #c8102e; color: #fff; padding: 0 9px; border-radius: 4px; font-size: .8rem; line-height: 1.9; }
+.front-hero-notice:hover span { text-decoration: underline; text-underline-offset: 4px; }
+.screen-slides .slide-notice { background: radial-gradient(70% 90% at 80% 40%, rgba(200,16,46,.35), transparent 70%), linear-gradient(135deg, #12060a, #02040a 70%); }
+.screen-badge { align-self: flex-start; background: #c8102e; color: #fff; font-weight: 700; font-size: .85rem; padding: 3px 12px; border-radius: 4px; margin-bottom: 14px; }
+.screen-text.notice { width: min(70%, 760px); }
+.screen-text.notice cite { color: #ffb3bd; }
+@media (max-width: 760px) { .screen-text.notice { width: auto; inset-inline-end: 16px; } .front-hero-notice { font-size: .84rem; } }

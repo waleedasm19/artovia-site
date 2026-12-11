@@ -161,3 +161,14 @@ html.yuria-arrive body::after { content: ""; position: fixed; inset: 0; z-index:
 @media (min-width: 640px) { .yuria-sheet-wrap { align-items: center; } .yuria-sheet { border-radius: 24px; border-bottom: 1px solid rgba(229,37,63,.28); } }
 @media (prefers-reduced-motion: reduce) { .yuria-sheet { animation: none; } .yuria-body { scroll-behavior: auto; } }
 .yuria-sheet-wrap .yuria-scrim { z-index: 1; }
+
+/* إيقاف مؤقت (2026-12-11) */
+.yuria-suspended-card { max-width: 620px; margin: clamp(24px, 8vh, 80px) auto; padding: 26px 24px; border-radius: 16px; text-align: center;
+  background: rgba(229, 37, 63, .08); border: 1px solid rgba(229, 37, 63, .45); line-height: 1.95; }
+.yuria-suspended-card h2 { font-size: clamp(1.15rem, 2.6vw, 1.5rem); margin: 12px 0 10px; }
+.yuria-suspended-card p { margin: 0 0 10px; color: var(--ink-2, inherit); }
+.yuria-suspended-card .ysc-thanks { margin-top: 14px; font-size: .92rem; }
+.ysc-badge { display: inline-block; background: #c8102e; color: #fff; font-weight: 700; font-size: .8rem; padding: 2px 12px; border-radius: 999px; }
+.ysc-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 18px; }
+.ysc-btn { padding: 9px 18px; border-radius: 999px; border: 1px solid currentColor; color: inherit; text-decoration: none; font-weight: 600; font-size: .9rem; }
+.ysc-btn.primary { background: #c8102e; border-color: #c8102e; color: #fff; }
