@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-11T15:18:00Z",
+ "updated": "2026-12-11T17:19:15Z",
  "items": [
+  {
+   "field": "space",
+   "title": "العوامل التي تؤثر على الرفع",
+   "summary": "دليل المبتدئين إلى عوامل الطيران التي تؤثر على الرفع الرفع كل ما هو ضروري لإنشاء الرفع هو تحويل تدفق الهواء. سوف يقوم الجنيح الديناميكي الهوائي المنحني بتحويل التدفق. ولكن الأمر نفسه ينطبق أيضًا على اللوحة المسطحة البسيطة، إذا كانت مائلة إلى التدفق. جسم الطائرة…",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/factors-that-affect-lift/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Factors That Affect Lift"
+  },
+  {
+   "field": "space",
+   "title": "تأثيرات الغسل السفلي على الرفع",
+   "summary": "دليل المبتدئين لعلم الطيران تأثيرات الغسل الهابط على الرفع الرفع الديناميكي الهوائي هناك العديد من العوامل التي تؤثر على مقدار الرفع الديناميكي الهوائي الذي يولده الجسم. يعتمد الرفع على شكل وحجم وميل وظروف تدفق الهواء الذي يمر عبر ...",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/downwash-effects-on-lift/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Downwash Effects on Lift"
+  },
+  {
+   "field": "space",
+   "title": "العوامل التي تؤثر على السحب",
+   "summary": "دليل المبتدئين إلى علم الطيران العوامل التي تؤثر على قوة السحب الديناميكية الهوائية عندما يتم تحريك جسم صلب عبر سائل (غاز أو سائل)، فإن السائل يقاوم الحركة. يتعرض الجسم لقوة ديناميكية هوائية في اتجاه معاكس للحركة التي...",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/factors-that-affect-drag/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Factors that Affect Drag"
+  },
+  {
+   "field": "space",
+   "title": "تأثيرات الحجم على السحب",
+   "summary": "دليل المبتدئين إلى الطيران تأثيرات الحجم على السحب يعتمد مقدار السحب الناتج عن كائن على حجم الكائن. السحب هو قوة ديناميكية هوائية، وبالتالي يعتمد على تغير ضغط الهواء حول الجسم أثناء تحركه عبر…",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/size-effects-on-drag/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Size Effects on Drag"
+  },
+  {
+   "field": "physics",
+   "title": "يمكن لمواد التنظيف الذاتي الجديدة أن تجعل الألواح الشمسية أكثر كفاءة",
+   "summary": "يحتوي الهواء من حولنا على عدد كبير من جزيئات الغبار. العديد منها تتراكم على الأسطح. نتذكر هذا في كل مرة ننظر فيها من خلال نافذة لم يتم تنظيفها منذ فترة.",
+   "url": "https://phys.org/news/2026-12-selfcleaning-materials-solar-panels-efficient.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "New self‑cleaning materials could make solar panels more efficient"
+  },
+  {
+   "field": "space",
+   "title": "لماذا تحدث زخات الشهب في نفس الوقت كل عام؟",
+   "summary": "إذا استلقيت تحت النجوم في ليلة صافية، فسوف ترى في النهاية نيزكًا، وهو وميض قصير من الضوء على شكل حبة غبار تصطدم بالغلاف الجوي للأرض. في أي ليلة من العام، بمجرد أن تتكيف عيناك مع الظلام، يجب أن ترى حفنة من هذه…",
+   "url": "https://phys.org/news/2026-12-meteor-showers-year.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Why do meteor showers happen at the same time every year?"
+  },
   {
    "field": "space",
    "title": "القوات على الصاروخ",
