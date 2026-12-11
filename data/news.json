@@ -1,6 +1,216 @@
 {
- "updated": "2026-12-10T22:57:59Z",
+ "updated": "2026-12-11T15:18:00Z",
  "items": [
+  {
+   "field": "space",
+   "title": "القوات على الصاروخ",
+   "summary": "دليل المبتدئين لقوى الطيران على الصاروخ تعد دراسة الصواريخ طريقة ممتازة للطلاب لتعلم أساسيات القوى واستجابة الجسم للقوى الخارجية. حركة الجسم استجابة لقوة خارجية كانت في البداية...",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-rocket/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Forces on a Rocket"
+  },
+  {
+   "field": "space",
+   "title": "وزن الصاروخ",
+   "summary": "دليل المبتدئين لعلم الطيران وزن الصاروخ الوزن الوزن هو القوة الناتجة عن جاذبية الصاروخ. نحن نعرف الوزن أكثر من القوى الأخرى المؤثرة على الصاروخ، لأن كل واحد منا لديه وزنه الخاص الذي...",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-weight/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Rocket Weight"
+  },
+  {
+   "field": "space",
+   "title": "الديناميكا الهوائية الصاروخية",
+   "summary": "دليل المبتدئين إلى علم الطيران الديناميكا الهوائية للصواريخ القوى الديناميكية الهوائية تتولد القوى الديناميكية الهوائية وتؤثر على الصاروخ أثناء تحليقه في الهواء. القوى هي كميات متجهة لها مقدار واتجاه. حجم الديناميكا الهوائية…",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-aerodynamics/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Rocket Aerodynamics"
+  },
+  {
+   "field": "space",
+   "title": "محاكاة الصواريخ التفاعلية",
+   "summary": "دليل المبتدئين إلى الطيران نموذج الصواريخ المحاكاة التفاعلية صاروخ نموذجي تم تطوير هذه المحاكاة في مركز أبحاث جلين التابع لناسا في محاولة لتعزيز التعلم العملي القائم على الاستقصاء في العلوم والرياضيات. RocketModeler هو جهاز محاكاة…",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-modeler-interactive-simulator/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Rocket Modeler Interactive Simulator"
+  },
+  {
+   "field": "space",
+   "title": "قد تدين الأرض بوجودها إلى العواصف المغناطيسية العملاقة على النجوم المحتضرة",
+   "summary": "كشفت العواصف المغناطيسية القوية والثوران الهائل على العملاق الأحمر ميرا عن آلية تم التغاضي عنها سابقًا لنشر اللبنات الأساسية للنجوم والكواكب والحياة في جميع أنحاء المجرة. ويتحدى هذا الاكتشاف عقودًا من الدراسات الفلكية...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Earth may owe its existence to giant magnetic storms on dying stars"
+  },
+  {
+   "field": "space",
+   "title": "أقوى زخات شهب لهذا العام تصل إلى ذروتها في نهاية هذا الأسبوع مع ما يصل إلى 50 شهابًا في الساعة",
+   "summary": "من المقرر أن تضيء زخة شهب الجوزاء سماء الليل يومي 13 و14 ديسمبر، مع ما يصل إلى 50 نيزكًا في الساعة وتدخلًا بسيطًا من القمر. على عكس معظم زخات الشهب، تنشأ شهب الجوزاء من كويكب غامض وليس من مذنب. العلماء…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour"
+  },
+  {
+   "field": "space",
+   "title": "بعد ثماني سنوات في الفضاء، مركبتان فضائيتان تصنعان التاريخ في عطارد",
+   "summary": "دخلت BepiColombo التاريخ بعد رحلة استغرقت ثماني سنوات، حيث نجحت في نشر مركبتين فضائيتين مستقلتين في مدار حول عطارد. ستقوم المهمة الرائدة بالتحقيق في الكوكب بتفاصيل غير مسبوقة، ومن المحتمل أن تكشف أسرارًا حول…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261210215136.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "After eight years in space, two spacecraft make history at Mercury"
+  },
+  {
+   "field": "physics",
+   "title": "يحتاج هذا المعدن عادة إلى 1800 درجة فهرنهايت لإعادة الهيكلة. فعل الباحثون ذلك في درجة حرارة الغرفة",
+   "summary": "اكتشف الباحثون بالصدفة أن طرفًا صغيرًا من الألماس يمكنه إعادة هيكلة معدن شديد المقاومة للحرارة في درجة حرارة الغرفة، مما ينجز ما يتطلب عادة حرارة شديدة. يمكن أن يفتح هذا الاختراق طرقًا جديدة لإصلاح المواد والمساعدة في تطوير…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature"
+  },
+  {
+   "field": "physics",
+   "title": "يشير اختبار مسرع الجسيمات إلى تبريد أبسط للآلات المستقبلية",
+   "summary": "لأكثر من ثلاثة عقود، سيطر معدن فضي يسمى النيوبيوم باعتباره المادة المفضلة لبناء مسرعات الجسيمات الجديدة. تم استخدام أطنان من هذه المواد لبناء وتحديث آلات بحث فريدة وقوية عبر العالم...",
+   "url": "https://phys.org/news/2026-12-particle-simpler-cooling-future-machines.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Particle accelerator test points to simpler cooling for future machines"
+  },
+  {
+   "field": "physics",
+   "title": "استراتيجية كيميائية للتحكم في الاتجاه المغناطيسي في المواد الصلبة",
+   "summary": "يعد التحكم في اتجاه المغناطيسية في المواد أمرًا ضروريًا لتطوير تقنيات مغناطيسية متعددة الاستخدامات، بما في ذلك أجهزة الذاكرة وأجهزة الاستشعار. الخاصية الرئيسية التي تحكم هذا السلوك هي التباين المغناطيسي، الذي يحدد الاتجاه المفضل…",
+   "url": "https://phys.org/news/2026-12-chemical-strategy-magnetic-solid-state.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "A chemical strategy for controlling magnetic orientation in solid-state materials"
+  },
+  {
+   "field": "physics",
+   "title": "يكشف المجهر الإلكتروني كيف تظهر الأخاديد الحلزونية على جزيئات الذهب النانوية",
+   "summary": "Chirality هي خاصية موجودة في جميع أنحاء الطبيعة. أيدينا هي المثال الأكثر شهرة: فهي صور مرآة لبعضها البعض ولكن لا يمكن تركيبها بشكل مثالي. في الكيمياء والبيولوجيا، تعد اللامركزية ذات أهمية خاصة لأن هناك نسختين من الصور المرآة للكائن...",
+   "url": "https://phys.org/news/2026-12-electron-microscopy-reveals-spiral-grooves.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Electron microscopy reveals how spiral grooves emerge on chiral gold nanoparticles"
+  },
+  {
+   "field": "physics",
+   "title": "تكشف الأشعة السينية كيف يستشعر البروتين الضوء عن طريق فتحه ببطء",
+   "summary": "في تعاون دولي، تابع علماء من جامعة تايوان الوطنية ومرفق الإشعاع السنكروتروني الأوروبي، في خطوات زمنية دقيقة، كيف يستجيب الكريبتوكروم، وهو نوع من البروتين الحساس للضوء، للإضاءة عن طريق الكشف. ال…",
+   "url": "https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "X-rays reveal how a protein senses light by slowly unfolding"
+  },
+  {
+   "field": "health",
+   "title": "قد يفسد الحشيش نومك دون أن تدرك ذلك",
+   "summary": "قد يكون ضرر الحشيش أكثر من نفعه للنوم، وفقًا لدراسة استمرت لعقود من الزمن وربطت استخدام الماريجوانا بنوم أكثر تجزؤًا وأقل كفاءة. والمثير للدهشة أن المستخدمين عمومًا لم يلاحظوا انخفاض جودة النوم الذي اكتشفته الأجهزة القابلة للارتداء...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Cannabis may be ruining your sleep without you even realizing it"
+  },
+  {
+   "field": "health",
+   "title": "ترتبط هذه العادة الأسبوعية البسيطة بانخفاض خطر الإصابة بالخرف بنسبة تصل إلى 67%",
+   "summary": "وارتبط إعداد وجبة مطبوخة في المنزل مرة واحدة على الأقل في الأسبوع بانخفاض خطر الإصابة بالخرف بنسبة 25% تقريبًا، مع وصول الانخفاض إلى 67% بين كبار السن ذوي مهارات الطهي المحدودة. وتشير النتائج إلى أن التحديات العقلية والجسدية اليومية التي يواجهها…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "This simple weekly habit is linked to up to 67% lower dementia risk"
+  },
+  {
+   "field": "tech",
+   "title": "أربعة إنجازات غير متوقعة ستشكل عام 2027",
+   "summary": "في كل عام، تنتج غرفة الأخبار لدينا قائمة تضم 10 تقنيات متقدمة. إنه أحد مشاريعنا المفضلة، وهو مشروع فكرنا فيه كثيرًا. نأمل أن يساعد جمهورنا في معرفة التطورات التي تستحق اهتمامك حقًا. هذه ليست تلك القائمة. راحة…",
+   "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Four not-quite-breakthroughs that will shape 2027"
+  },
+  {
+   "field": "tech",
+   "title": "الذكاء الاصطناعي يتسلل إلى التلقيح الاصطناعي. لا نعرف ما إذا كان ذلك يساعد بالفعل.",
+   "summary": "الذكاء الاصطناعي يتسلل بسرعة إلى الطب. يتم استخدام أدوات الذكاء الاصطناعي لتدوين مواعيد الطبيب وفرز المرضى وتحليل عمليات الفحص. وربما يكونون قادرين على مساعدة الناس على إنجاب الأطفال. هذا هو أمل الكثير من الأطباء و…",
+   "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "AI is infiltrating IVF. We don’t know if it’s actually helping."
+  },
+  {
+   "field": "tech",
+   "title": "يتفوق الذكاء الاصطناعي على البشر في الكتابة الإبداعية، لكن لديه نقطة ضعف مفاجئة",
+   "summary": "اكتشف العلماء أن البشر والذكاء الاصطناعي يجلبان نقاط قوة تكميلية بشكل مدهش للمهام الإبداعية، حيث يعزز الذكاء الاصطناعي الخيال ويحافظ البشر على التنوع. ومن خلال العمل معًا، حققوا توازنًا بين الإبداع والأصالة لا مثيل له ...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "AI beats humans at creative writing but has one surprising weakness"
+  },
+  {
+   "field": "space",
+   "title": "اكتشف العلماء أن الأنماط الصخرية على القمر تكشف تاريخًا خفيًا",
+   "summary": "درس علماء ناسا كيفية توزيع الصخور عبر سهول الحمم البركانية القريبة من القمر لمعرفة ما يمكن أن يكشفه هذا النمط عن التاريخ الجيولوجي للمنطقة. باستخدام تقديرات مدى صخرية السطح، بناءً على قياسات درجة حرارة السطح…",
+   "url": "https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Rock patterns on moon reveal hidden history, scientists find"
+  },
+  {
+   "field": "space",
+   "title": "قد يؤدي عبور نجم لقرص غاز الثقب الأسود إلى إطلاق انفجارات أشعة سينية متكررة",
+   "summary": "ظلت الومضات المتقطعة التي ترصدها أقمار الأشعة السينية ـ المنبعثة من مراكز المجرات ـ لغزا منذ فترة طويلة. اللغز، الذي كان يُعتقد في السابق أنه غير قابل للتفسير، قد تم حله على الأرجح باستخدام عمليات محاكاة رقمية متقدمة.",
+   "url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "A star crossing a black hole's gas disk may trigger recurring X-ray bursts"
+  },
+  {
+   "field": "space",
+   "title": "يوجد الصوديوم والكلور في ريوجو كأنواع ممتزة بدلاً من الملح",
+   "summary": "مجموعة بحثية تضم البروفيسور كيسوكي فوكوشي من معهد الطبيعة والتكنولوجيا البيئية بجامعة كانازاوا؛ تاكاهيرو كاواي (طالب دراسات عليا وقت إجراء البحث)؛ والبروفيسور يوشيو تاكاهاشي من كلية الدراسات العليا في ...",
+   "url": "https://phys.org/news/2026-12-sodium-chlorine-ryugu-adsorbed-species.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Sodium and chlorine in Ryugu exist as adsorbed species rather than salt"
+  },
+  {
+   "field": "space",
+   "title": "في اقتران كوني نادر، من المحتمل أن يكون رفيق القزم الأبيض قزمًا بنيًا منذ البداية",
+   "summary": "عثر علماء الفلك في جامعة وارويك على أول دليل قوي على وجود قزم أبيض وقزم بني يتشكلان كزوجين، مما يؤكد التنبؤ القديم.",
+   "url": "https://phys.org/news/2026-12-rare-cosmic-pairing-white-dwarf.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "In rare cosmic pairing, a white dwarf's companion was likely a brown dwarf from the start"
+  },
   {
    "field": "space",
    "title": "تعمل أبحاث محطة الفضاء التابعة لناسا على تطوير البنية التحتية للقمر المستقبلي والمريخ",
