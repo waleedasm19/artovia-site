@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-11T17:19:15Z",
+ "updated": "2026-12-12T09:42:52Z",
  "items": [
+  {
+   "field": "space",
+   "title": "APOD: 2026 12 ديسمبر – حضنة فايتون",
+   "summary": "APOD Science APOD APOD: 2026 12 ديسمبر -... فهرس التقديمات لأرشيف APOD اليوم بحث التقويم RSS التعليم حول مناقشة APOD علم الفلك صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-12",
+   "orig": "APOD: 2026 December 12 – Phaethon’s Brood"
+  },
+  {
+   "field": "physics",
+   "title": "كيف يمكن للطائرات بدون طيار أن تساعد في مراقبة الماشية",
+   "summary": "قد يكون تتبع كل حيوان في قطيع كبير من الأغنام أمرًا صعبًا، خاصة عندما ترعى الحيوانات في مناطق واسعة أو يصعب الوصول إليها. يمكن للطائرات بدون طيار أن تسهل هذه المهمة من خلال توفير نظرة جوية عامة على القطيع، ومساعدة المزارعين...",
+   "url": "https://phys.org/news/2026-12-drones-livestock.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-12",
+   "orig": "How drones could help monitor livestock"
+  },
+  {
+   "field": "space",
+   "title": "عرض رومان التفصيلي للمجرة المتغيرة",
+   "summary": "حازت الصور الأولى لتلسكوب نانسي جريس الروماني الفضائي (NGRST) على كل الحماس الذي ولّدته عندما تم إصدارها في وقت سابق من هذا الأسبوع. أشعلت الصور الملونة والمذهلة لسديم أوريون ومجمع سديم كارينا دهشة أدمغتنا...",
+   "url": "https://phys.org/news/2026-12-roman-view-galaxy.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-12",
+   "orig": "Roman's detailed view of a changing galaxy"
+  },
+  {
+   "field": "space",
+   "title": "معرض نفق الرياح التاريخي",
+   "summary": "دليل المبتدئين إلى الطيران كميزة إضافية لدليل المبتدئين إلى أنفاق الرياح، قمنا بتضمين معرض للصور الفوتوغرافية لأنفاق الرياح. هذه صور تاريخية لأنفاق الرياح التي تستخدمها وكالة ناسا حاليًا. نفق الرياح التاريخي…",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Historical Wind Tunnel Gallery"
+  },
+  {
+   "field": "space",
+   "title": "حركة الكائن الأساسية",
+   "summary": "دليل المبتدئين لعلم الطيران الأجسام الأساسية التي تتحرك بها الأجسام نحن نعيش في عالم يتم تحديده بثلاثة أبعاد مكانية وبُعد زمني واحد. تتحرك الكائنات داخل هذا المجال بطريقتين. يترجم الكائن أو يغير موقعه من نقطة إلى ...",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Basic Object Motion"
+  },
+  {
+   "field": "space",
+   "title": "حركة الجسم السقوط الحر",
+   "summary": "دليل المبتدئين إلى علم الطيران حركة الأجسام المتساقطة سقوطًا حرًا الجسم الذي يسقط في الفراغ يتعرض لقوة خارجية واحدة فقط، وهي قوة الجاذبية، ويُعبَّر عنها بوزن الجسم. جسم لا يتحرك إلا بسبب...",
+   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Motion of Free Falling Object"
+  },
+  {
+   "field": "physics",
+   "title": "مستقبل ALMA Band 6 من الجيل التالي يحقق الضوء الأول",
+   "summary": "حقق جهاز الاستقبال المتطور Band 6 الإصدار 2 لمصفوفة Atacama Large Millimeter/submillimeter (ALMA) الضوء الأول. ولأول مرة، اكتشف النموذج الأولي إشارات راديوية من السماء على هوائي ALMA. الاختبار الناجح يمثل…",
+   "url": "https://phys.org/news/2026-12-generation-alma-band.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Next-generation ALMA Band 6 receiver achieves first light"
+  },
+  {
+   "field": "physics",
+   "title": "تُظهر الأوامر المضادة للمغناطيسية ديناميكيات دوران فائقة السرعة تحت الإثارة بالليزر",
+   "summary": "لقد وجد الباحثون أن نوعين متميزين من الترتيب المضاد للمغناطيسية في الأغشية الرقيقة YVO3 يظهران ديناميكيات دوران مختلفة بشكل ملحوظ في ظل نفس ظروف الإثارة الليزرية فائقة السرعة.",
+   "url": "https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation"
+  },
+  {
+   "field": "physics",
+   "title": "تكتسب الإلكترونات حدًا أقصى للسرعة عندما يبرد الجرافين المحاكى إلى أقل من 10 كلفن",
+   "summary": "يستكشف عالم فيزياء الحالة الصلبة لوكاس يانسن وباحث ما بعد الدكتوراه زي هونغ ليو كيف تتصرف الإلكترونات في المواد الصلبة. لقد قاموا بمحاكاة طبقة ثنائية من الجرافين: طبقتين مكدستين من الكربون، سمك كل منهما ذرة واحدة فقط. عندما يتم تبريد المادة المحاكية إلى أقل من 10 ...",
+   "url": "https://phys.org/news/2026-12-electrons-gain-limit-simulated-graphene.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Electrons gain a speed limit as simulated graphene cools below 10 kelvin"
+  },
+  {
+   "field": "tech",
+   "title": "لماذا تعتبر مصانع البرمجيات المعتمة هي الطريق إلى الأمام؟",
+   "summary": "في الثمانينيات، لم تكن معظم السيارات تُصنع بالجودة التي هي عليها اليوم. في كثير من الأحيان، لم تكن الأجزاء متوافقة تمامًا مع بعضها البعض، وخرجت من خط التجميع ولا تزال بحاجة إلى العمل. كان المصنعون يبنون الحجم من خلال عقلية الإصلاح في النهاية. ثم، في عام 1992،…",
+   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Why dim software factories are the way forward"
+  },
+  {
+   "field": "space",
+   "title": "أهلاً أيتها الأرض، وداعاً أيتها الأرض. لقطات فراق سفينة أوروبا كليبر لكوكبنا",
+   "summary": "الأرض هي حلم فني أدوات المركبات الفضائية. نحن نفهم خصائص كوكبنا جيدًا لدرجة أنه لا يوجد مكان أفضل لاختبار ومعايرة أدوات المركبات الفضائية. تستفيد العديد من المركبات الفضائية من هذه الحقيقة، وتعد مركبة أوروبا كليبر التابعة لناسا هي الأكثر…",
+   "url": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Hello, Earth, goodbye, Earth. The Europa Clipper's parting shots of our planet"
+  },
+  {
+   "field": "space",
+   "title": "لمحت كويكبات هيرا في المحاذاة",
+   "summary": "يبدو أن كويكبين أصبحا واحدًا في هذه الصور الأخيرة من مهمة هيرا التابعة لوكالة الفضاء الأوروبية للدفاع عن الكواكب. يظهر قمر ديمورفوس الذي يبلغ قطره 151 مترًا (495 قدمًا) مثل كومة على سطح قطره 730 مترًا…",
+   "url": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-11",
+   "orig": "Hera's asteroids glimpsed in alignment"
+  },
   {
    "field": "space",
    "title": "العوامل التي تؤثر على الرفع",
@@ -4376,54 +4496,6 @@
    "url": "https://www.sciencedaily.com/releases/2026/11/261108233043.htm",
    "source": "ScienceDaily",
    "date": "2026-11-09"
-  },
-  {
-   "field": "engineering",
-   "title": "ناسا تموّل الجيل القادم من محركات الصواريخ الكهربائية",
-   "summary": "تحدّي AMPERE يقدّم جوائز ومنشآت اختبار لتطوير دفع كهربائي متقدّم.",
-   "orig": "NASA Offers $500,000 to Develop Next-generation Electric Rocket Engines",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261109205404.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-09"
-  },
-  {
-   "field": "space",
-   "title": "ناسا تعلن خطة لإعادة البشر إلى القمر عام ٢٠٢٨",
-   "summary": "خطة معجَّلة بمركبتي هبوط من SpaceX وBlue Origin واختبار مداري عام ٢٠٢٧.",
-   "orig": "NASA Reveals Bold New Plan to Return Astronauts to the Moon in 2028",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261108233054.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-09"
-  },
-  {
-   "field": "math",
-   "title": "يمكن لتيار فائق صغير أن يفتح المعلومات الكمومية دون تدميرها",
-   "summary": "اقترح الباحثون تقنية متقدمة لقراءة المعلومات الكمومية دون تدمير الحالات الدقيقة التي تجعل أجهزة الكمبيوتر الكمومية تعمل. ومن خلال الكشف عن إشارة كهربائية يولدها الكيوبت نفسه، حققت طريقتهم ما يصل إلى 99.85%...",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261102202831.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-05",
-   "orig": "A tiny supercurrent could unlock quantum information without destroying it"
-  },
-  {
-   "field": "math",
-   "title": "اكتشف الفيزيائيون خاصية \"مذهلة\" للضوء تتحدى التوقعات",
-   "summary": "اكتشف العلماء قدرة خفية مذهلة للضوء تسمح له بتطوير سلوك الدوران والالتواء أثناء انتقاله عبر الفضاء الفارغ، دون عدسات خاصة أو مرايا أو مواد. اكتشف الباحثون أن الهندسة الداخلية للضوء يمكن أن...",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261011211615.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-10-13",
-   "orig": "Physicists discover “astonishing” property of light that defies expectations"
-  },
-  {
-   "field": "math",
-   "title": "يعيد العلماء إنشاء تأثير كمي غريب يوقف برودة الجسيمات",
-   "summary": "أعاد فيزيائيو أكسفورد إنشاء تأثير كمي غريب يستجيب فيه الجسيم لمجال مغناطيسي دون المرور عبره على الإطلاق. وباستخدام حاسوب كمي هجين، أوضحوا كيف أن إدخال محاكاة التدفق المغناطيسي يمكن أن يوقف تماما...",
-   "url": "https://www.sciencedaily.com/releases/2026/10/261011211554.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-10-13",
-   "orig": "Scientists recreate a bizarre quantum effect that stops a particle cold"
   }
  ]
 }
