@@ -1,60 +1,6 @@
 [
  {
   "field": "space",
-  "title": "APOD: 2026 December 7 – Deep Andromeda",
-  "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-  "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-12-07"
- },
- {
-  "field": "space",
-  "title": "A Greener Anatahan",
-  "summary": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
-  "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-12-07"
- },
- {
-  "field": "space",
-  "title": "Webb finds signs that hot Jupiters swallowed asteroid-like debris as they formed",
-  "summary": "\"Hot Jupiters\"—massive exoplanets that orbit their stars at really short distances—pose something of a challenge for models of planet formation. Planets form within a protoplanetary disk of gas and dust that surrounds the young star. Dust within the disk…",
-  "url": "https://phys.org/news/2026-12-webb-hot-jupiters-swallowed-asteroid.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-12-07"
- },
- {
-  "field": "space",
-  "title": "Webb’s Near-infrared View Highlights Heavyweight Stars",
-  "summary": "Webb’s near-infrared panorama, released on Dec. 3, 2026, is of a region of the Carina Nebula that spans more than 40 light-years. Within, a huge column of thick gas and dust (shown in orange at far right) is being dissipated by the combined force of the…",
-  "url": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-12-08"
- },
- {
-  "field": "space",
-  "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
-  "summary": "NASA’s two Mars rovers are closing out a year of records and new science. Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer in its ascent of Mount Sharp and is set to break a longevity record…",
-  "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-12-08"
- },
- {
-  "field": "space",
-  "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-  "summary": "APODScienceAPODAPOD: 2026 December 8 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along…",
-  "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-12-08"
- },
- {
-  "field": "space",
   "title": "Flooding Along the Saint Johns River",
   "summary": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
   "url": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
@@ -661,6 +607,114 @@
   "title": "An unusual gamma-ray burst challenges the distinction between long and short bursts",
   "summary": "Astronomers have discovered unusual properties in the gamma-ray burst GRB 261010A. Its long duration would normally suggest a collapsing massive star, but the uncovered properties hint that it may instead have come from a merger between compact objects. The…",
   "url": "https://phys.org/news/2026-12-unusual-gamma-ray-distinction-short.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-13"
+ },
+ {
+  "field": "space",
+  "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+  "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+  "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-14"
+ },
+ {
+  "field": "space",
+  "title": "Record Heat in California’s Coastal Waters",
+  "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+  "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-14"
+ },
+ {
+  "field": "space",
+  "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
+  "summary": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-14"
+ },
+ {
+  "field": "space",
+  "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
+  "summary": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-14"
+ },
+ {
+  "field": "physics",
+  "title": "Diamonds aren’t forever at eight times the speed of sound",
+  "summary": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-14"
+ },
+ {
+  "field": "physics",
+  "title": "Tiny wires that outperform copper could revolutionize computer chips",
+  "summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-14"
+ },
+ {
+  "field": "physics",
+  "title": "How milliseconds become decades: New model explains epigenetic aging",
+  "summary": "Aging is a complex process that happens on very different timescales. Chemical changes in DNA, known as DNA methylation, play an important role. This methylation alters DNA through enzyme binding on a millisecond timescale.",
+  "url": "https://phys.org/news/2026-12-milliseconds-decades-epigenetic-aging.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-14"
+ },
+ {
+  "field": "physics",
+  "title": "Scientists capture the first moments of electron motion in liquids",
+  "summary": "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a way to track electrons moving through…",
+  "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-13"
+ },
+ {
+  "field": "biology",
+  "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
+  "summary": "Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredictable climate. The discovery overturns a traditional assumption that early humans only diversified…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-14"
+ },
+ {
+  "field": "tech",
+  "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+  "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those…",
+  "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "date": "2026-12-14"
+ },
+ {
+  "field": "space",
+  "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+  "summary": "More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the \"bar\" of stars offset from the middle of the Large Magellanic Cloud, or LMC—a dwarf galaxy caught in…",
+  "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-13"
+ },
+ {
+  "field": "space",
+  "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
+  "summary": "Newly released images from NASA's Nancy Grace Roman Space Telescope give us the best-ever wide-angle photography of the distant universe.",
+  "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
   "source": "Phys.org",
   "lang": "en",
   "date": "2026-12-13"
