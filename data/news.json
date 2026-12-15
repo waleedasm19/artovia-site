@@ -1,6 +1,266 @@
 {
- "updated": "2026-12-14T14:22:48Z",
+ "updated": "2026-12-15T14:02:59Z",
  "items": [
+  {
+   "field": "space",
+   "title": "يكشف هابل عن الجانب المظلم من تكوين النجوم",
+   "summary": "تُظهر هذه الصورة التي التقطها هابل موقعًا نادرًا لتشكل النجوم، وهو سديم كيس الفحم.",
+   "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "Hubble Reveals the Darker Side of Star Formation"
+  },
+  {
+   "field": "space",
+   "title": "2026 15 ديسمبر – خيوط على الشمس الدوارة",
+   "summary": "APOD Science APOD APOD: 2026 15 ديسمبر -... فهرس التقديمات لأرشيف APOD اليوم بحث التقويم RSS التعليم حول مناقشة APOD علم الفلك صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "APOD: 2026 December 15 – Filaments on the Rotating Sun"
+  },
+  {
+   "field": "space",
+   "title": "العديد من ظلال بحيرة مجدي",
+   "summary": "تعرض البحيرة شديدة الملوحة في جنوب كينيا العديد من الألوان الوردية والخضراء والحمراء.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "Many Shades of Lake Magadi"
+  },
+  {
+   "field": "space",
+   "title": "يكشف التلسكوب الروماني التابع لناسا عن سديم أوريون الذي ينفجر بالنجوم حديثة الولادة",
+   "summary": "اخترق التلسكوب الفضائي الروماني التابع لناسا الحجاب الغباري لسديم أوريون، وكشف عن نجوم حديثة الولادة، وأقراص تشكل الكواكب، ونفاثات نجمية مذهلة عبر بانوراما عالية الدقة غير مسبوقة. تم التقاط الصورة خلال 10 ساعات فقط،…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars"
+  },
+  {
+   "field": "physics",
+   "title": "قد تكون واحدة من أكبر الافتراضات حول المادة المظلمة خاطئة",
+   "summary": "تحدى عالم فيزياء افتراضًا قائمًا منذ عقود حول المادة المظلمة، وكشف أن بعض نماذج الثقوب السوداء البدائية أكثر طبيعية من نظريات الجسيمات المفضلة على نطاق واسع. يمكن أن تفتح النتائج آفاقًا واعدة في البحث عن الكون.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "One of the biggest assumptions about dark matter may be wrong"
+  },
+  {
+   "field": "physics",
+   "title": "موجة جديدة من \"صنع ماخ\": رؤى جديدة حول آليات توليد موجة تشبه ماخ",
+   "summary": "تعد موجات ماخ مصدرًا رئيسيًا للضوضاء في الطائرات الأسرع من الصوت، لكن تكوينها وسلوكها ليس مفهومًا تمامًا. قام فريق بحث من جامعة أوساكا ميتروبوليتان بالتحقيق في الخصائص الأساسية لإشعاع موجة ماخ من خلال عمليات المحاكاة العددية...",
+   "url": "https://phys.org/news/2026-12-mach-insights-mechanisms-generation.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "A new wave of 'Mach-making': New insights into the mechanisms of Mach-like wave generation"
+  },
+  {
+   "field": "physics",
+   "title": "الخدعة المكتشفة حديثًا للتحكم في الضوء في الأسماك يمكن أن تلهم المواد الذكية",
+   "summary": "من الألوان المتغيرة لتمويه الحرباء إلى الخطوط الزرقاء لسمك الزرد التي تتحول إلى اللون الأصفر تحت الضغط، من المعروف منذ فترة طويلة أن تغيرات اللون في الطبيعة تعتمد على حركة المواد الممتصة للضوء أو المواد العاكسة للضوء داخل الخلايا. والآن جديد…",
+   "url": "https://phys.org/news/2026-12-newly-fish-smart-materials.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "Newly discovered trick for controlling light in fish could inspire smart materials"
+  },
+  {
+   "field": "physics",
+   "title": "عملية استقطاب من الدرجة الأولى كبديل للكهرباء المضادة",
+   "summary": "أثبت فريق بحث بقيادة علماء من مجموعة فيزياء المواد النظرية بجامعة لييج أن حلقات التباطؤ المزدوجة - التي تتميز بها المواد المضادة للكهرباء الحديدية - يمكن تحقيقها أيضًا في مادة متعلق بالعازل الكهربائي الشفاف، وذلك بفضل ...",
+   "url": "https://phys.org/news/2026-12-polarization-alternative-antiferroelectricity.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "A first-order polarization process as an alternative to antiferroelectricity"
+  },
+  {
+   "field": "chemistry",
+   "title": "قد تحتاج كتب الكيمياء المدرسية إلى إعادة صياغة بعد أن تحدى العلماء مفهومًا عمره قرن من الزمان",
+   "summary": "قد يكون المفهوم الأساسي الذي تم تدريسه في فصول الكيمياء حول العالم منذ ما يقرب من قرن من الزمان معيبًا. باستخدام النمذجة الحاسوبية الحديثة، قامت شركة أسترالية-بريطانية. اكتشف فريق البحث أن التفسير التقليدي لكيفية تصرف الإلكترونات داخل الجزيئات،…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept"
+  },
+  {
+   "field": "biology",
+   "title": "كان عقرب بحجم طاولة القهوة يجوب الأرض قبل ظهور الأشجار",
+   "summary": "أكد العلماء أن عقربًا مفترسًا من عصور ما قبل التاريخ يبلغ طوله مترًا كان أكبر عقرب معروف على الإطلاق، مما أدى إلى حل لغز أحفوري استمر لأكثر من 150 عامًا. عاش هذا المخلوق الضخم قبل 415 مليون سنة، أي قبل أن تتطور الأشجار. أحفوري…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "A scorpion the size of a coffee table roamed Earth before trees existed"
+  },
+  {
+   "field": "health",
+   "title": "مكملات الأحماض الأمينية البسيطة تقلل بشكل كبير من أضرار مرض الزهايمر لدى الفئران",
+   "summary": "قد يحمل الحمض الأميني الموجود بشكل طبيعي وغير المكلف والمتاح على نطاق واسع نتائج واعدة غير متوقعة في مكافحة مرض الزهايمر. اكتشف باحثون من جامعة كينداي أن تناول الأرجينين عن طريق الفم يقلل من تراكم…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice"
+  },
+  {
+   "field": "earth",
+   "title": "أقدم بلورات الأرض تعيد كتابة قصة أصل كوكبنا",
+   "summary": "كشفت بلورات قديمة من غرب أستراليا عن أدلة دامغة على أن الأرض ربما كانت تشكل قارات وتعيد تدوير قشرتها منذ أكثر من 4 مليارات سنة. يتحدى هذا الاكتشاف النظريات القديمة حول الكوكب الشاب ويشير إلى…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "Earth’s oldest crystals are rewriting our planet’s origin story"
+  },
+  {
+   "field": "tech",
+   "title": "لقد علم الذكاء الاصطناعي الروبوتات أن تفكر. الآن عليهم أن يتعلموا التحرك.",
+   "summary": "الروبوتات اليوم بارعة في التخطيط، لكنها تفشل في تنفيذ هذه الخطط بشكل موثوق أو بالسرعة الكافية. لن يحل ذلك أي قدر من الفهم الدلالي، أو بيانات الإنترنت، أو مقاطع الفيديو لأشخاص يقومون بمهام، ولا حتى مشاهدة شخص ما. كل وظيفة يجب أن تكون…",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "AI taught robots to think. Now they need to learn to move."
+  },
+  {
+   "field": "tech",
+   "title": "يمكن أن يساعد الذكاء الاصطناعي في الوقاية من التهاب المفاصل الروماتويدي قبل أن يبدأ الألم",
+   "summary": "يبدأ التهاب المفاصل الروماتويدي بالتطور قبل سنوات من ظهور أعراض المفاصل المؤلمة، تاركًا وراءه أدلة بيولوجية مخفية يتعلم العلماء التعرف عليها. ويأمل الباحثون أن يتمكن الذكاء الاصطناعي من ربط هذه الإشارات للتنبؤ بمن هو الأكثر…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "AI could help prevent rheumatoid arthritis before the pain begins"
+  },
+  {
+   "field": "tech",
+   "title": "يمنح العلماء الروبوتات بشرة متوهجة تضيء مع كل حركة",
+   "summary": "طور العلماء أليافًا مرنة تجعل الروبوتات الناعمة تتوهج أثناء تحركها، مما يسمح بتتبع تحركاتها بدون بطاريات أو إلكترونيات معقدة. يمكن لهذا الاختراق أن يحول كل شيء بدءًا من التكنولوجيا القابلة للارتداء والجلد الاصطناعي إلى ...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "Scientists give robots glowing skin that lights up with every move"
+  },
+  {
+   "field": "biology",
+   "title": "ظل هذا الحلزون الغريب يحتفظ بنفس تسريحة الشعر منذ 99 مليون سنة",
+   "summary": "تم تسمية حلزون غريب مشعر تم اكتشافه في كهرمان يبلغ عمره 99 مليون عام باسم كيث فلينت، المغني الرئيسي الراحل في فرقة The Prodigy. قشرته غير العادية مغطاة بأهداب مميزة ذكّرت العلماء بتصفيفة شعر الموسيقي الشهيرة. متقدمة ثلاثية الأبعاد…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "This bizarre snail has been rocking the same hairdo for 99 million years"
+  },
+  {
+   "field": "space",
+   "title": "مجموعة مجرات ضخمة تم اكتشافها في بداية الكون تسجل رقما قياسيا جديدا للمسافة",
+   "summary": "تكشف دراسة العناقيد المجرية عن كيفية تشكل الهياكل الكبيرة في الكون. المجرات الضخمة الموجودة في قلب مجموعات المجرات المحلية تكون في الغالب \"هادئة\" لأنها لا تصنع نجومًا جديدة كثيرًا. تشير الدراسات إلى أن معظم عمليات تكوين النجوم تتم في…",
+   "url": "https://phys.org/news/2026-12-massive-galaxy-cluster-early-universe.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "A massive galaxy cluster discovered in the early universe sets a new distance record"
+  },
+  {
+   "field": "space",
+   "title": "الأوروبيون يخصصون الأموال الأولى لبرنامجهم الفضائي الخاص",
+   "summary": "من المقرر أن تخصص الدول الأوروبية ميزانية أولية لبرنامج رحلات الفضاء المأهولة يوم الثلاثاء، وهو حدث رمزي لقارة لم ترسل رواد فضاء بشكل مستقل.",
+   "url": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "Europeans to allocate first funds for own space program"
+  },
+  {
+   "field": "space",
+   "title": "تُظهر مسابقة في علم الكونيات كيف يمكن للذكاء الاصطناعي متعدد العوامل أن يساعد العلماء على إيجاد طرق جديدة لنمذجة الكون",
+   "summary": "عمل فريق من الباحثين مع نظام ذكاء اصطناعي متعدد الوكلاء ليتصدروا قائمة المتصدرين في مسابقة لعلم الكونيات، متفوقين على مجموعة من الخبراء البشريين وأظهروا الوعد والتحذيرات من العمل مع الذكاء الاصطناعي لحل المشكلات العلمية.",
+   "url": "https://phys.org/news/2026-12-cosmology-contest-multi-agent-ai.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "A cosmology contest shows how multi-agent AI can help scientists find new ways to model the universe"
+  },
+  {
+   "field": "space",
+   "title": "نقطة انطلاق للأحماض الأمينية المكتشفة على تيتان",
+   "summary": "لأول مرة، اكتشف علماء الفلك جزيء الميثانيمين البريبايوتيك في الغلاف الجوي لتيتان باستخدام مصفوفة أتاكاما الكبيرة المليمترية/تحت المليمترية (ALMA). تم نشر النتائج في مجلة The Astrophysical Journal Letters. جزيئات مثل…",
+   "url": "https://phys.org/news/2026-12-stone-amino-acids-titan.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "Stepping stone to amino acids discovered on Titan"
+  },
+  {
+   "field": "space",
+   "title": "ناسا تدعو وسائل الإعلام إلى إطلاق بوينغ ستارلاينر",
+   "summary": "أصبح اعتماد وسائل الإعلام مفتوحًا الآن لإطلاق مهمة Boeing Starliner-1 التابعة لناسا إلى محطة الفضاء الدولية. تستعد وكالة ناسا وبوينغ لإطلاق مركبة فضائية غير مأهولة من طراز CST-100 Starliner في وقت مبكر من يناير 2027 في مهمة هندسية تسمى ...",
+   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-14",
+   "orig": "NASA Invites Media to Boeing’s Starliner Launch"
+  },
+  {
+   "field": "physics",
+   "title": "علم السترة: تعليم الألياف القديمة حيلًا جديدة",
+   "summary": "إنه موسم السترات القبيحة، ومهندسو جامعة نورث وسترن يفكرون في الأمر. في حين أن الصوف مشهور بدفئه ومتانته وقدرته الطبيعية على التحلل الحيوي، فإن جعله متوافقًا مع الحياة الحديثة غالبًا ما يتطلب إضافات غير طبيعية بالتأكيد.",
+   "url": "https://phys.org/news/2026-12-sweater-science-fiber.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-14",
+   "orig": "Sweater science: Teaching an old fiber new tricks"
+  },
+  {
+   "field": "health",
+   "title": "5 أشياء يقول علماء جامعة ستانفورد أنك مخطئ بشأن البروتين",
+   "summary": "من رقائق البطاطس المعبأة بالبروتين إلى المياه المعبأة في زجاجات، وصل هوس أمريكا بالبروتين إلى مستويات غير عادية. لكن خبراء الطب بجامعة ستانفورد يقولون إن العلم قد لا يبرر هذه الضجة، خاصة وأن معظم الأمريكيين يستهلكون بالفعل الكثير من…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-14",
+   "orig": "5 things Stanford scientists say you’re getting wrong about protein"
+  },
+  {
+   "field": "health",
+   "title": "عقار شائع لمرض السكري يحارب الالتهاب المدمر للقلب في أسبوعين فقط",
+   "summary": "هناك فئة شائعة من أدوية مرض السكري قد تحمي القلب بطرق تتجاوز خفض نسبة السكر في الدم وتعزيز فقدان الوزن. أثبت الباحثون لأول مرة لدى البشر أن مثبط SGLT2 يمكن أن يقلل بشكل كبير من الالتهابات.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-14",
+   "orig": "Common diabetes drug fights heart-damaging inflammation in just two weeks"
+  },
+  {
+   "field": "health",
+   "title": "تشير تقديرات الدراسة إلى أن ما يقرب من 3 من كل 4 من لاعبي اتحاد كرة القدم الأميركي المتوفين كانوا يعانون من مرض تنكسي في الدماغ",
+   "summary": "يقدر الباحثون أن ما يقرب من ثلاثة أرباع لاعبي اتحاد كرة القدم الأميركي السابقين الذين ماتوا بين عامي 2008 و2023 كانوا مصابين بالاعتلال الدماغي المزمن، وهو مرض تنكسي في الدماغ يرتبط بتأثيرات الرأس المتكررة. وتكشف النتائج المذهلة المدى المحتمل لتطور كرة القدم على المدى الطويل.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035430.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-14",
+   "orig": "Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates"
+  },
+  {
+   "field": "tech",
+   "title": "قد يكون استنساخنا أسهل مما نعتقد",
+   "summary": "ظهرت هذه القصة في الأصل في The Algorithm، رسالتنا الإخبارية الأسبوعية حول الذكاء الاصطناعي. للحصول على قصص مثل هذه في بريدك الوارد أولاً، قم بالتسجيل هنا. في أكتوبر/تشرين الأول، أجريت مكالمة هاتفية جميلة ولكنها مزعجة مع بريان ميشيل، طبيب الكلى شبه المتقاعد (أي طبيب...",
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-14",
+   "orig": "We might be easier to clone than we think"
+  },
   {
    "field": "space",
    "title": "يكشف التلسكوب الفضائي الروماني التابع لناسا عن الآثار المذهلة لاصطدام المجرة",
@@ -4114,86 +4374,6 @@
    "lang": "ar"
   },
   {
-   "field": "physics",
-   "url": "https://phys.org/news/2026-11-spiraling-quantum-motion-diamond-sensors.html",
-   "source": "Phys.org",
-   "date": "2026-11-20",
-   "title": "اللفّ المغزلي الحلزوني يمنح مستشعرات الماس حركة كمومية منسّقة",
-   "summary": "يوجد داخل الشبكة البلورية للماس عيوب صغيرة تُسمى مراكز «فراغ النيتروجين» (NV)، حيث توجد ذرة نيتروجين بجانب فراغ كان من المفترض أن توجد فيه ذرة كربون. وبسبب دوراناتها الكمومية، تتصرف الإلكترونات المحبوسة في هذه العيوب كأنها...",
-   "orig": "Spiraling spins bring coordinated quantum motion to diamond sensors",
-   "lang": "ar"
-  },
-  {
-   "field": "physics",
-   "url": "https://phys.org/news/2026-11-dimensions.html",
-   "source": "Phys.org",
-   "date": "2026-11-20",
-   "title": "بناء أنظمة الضوء المُهيكَل في ثلاثة أبعاد",
-   "summary": "أصبح الضوء المنظم أداةً مهمة في مجال البصريات الحديثة. ومن خلال تشكيل خصائص مثل السعة والطور والاستقطاب والوضع المكاني، يمكن للباحثين إنشاء حقول ضوئية تتمتع بقدرات تفوق تلك التي تتمتع بها أشعة الليزر التقليدية. وهذه الحقول المصممة هندسيًّا…",
-   "orig": "Building structured-light systems in three dimensions",
-   "lang": "ar"
-  },
-  {
-   "field": "biology",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261118065531.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-20",
-   "title": "طفل يبلغ عمره ٣ ملايين سنة جعل للتو مسار تطور البشرية أكثر تعقيدًا بكثير",
-   "summary": "تشير دراسة رائدة أجريت على حفرية «طفل تاونغ» التي يبلغ عمرها ٣ ملايين سنة إلى أن العديد من أسلاف البشر القدامى، الذين كان يُعتقد في السابق أنهم ينتمون إلى نفس النوع، قد يمثلون في الواقع فروعًا مختلفة من شجرة عائلتنا التطورية. ويشكل هذا الاكتشاف تحديًا لـ...",
-   "orig": "A 3-million-year-old child just made human evolution far more complicated",
-   "lang": "ar"
-  },
-  {
-   "field": "space",
-   "url": "https://phys.org/news/2026-11-viscosity-lavas-reveal-key-mars.html",
-   "source": "Phys.org",
-   "date": "2026-11-20",
-   "title": "تكشف الحمم البركانية منخفضة اللزوجة عن مفتاح لفهم ماضي المريخ",
-   "summary": "منذ عام ٢٠٢١، تجوب المركبة «بيرسيفيرانس» فوهة جيزيرو، حيث تجمع معلومات عن جيولوجيا الكوكب الأحمر وتلميحات عن ماضيه. وخلال رحلتها، التقطت المركبة صورًا مقربة لتشكيل «سييتاه»، وهو طبقة يبلغ عمرها حوالي ٤ مليارات سنة من…",
-   "orig": "Low-viscosity lavas reveal a key to Mars's past",
-   "lang": "ar"
-  },
-  {
-   "field": "space",
-   "url": "https://phys.org/news/2026-11-star-gasps-alma-reveals-giant.html",
-   "source": "Phys.org",
-   "date": "2026-11-20",
-   "title": "الأنفاس الأخيرة لنجم: تكتشف «ألمّا» حلقة غازية عملاقة وشكلًا يشبه الساعة الرملية في مرحلة التكوين حول نجم يمر بمرحلة انتقالية",
-   "summary": "النجوم مثل شمسنا لا تموت بهدوء. ففي مرحلتها الأخيرة، تتضخم لتصبح عمالقة حمراء، وتلقي بطبقاتها الخارجية في الفضاء، وتترك وراءها سحابة غازية متوهجة، غالبًا ما تكون ذات شكل مذهل، تُعرف باسم «السديم الكوكبي». ويُعتقد أن هذا التحول لا يستغرق سوى…",
-   "orig": "A star's last gasps: ALMA reveals a giant gas ring and budding hourglass around a star in transition",
-   "lang": "ar"
-  },
-  {
-   "field": "space",
-   "url": "https://phys.org/news/2026-11-astronomers-reveal-oceanic-europa-sodium.html",
-   "source": "Phys.org",
-   "date": "2026-11-20",
-   "title": "يكشف علماء الفلك عن الأصل المحيطي لسحابة الصوديوم الموجودة حول أوروبا",
-   "summary": "يُعد قمر كوكب المشتري «أوروبا» عالماً يثير الفضول العلمي، حيث يُعتقد أن محيطاً عالمياً يكمن تحت قشرته الجليدية. والآن، تكشف الملاحظات التي أجراها مرصد «دبليو. إم. كيك» في ماوناكي، بجزيرة هاواي، عن أمر غير متوقع: سحابة ضخمة ومتناثرة من الصوديوم…",
-   "orig": "Astronomers reveal the oceanic origin of Europa's sodium cloud",
-   "lang": "ar"
-  },
-  {
-   "field": "space",
-   "url": "https://phys.org/news/2026-11-dark-energy-laws-particle-physics.html",
-   "source": "Phys.org",
-   "date": "2026-11-20",
-   "title": "قد تنشأ الطاقة المظلمة من القوانين المعروفة في فيزياء الجسيمات",
-   "summary": "على مدى ما يقرب من ثلاثة عقود، كافح العلماء لتفسير أحد أكثر ألغاز الكون إثارةً للجدل: كيف أن عنصرًا يُعرف باسم «الطاقة المظلمة» هو الذي يدفع التمدد المتسارع للكون.",
-   "orig": "Dark energy may originate from known laws of particle physics",
-   "lang": "ar"
-  },
-  {
-   "field": "space",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261120075551.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-20",
-   "title": "محرك صاروخ القمر يهدر في اختبار مثير مدته ٢٠٠ ثانية",
-   "summary": "اختبرت ناسا بنجاح محرك الصواريخ القوي RS-٢٥، فشغّلته ٢٠٠ ثانية لجمع بيانات تجعل رحلات القمر المقبلة أكثر أمانًا وموثوقية. ويدعم الاختبار الاستعداد لهبوط «أرتميس ٤» على القمر عام ٢٠٢٨…",
-   "orig": "NASA's powerful Moon rocket engine roars through a dramatic 200-second test",
-   "lang": "ar"
-  },
-  {
    "field": "chemistry",
    "title": "لهب لا تراه العين: لماذا يتوهّج الهيدروجين برتقاليًا يومًا ويختفي في اليوم التالي؟",
    "summary": "دراسة من جامعة أديلايد تكشف أن ذرات الصوديوم القادمة مع رذاذ البحر هي ما يلوّن لهب الهيدروجين، وأن غيابها قد يجعل الموقد المشتعل يبدو مطفأً.",
@@ -4263,73 +4443,6 @@
    "cover": "assets/img/news/stonehenge-altar-stone-search.jpg"
   },
   {
-   "field": "health",
-   "title": "مركّب تجريبي يحرق الدهون دون أن يُضعف العضلات",
-   "summary": "فريق من جامعة كاليفورنيا في بيركلي يعلن مركّبًا رفع حرق الطاقة لدى الفئران بدل أن يكبح الشهية.",
-   "orig": "Experimental Compound Burns Fat Without Sacrificing Muscle",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261118073918.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-19"
-  },
-  {
-   "field": "health",
-   "title": "اختبار ٢١٢ منتجًا غذائيًّا نباتيًّا: سموم فطرية في جميعها",
-   "summary": "دراسة بريطانية وجدت آثار سموم فطرية في كل عيّنة من المنتجات النباتية التي فُحصت.",
-   "orig": "Scientists Tested 212 Plant-based Foods. Every Single One Contained Fungal Toxins",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261118073749.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-19"
-  },
-  {
-   "field": "tech",
-   "title": "أول طرح عام لشركة ذكاء اصطناعي كبرى يختبر هيكل «الشركات ذات النفع العام»",
-   "summary": "إدراج شركة Anthropic في ناسداك يفتح نقاشًا حول موازنة الربح بالسلامة في تطوير الذكاء الاصطناعي.",
-   "orig": "Anthropic's Massive IPO Is a Stress Test for Public Benefit Corporations",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-19/anthropic-ipo-puts-public-benefit-corporate-structure-in-spotlight",
-   "source": "Bloomberg",
-   "date": "2026-11-19"
-  },
-  {
-   "field": "space",
-   "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/center-of-excellence-for-collaborative-innovation-coeci/challenge-public-input-on-life-and-the-world-in-2075/",
-   "source": "NASA",
-   "date": "2026-11-19",
-   "title": "التحدي: آراء الجمهور حول الحياة والعالم في عام ٢٠٧٥",
-   "summary": "تقوم مبادرة «الأدوات والتقنيات التحويلية» (TTT) التابعة لوكالة ناسا بجمع آراء الجمهور حول الحياة في الوقت الحاضر وكيف قد يتغير العالم بحلول عام ٢٠٧٥. ويطلب هذا التحدي تقديم أفكار مفاهيمية حول الحياة في عام ٢٠٧٥ في أربعة مواضيع محددة. وينبغي أن تستكشف الأفكار كيف سيكون المستقبل…",
-   "orig": "Challenge: Public Input on Life and the World in 2075",
-   "lang": "ar"
-  },
-  {
-   "field": "physics",
-   "url": "https://phys.org/news/2026-11-pac-capsules-gobble-particles-turbulent.html",
-   "source": "Phys.org",
-   "date": "2026-11-19",
-   "title": "تُعد كبسولات «باك مان» التي تلتهم الجسيمات في المياه المضطربة واعدةً في مجالي الترشيح وتوصيل الأدوية",
-   "summary": "ابتكر العلماء كبسولات مجوفة ذات فتحة واحدة قادرة على تصفية الجسيمات بشكل انتقائي بفضل الاضطرابات المائية في المياه المحيطة — حيث تقوم أحيانًا بابتلاع الجسيمات كما يفعل «باك مان» عندما يلتهم النقاط.",
-   "orig": "'PAC-MAN' capsules that gobble up particles in turbulent water show promise for filtration and drug delivery",
-   "lang": "ar"
-  },
-  {
-   "field": "biology",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261118065512.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-19",
-   "title": "هناك كائن غريب يعيش تحت جلد خنازير أعماق البحار",
-   "summary": "اكتشف العلماء بكتيريا غريبة تختبئ تحت جلد كائنات تعيش في أعماق البحار تُعرف باسم «خنازير البحر»، مما كشف عن شراكة بيولوجية غير متوقعة. تتميز هذه الميكروبة بجينوم صغير بشكل غير عادي، ومع ذلك فإن أكثر من ربع حمضها النووي مخصص لتكوين…",
-   "orig": "Something strange is living beneath the skin of deep-sea pigs",
-   "lang": "ar"
-  },
-  {
-   "field": "tech",
-   "url": "https://www.technologyreview.com/2026/11/19/1148922/sila-panasonic-battery-deal/",
-   "source": "MIT Technology Review",
-   "date": "2026-11-19",
-   "title": "ماذا تكشف صفقة بقيمة مليار دولار عن سوق البطاريات في الولايات المتحدة",
-   "summary": "بعد بضع سنوات صعبة شهدت بعض الإخفاقات البارزة، هناك بعض الأخبار الإيجابية بشأن بطاريات الجيل القادم في الولايات المتحدة. فقد وقعت شركة «سيلا» للتو اتفاقية مع شركة «باناسونيك إنيرجي»، وهي شركة عالمية متخصصة في تصنيع البطاريات، لتوريد مادة الأنود المصنوعة من السيليكون والكربون،…",
-   "orig": "What a billion-dollar deal says about the US battery market",
-   "lang": "ar"
-  },
-  {
    "field": "chemistry",
    "url": "https://www.sciencedaily.com/releases/2026/11/261117033909.htm",
    "source": "ScienceDaily",
@@ -4352,43 +4465,6 @@
    "lang": "ar",
    "slug": "great-unconformity",
    "cover": "assets/img/news/great-unconformity.jpg"
-  },
-  {
-   "field": "physics",
-   "title": "اكتشاف جديد يكشف ما قد يعيق الموصلات الفائقة في درجة حرارة الغرفة",
-   "summary": "الإلكترونات قد تشكّل أزواجًا مستقرة في درجات أعلى مما كان معروفًا، ما يعني أن عائقًا آخر يمنع الموصلية الفائقة.",
-   "orig": "New Discovery Reveals What May Be Holding Back Room-Temperature Superconductors",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261116023358.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-18"
-  },
-  {
-   "field": "health",
-   "title": "معهد MIT: الشيخوخة تُضعف نظام تنظيف الدماغ الليلي",
-   "summary": "إزالة الفضلات من الدماغ أثناء النوم تضعف مع العمر، مرتبطةً بضعف موجات النوم العميق وتغيّر تدفق الدم.",
-   "orig": "MIT Discovers That Aging Weakens the Brain’s Nighttime Cleaning System",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261114202137.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-18"
-  },
-  {
-   "field": "health",
-   "title": "شكل وراثي خفي من سرطان البروستاتا العدواني",
-   "summary": "طفرة نادرة موروثة في الجين CDK12 رُبطت بسرطان بروستاتا عدواني لدى خمسة حاملين لها.",
-   "orig": "Scientists Discover a Hidden Hereditary Form of Aggressive Prostate Cancer",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261117033911.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-18"
-  },
-  {
-   "field": "biology",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261117033928.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-18",
-   "title": "عاش هذا المخلوق الغريب قبل ٣٠٩ ملايين سنة، أي قبل ظهور الديناصورات بفترة طويلة",
-   "summary": "قبل أكثر من ٣٠٠ مليون سنة، وقبل وقت طويل من ظهور الديناصورات على الأرض، كانت منطقة شيكاغو عبارة عن منطقة رطبة ومستنقعية تعج بمخلوقات غريبة. والآن، تمكن علماء في متحف فيلد من تحديد نوع غير معروف سابقًا من البرمائيات القديمة…",
-   "orig": "This strange creature lived 309 million years ago, long before the dinosaurs",
-   "lang": "ar"
   },
   {
    "field": "space",
@@ -4424,72 +4500,6 @@
    "lang": "ar",
    "slug": "mof-humid-carbon-capture",
    "cover": "assets/img/news/mof-humid-carbon-capture.jpg"
-  },
-  {
-   "field": "physics",
-   "title": "التواء غامض في أقدم ضوء في الكون قد يكشف فيزياء جديدة",
-   "summary": "تلميحات إلى دوران في إشعاع الخلفية الكونية، وتقنية جديدة من سان دييغو قد تستبعد أخطاء التلسكوبات.",
-   "orig": "A Mysterious Twist in the Universe’s Oldest Light Could Reveal New Physics",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261116023348.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-17"
-  },
-  {
-   "field": "space",
-   "title": "مسبار «هيرا» الأوروبي يحلّق حول موقع اصطدام ناسا بالكويكب",
-   "summary": "وصل المسبار إلى الكويكب ديمورفوس لدراسة ما أحدثه اصطدام مهمة DART عام ٢٠٢٢.",
-   "orig": "ESA’s Hera Spacecraft Is Flying Rectangles Around NASA’s Asteroid Crash Site",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261115085545.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-17"
-  },
-  {
-   "field": "health",
-   "title": "أدمغة المصابين بالتوحّد متشابهة في المتوسط… ومختلفة جدًّا عند التدقيق",
-   "summary": "متوسط نشاط الدماغ متقارب، لكن الأفراد المصابين بالتوحد يختلفون فيما بينهم أكثر بكثير.",
-   "orig": "Autistic Brains Look Surprisingly Similar on Average. Then Scientists Looked Closer.",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261116023344.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-17"
-  },
-  {
-   "field": "physics",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261115085554.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-17",
-   "title": "مادة لا يتجاوز سمكها ذرة واحدة تكشف عن سر كمي غريب",
-   "summary": "اكتشف باحثون في جامعة أوساكا حالة كمومية لافتة تتشكل على الحدود الفاصلة بين مادة بسماكة ذرة واحدة ومعدن. وقد لاحظوا أن الإلكترونات تتصرف كما لو كانت ثقيلة بشكل غير معتاد، بما في ذلك حالة لم يسبق رؤيتها من قبل…",
-   "orig": "A material just one atom thick reveals a strange quantum secret",
-   "lang": "ar"
-  },
-  {
-   "field": "tech",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261116014725.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-17",
-   "title": "تتبع العلماء الأطفال لمدة ٨ سنوات. وكانت النتائج التي توصلوا إليها بشأن وقت استخدام الشاشات مفاجئة",
-   "summary": "كشفت دراسة فنلندية مفاجئة أن الأطفال الذين يقضون وقتًا أطول أمام الشاشات يميلون إلى التمتع بقدرات معالجة معرفية أفضل في مرحلة المراهقة، مما يتحدى الافتراض القائل بأن قضاء الوقت أمام الشاشات ضار دائمًا. ويشير الباحثون إلى أن ما يفعله الأطفال على…",
-   "orig": "Scientists tracked kids for 8 years. What they found about screen time was surprising",
-   "lang": "ar"
-  },
-  {
-   "field": "tech",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261115085557.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-17",
-   "title": "أصبحت الحواسيب الكمومية أقوى من أن يمكن التحقق منها. والعلماء لديهم حل لهذا الأمر",
-   "summary": "طور العلماء طريقة جديدة لتحديد مدى موثوقية المحاكاة الكمومية، مما يحل مشكلة متزايدة في ظل تزايد قوة الحواسيب الكمومية إلى درجة تجعل من الصعب على الحواسيب التقليدية التحقق منها. وقد تم عرض هذه التقنية على نظام مكون من ٥١ كيوبت، وهي تقيس…",
-   "orig": "Quantum computers are getting too powerful to check. Scientists have a solution",
-   "lang": "ar"
-  },
-  {
-   "field": "space",
-   "title": "ناسا تعرض مليون دولار لأفكار جريئة لبناء قاعدة على القمر",
-   "summary": "مسابقة «قاعدة القمر» للطلاب تبحث عن حلول للطاقة وسلامة رواد الفضاء في موقع قمري دائم.",
-   "orig": "NASA Is Offering $1 Million for Bold Ideas to Help Build a Moon Base",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261115085542.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-16"
   },
   {
    "field": "health",
