@@ -1,6 +1,136 @@
 {
- "updated": "2026-12-15T14:02:59Z",
+ "updated": "2026-12-16T08:40:16Z",
  "items": [
+  {
+   "field": "space",
+   "title": "الفلك: 16 ديسمبر 2026 – LBN 777: سديم النسر الصغير",
+   "summary": "APOD Science APOD APOD: 2026 16 ديسمبر - لبنان... أرشيف APOD اليوم فهرس التقديمات بحث التقويم RSS التعليم حول مناقشة APOD علم الفلك صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-16",
+   "orig": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula"
+  },
+  {
+   "field": "space",
+   "title": "أكوا ستالايت تراقب حرائق البنجاب",
+   "summary": "قدم المدار المتغير للقمر الصناعي القديم لمحة غير عادية عن حرائق المحاصيل في وقت متأخر بعد الظهر في شمال الهند.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-16",
+   "orig": "Aqua Satellite Eyes Punjab Fires"
+  },
+  {
+   "field": "space",
+   "title": "إحداث تأثير: جونسون يكرّم المتدربين والموجهين لخريف 2026",
+   "summary": "من خلال مكتب مشاركة العلوم والتكنولوجيا والهندسة والرياضيات (STEM) التابع لناسا، يساهم المتدربون في مشاريع الوكالة بينما يتعلمون من موجهي ناسا ويكتسبون المهارات التقنية والخبرة العملية اللازمة لمتابعة المهن في مجال استكشاف الفضاء. جائزة JSC Intern Impact وجائزة الملهمة ...",
+   "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-16",
+   "orig": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors"
+  },
+  {
+   "field": "health",
+   "title": "السمك أم الدجاج أم اللحم البقري؟ يرتبط أحدهما بانخفاض خطر الإصابة بالاكتئاب بنسبة 17٪",
+   "summary": "هل يمكن أن يؤثر نوع اللحوم التي تتناولها على خطر الإصابة بالاكتئاب والقلق؟ وجدت مراجعة لـ 22 دراسة أن استهلاك الأسماك كان له الروابط الأكثر ثباتًا لتحسين الصحة العقلية، في حين أظهرت الدواجن عمومًا ارتباطات إيجابية أو محايدة. الأحمر و…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010427.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-16",
+   "orig": "Fish, chicken, or beef? One is linked to a 17% lower risk of depression"
+  },
+  {
+   "field": "tech",
+   "title": "ترانزستور مبتكر يستمر في العمل عند درجة حرارة شديدة تصل إلى 1112 درجة فهرنهايت",
+   "summary": "طور الباحثون ترانزستورًا قادرًا على العمل عند درجة حرارة مذهلة تبلغ 600 درجة مئوية (1112 درجة فهرنهايت)، متغلبًا على العوائق القديمة أمام الإلكترونيات ذات درجات الحرارة القصوى. يمكن أن يؤدي هذا الاختراق إلى إطلاق جيل جديد من الأجهزة الإلكترونية القادرة على العمل في…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205705.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-16",
+   "orig": "A breakthrough transistor that keeps working at a blistering 1,112°F"
+  },
+  {
+   "field": "space",
+   "title": "ناسا تحدد التغطية لنقل محطة الفضاء Crew-13 Dragon",
+   "summary": "ملاحظة المحرر: تم تحديث هذا التحذير في 15 ديسمبر 2026 لتصحيح عدد عمليات نقل ميناء Dragon في محطة الفضاء الدولية. سيقوم أربعة من أفراد الطاقم على متن محطة الفضاء الدولية بنقل مركبة الفضاء Dragon الخاصة بهم إلى مكان مختلف...",
+   "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation"
+  },
+  {
+   "field": "physics",
+   "title": "نظرة في الوقت الحقيقي على أسلاك بكتيريا الكابلات يمكن أن تفيد الإلكترونيات الحيوية في المستقبل",
+   "summary": "من أجهزة تنظيم ضربات القلب وزراعة القوقعة الصناعية إلى مضخات التسريب القابلة للزرع، أصبح الطب الحديث مجهزًا لعلاج الأمراض باستخدام أدوات لم تكن موجودة من قبل إلا في الخيال العلمي. على الرغم من كونها رائدة ومنقذة للحياة بنفس القدر، إلا أن هذه الأجهزة مصنوعة من…",
+   "url": "https://phys.org/news/2026-12-real-cable-bacteria-wiring-future.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "Real-time look at cable bacteria's wiring could inform future bioelectronics"
+  },
+  {
+   "field": "physics",
+   "title": "طريقة الأشعة السينية تكشف عن عيوب مخفية في الكيوبتات",
+   "summary": "تعد أجهزة الكمبيوتر الكمومية بتطورات كبيرة، لكن أدائها يعتمد على أصغر مكوناتها وأكثرها هشاشة، وهي البتات الكمومية. في دراسة نشرت في مجلة Physical Review Applied، قام فريق بقيادة مختبر المسرع الوطني SLAC التابع لوزارة الطاقة الأمريكية…",
+   "url": "https://phys.org/news/2026-12-ray-method-reveals-hidden-defects.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "X-ray method reveals hidden defects in qubits"
+  },
+  {
+   "field": "physics",
+   "title": "يكشف تتبع النواة تلو الأخرى عن مكان تنافس التفاعلات في عملية r الضعيفة",
+   "summary": "يعد استكشاف أصل العناصر الثقيلة في الكون موضوعًا رئيسيًا في الفيزياء الفلكية النووية. إن عملية التقاط النيوترونات السريعة الضعيفة (عملية r الضعيفة)، التي تم اقتراحها لأول مرة منذ حوالي عقدين من الزمن، هي السيناريو الوحيد المعروف للتخليق النووي الذي يمكن أن يفسر...",
+   "url": "https://phys.org/news/2026-12-nucleus-tracking-reveals-reactions-weak.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "Nucleus-by-nucleus tracking reveals where reactions compete in the weak r-process"
+  },
+  {
+   "field": "physics",
+   "title": "تعمل قراءة موجات الدوران باستخدام دوائر بسيطة على تحسين الحوسبة أثناء قطع القياسات",
+   "summary": "قام فريق بحث مشترك من NIMS وجامعة طوكيو للعلوم بتطوير حوسبة الخزانات الديناميكية الطيفية (SDRC)، وهو نهج جديد يحقق أداءً أعلى ودوائر أبسط في حوسبة الخزانات الفيزيائية، وهو نوع من الذكاء الاصطناعي يستخدم…",
+   "url": "https://phys.org/news/2026-12-simple-circuits.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "Reading spin waves with simple circuits improves computing while cutting measurements"
+  },
+  {
+   "field": "space",
+   "title": "تعمل وكالة ناسا على تضييق نطاق المواقع المحتملة لعودتها إلى القمر، وإليك الطريقة التي تحدد بها وكالات الفضاء مكان الهبوط",
+   "summary": "خلال بعثات أبولو في أواخر الستينيات وأوائل السبعينيات من القرن الماضي، لم يعتقد معظم علماء الكواكب أن تعرض رواد الفضاء أو معداتهم لنيزك يشكل خطرًا محتملاً.",
+   "url": "https://phys.org/news/2026-12-nasa-narrowing-potential-sites-lunar.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "NASA is narrowing down potential sites for its lunar return—here's how space agencies decide where to land"
+  },
+  {
+   "field": "space",
+   "title": "يكشف هابل عن الجانب المظلم من تكوين النجوم",
+   "summary": "تُظهر هذه الصورة الجديدة من تلسكوب هابل الفضائي التابع لناسا ووكالة الفضاء الأوروبية موقعًا نادرًا لتكوين النجوم. تم تحديد هذا المشهد المظلم والمترب لأول مرة في صور التقطها هابل، ويقع في كوكبة الدجاجة (البجعة)، ويسكنها كوكبان رائعان.",
+   "url": "https://phys.org/news/2026-12-hubble-reveals-darker-side-star.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "Hubble reveals the darker side of star formation"
+  },
+  {
+   "field": "space",
+   "title": "صعود علم الاجتماع الفلكي: حالة الإنسان وأدوات الضغط على الذكاء الاصطناعي في الفضاء",
+   "summary": "واليوم، يعتبر من المؤكد أن مستقبل البشرية يكمن في الفضاء. هذه هي الفكرة عندما يأخذ المرء في الاعتبار العدد المتزايد من وكالات الفضاء التي ترسل مهمات وأطقمًا آلية إلى المدار، وهي القفزات الكبيرة التالية التي تخطط لها شركات الفضاء الكبرى...",
+   "url": "https://phys.org/news/2026-12-astrosociology-human-condition-ai-stress.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-15",
+   "orig": "The rise of astrosociology: The human condition and AI stress tools in space"
+  },
   {
    "field": "space",
    "title": "يكشف هابل عن الجانب المظلم من تكوين النجوم",
@@ -4136,26 +4266,6 @@
    "lang": "ar"
   },
   {
-   "field": "biology",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261119194538.htm",
-   "source": "ScienceDaily",
-   "date": "2026-11-21",
-   "title": "نظرية تطورية عمرها ٥٠ عامًا ربما كانت خاطئة من الأساس",
-   "summary": "تلقّت نظرية قديمة تقول إن التطور يحمي أهم الجينات من الطفرات ضربة قوية: فتحليل واسع للطفرات في البكتيريا والخميرة لم يجد دليلًا على أن الجينات الأساسية تتحور أقل من غيرها…",
-   "orig": "A 50-year-old theory about evolution may have been wrong all along",
-   "lang": "ar"
-  },
-  {
-   "field": "space",
-   "url": "https://phys.org/news/2026-11-fermi-year-sky-bridges-astronomy.html",
-   "source": "Phys.org",
-   "date": "2026-11-21",
-   "title": "خريطة «فيرمي» للسماء على مدى ١٤ عامًا تسدّ «فجوة الميغا إلكترون فولت»",
-   "summary": "أشعة غاما، أعلى أنواع الإشعاع الكهرومغناطيسي طاقة، ظلت لها «نقطة عمياء» في نطاق الميغا إلكترون فولت، وهو ما يسميه الفلكيون «فجوة MeV». لكن…",
-   "orig": "Fermi's 14-year all-sky map bridges astronomy's elusive 'MeV gap'",
-   "lang": "ar"
-  },
-  {
    "field": "physics",
    "title": "نسبية أينشتاين تقلب قاعدة أساسية في كتب الكيمياء",
    "summary": "في جزيء يجمع الكربون بالبزموت لا تتكون الرابطة الثلاثية من «سيغما واحدة وباي اثنتين» كما ندرّس، بل من رابطة باي واحدة ورابطتين هجينتين تمتزج فيهما الصفتان.",
@@ -4262,116 +4372,6 @@
    "lang": "ar",
    "slug": "exercise-frequency-mind",
    "cover": "assets/img/news/exercise-frequency-mind.jpg"
-  },
-  {
-   "field": "physics",
-   "title": "يقوم ليزر الأشعة السينية بتسجيل الأرقام القياسية بتوليد ومضات ذات أطوال موجية أقصر من المسافات بين الذرات",
-   "summary": "أثبت باحثون من DESY وXFEL الأوروبي إنتاجًا موثوقًا ونقلًا لمضات ليزر الأشعة السينية بطول موجة يبلغ حوالي 0.04 نانومتر (أو طاقة فوتون تبلغ 30000 إلكترون فولت) في XFEL الأوروبي، مما رفع رقمهم القياسي العالمي. هذا…",
-   "url": "https://phys.org/news/2026-11-ray-laser-reliably-generates-wavelengths.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-20",
-   "orig": "Record-setting X-ray laser reliably generates flashes with wavelengths shorter than distances between atoms"
-  },
-  {
-   "field": "physics",
-   "title": "تعمل تقنية الأشعة السينية على تحسين قياسات درجة الحرارة تحت ضغط شديد",
-   "summary": "طور العلماء في مختبر لورانس ليفرمور الوطني (LLNL) القدرة على قياس درجات الحرارة في المواد المعرضة لضغوط شديدة في مرفق الإشعال الوطني (NIF)، مما يوفر رؤى جديدة حول كيفية تصرف المواد تحت...",
-   "url": "https://phys.org/news/2026-11-ray-technique-advances-temperature-extreme.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-20",
-   "orig": "X-ray technique advances temperature measurements under extreme pressure"
-  },
-  {
-   "field": "tech",
-   "title": "الرسم البياني الأكثر سوء فهم في الذكاء الاصطناعي حصل للتو على تحديث كبير",
-   "summary": "وجد تقرير جديد صادر عن منظمة METR غير الربحية لتقييم الذكاء الاصطناعي أن بعض قدرات الذكاء الاصطناعي مستمرة في التحسن على طول مسار أسي - ولكنه يشير أيضًا إلى أن النماذج ليست جيدة تمامًا في المهام التي تتطلب الحكم كما هي في البرمجة. ال…",
-   "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-   "source": "MIT Technology Review",
-   "lang": "ar",
-   "date": "2026-11-20",
-   "orig": "The most misunderstood graph in AI just got a major update"
-  },
-  {
-   "field": "physics",
-   "title": "تشرح النظرية كيف تدخل بلازما الاندماج في حالة من حبس الطاقة المحسنة، مما يحل لغزًا دام 40 عامًا",
-   "summary": "يعد الاندماج النووي بمصدر للطاقة من خلال الجمع بين النوى الذرية الخفيفة، وهي نفس العملية التي تزود الشمس بالطاقة. لتحقيق الاندماج على الأرض، يجب على العلماء تسخين الغاز إلى درجات حرارة قصوى، مما يخلق حالة مشحونة من المادة تسمى البلازما. الحفاظ على هذا…",
-   "url": "https://phys.org/news/2026-11-theory-fusion-plasmas-state-energy.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-20",
-   "orig": "Theory explains how fusion plasmas enter a state of improved energy confinement, solving a 40-year puzzle"
-  },
-  {
-   "field": "space",
-   "title": "هناك طريقة جديدة لاستخراج الأكسجين من التربة القمرية يمكن أن تدعم القواعد الموجودة على القمر",
-   "summary": "يبدو أن صناعة شرائح الكمبيوتر واستكشاف القمر هما عالمان مختلفان تمامًا. ومع ذلك، تشير أحدث أبحاثنا إلى أن الاثنين قد يكونان مرتبطين بشكل أوثق مما كان متوقعا.",
-   "url": "https://phys.org/news/2026-11-oxygen-lunar-soil-bases-moon.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-20",
-   "orig": "A new way to extract oxygen from lunar soil could support bases on the moon"
-  },
-  {
-   "field": "space",
-   "title": "حفل توزيع جوائز ناسا الشرفية يكرّم الموظفين في مركز ستينيس الفضائي",
-   "summary": "تم تكريم الموظفين المساهمين في مهمة ناسا في مركز ستينيس الفضائي التابع للوكالة بالقرب من باي سانت لويس، ميسيسيبي، خلال حفل توزيع جوائز الشرف للمركز في 18 نوفمبر. وقدمت الجوائز كريستين باول، مديرة مركز ستينيس التابع لناسا، و...",
-   "url": "https://www.nasa.gov/centers-and-facilities/stennis/honor-awards-ceremony-at-stennis/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-11-20",
-   "orig": "NASA Honor Awards Ceremony Recognizes Employees at Stennis Space Center"
-  },
-  {
-   "field": "space",
-   "title": "تقوم المركبة الفضائية Curiosity Mars Rover التابعة لناسا بجمع العينات",
-   "summary": "تُظهر هذه الصورة المجمعة بتاريخ 16 تشرين الثاني/نوفمبر 49 حفرة حفر تم التقاطها بواسطة مركبة كيوريوسيتي المريخية التابعة لناسا اعتبارًا من تشرين الثاني/نوفمبر 2026. وتمثل كل حفرة عينة تم جمعها من الصخور الموجودة على سطح المريخ؛ يقوم مثقاب كيوريوسيتي، الموجود في نهاية ذراعه الآلية، بإسقاط الصخور المسحوقة ...",
-   "url": "https://www.nasa.gov/image-article/nasas-curiosity-mars-rover-collects-samples/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-11-20",
-   "orig": "NASA’s Curiosity Mars Rover Collects Samples"
-  },
-  {
-   "field": "physics",
-   "title": "تحاكي الإكسيتونات الضوء في مادة رقيقة الذرة، مما يؤكد التنبؤ الكمي القديم",
-   "summary": "من خلال الجمع بين مهاراتهم في النظرية والتجربة، لاحظ باحثو جامعة ييل لأول مرة نوعًا من الجسيمات المركبة الحاملة للطاقة تتحرك بطريقة غير متوقعة إلى حد كبير. إنه اكتشاف يمكن أن يؤدي إلى تقدم في تقنيات الكم، والطاقة الشمسية، ...",
-   "url": "https://phys.org/news/2026-11-excitons-mimic-atom-thin-material.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-20",
-   "orig": "Excitons mimic light in atom-thin material, confirming decade-old quantum prediction"
-  },
-  {
-   "field": "space",
-   "title": "يتتبع الباحثون أوضاع النبض المتغيرة في نجم δ Scuti KIC 4737720",
-   "summary": "قد تبدو النجوم في سماء الليل هادئة وغير متغيرة، لكن بعضها في الواقع \"يهتز\" باستمرار. مثلما يمكن للآلة الموسيقية أن تصدر عدة نغمات في وقت واحد، يمكن للنجم أن ينبض في عدة أوضاع في وقت واحد. من خلال قياس التغيرات الدقيقة في النجم...",
-   "url": "https://phys.org/news/2026-11-shifting-pulsation-modes-scuti-star.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-20",
-   "orig": "Researchers trace shifting pulsation modes in δ Scuti star KIC 4737720"
-  },
-  {
-   "field": "space",
-   "title": "تكشف الظروف الشبيهة بالزهرة كيف يمكن للمعادن أن تحافظ على آثار المياه القديمة",
-   "summary": "يعد كوكب الزهرة أحد أكثر البيئات قسوة في نظامنا الشمسي، حيث تكون درجات حرارة سطحه مرتفعة بما يكفي لإذابة الرصاص، كما أن الضغط الجوي أكبر بما يقرب من 100 مرة من ضغط الأرض. ومع ذلك، فإن سطحه قد يحتفظ بأدلة تشير إلى وقت كان الكوكب يبدو فيه كثيرًا...",
-   "url": "https://phys.org/news/2026-11-venus-conditions-reveal-minerals-ancient.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-20",
-   "orig": "Venus-like conditions reveal how minerals could preserve traces of ancient water"
-  },
-  {
-   "field": "physics",
-   "url": "https://phys.org/news/2026-11-critical-temperature-superconductors.html",
-   "source": "Phys.org",
-   "date": "2026-11-20",
-   "title": "نموذج جديد يتنبأ بدرجة الحرارة الحرجة للموصلات الفائقة",
-   "summary": "تم اكتشاف ظاهرة التوصيل الفائق — وهي القدرة على توصيل التيار دون أي مقاومة — في مواد تتراوح بين المعادن والأكاسيد. وتفسر نظرية باردين-كوبر-شريفر (BCS) التقليدية ظاهرة التوصيل الفائق في المعادن عند درجات الحرارة المنخفضة تفسيرًا جيدًا، لكنها تواجه صعوبة في تفسير…",
-   "orig": "New model predicts critical temperature of superconductors",
-   "lang": "ar"
   },
   {
    "field": "chemistry",
