@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-17T22:12:25Z",
+ "updated": "2026-12-18T05:31:46Z",
  "items": [
+  {
+   "field": "space",
+   "title": "الذكاء الاصطناعي والميكانيكا السماوية يحولان مشاهدات الكويكبات القصيرة إلى تقديرات أولية للمدار",
+   "summary": "حقق باحثون من مرصد شانغهاي الفلكي (SHAO) التابع للأكاديمية الصينية للعلوم، بالتعاون مع جامعة جينان، تقدما جديدا في تحديد مدار الكويكب القريب من الأرض (NEA). من خلال الجمع بين الذكاء الاصطناعي (AI)…",
+   "url": "https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates"
+  },
+  {
+   "field": "space",
+   "title": "هل يمكن للميكروبات المريخية الجائعة أن تتنفس في الهواء الرقيق للكوكب الأحمر؟",
+   "summary": "اتبع الماء. لقد كان هذا هو شعار بحث وكالة ناسا عن الحياة على المريخ لعقود من الزمن. وقد تحركت المركبات الجوالة عبر قيعان البحيرات الجافة ودلتا الأنهار بحثًا عن علامات الحياة. وحتى الآن، لم يجدوا أي شيء على نحو فعال. ولكن وفقا لفرضية جديدة في…",
+   "url": "https://phys.org/news/2026-12-hungry-martian-microbes-red-planet.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "Could hungry Martian microbes be breathing in the Red Planet's thin air?"
+  },
+  {
+   "field": "space",
+   "title": "يُعتقد أن \"الأقمار الخارجية\" التي تدور حول كواكب خارج النظام الشمسي يمكن أن تكون أماكن للبحث عن حياة غريبة",
+   "summary": "في ديسمبر 2026، ادعى علماء الفلك اكتشاف ثلاثة أقمار خارجية، وهي أقمار تدور حول كوكب خارجي بعيد. تم نشر النتائج في مجلة The Astrophysical Journal Letters. وإذا تم تأكيد هذا الاكتشاف، فإنه سيُظهر أن الأقمار التي تدور حول الكواكب لا تقتصر على كوكبنا…",
+   "url": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life"
+  },
+  {
+   "field": "space",
+   "title": "قادة ناسا، جين كرانز يناقشون التحكم في مهمة قاعدة القمر",
+   "summary": "خلال محادثة بجانب المدفأة، ستشارك ناسا الرؤية لدعم برنامج قاعدة القمر وبرنامج Artemis التابعين للوكالة في الساعة 10:30 صباحًا بتوقيت شرق الولايات المتحدة يوم الاثنين 21 ديسمبر، مباشرةً من مركز جونسون للفضاء التابع للوكالة في هيوستن. بينما تستعد ناسا لإرسال رواد فضاء أرتميس للعيش...",
+   "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-17",
+   "orig": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control"
+  },
+  {
+   "field": "space",
+   "title": "مدونة كيوريوسيتي، المريخ 5097-5103: طبقات متقشرة ورش حصى داكنة",
+   "summary": "بقلم لوسي ليم، عالمة الكواكب في مركز جودارد لرحلات الفضاء التابع لناسا، تاريخ تخطيط الأرض: الجمعة 11 ديسمبر 2026، كان علينا هذا الأسبوع أن نقول وداعًا لأحد شركاء ترحيل البيانات منذ فترة طويلة في كيوريوسيتي، المركبة الفضائية Mars Odyssey. كان للأوديسة طابعها الخاص…",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-17",
+   "orig": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles"
+  },
+  {
+   "field": "space",
+   "title": "ناسا تقوم بتحديث هندسة الاستكشاف لتتماشى مع سياسة الفضاء",
+   "summary": "أصدرت وكالة ناسا وثائق رئيسية يوم الخميس، والتي تعمل على مواءمة بنية الاستكشاف البشري التابعة لناسا مع أولويات سياسة الفضاء الوطنية. تشير الوثائق إلى حاجة الصناعة والشركاء الدوليين والأوساط الأكاديمية إلى الاستثمار في الأبحاث والتكنولوجيا والقدرات...",
+   "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-17",
+   "orig": "NASA Updates Exploration Architecture to Align with Space Policy"
+  },
+  {
+   "field": "physics",
+   "title": "كيف تشغل بكتيريا السباحة المساحات الضيقة",
+   "summary": "توجد البكتيريا في كل مكان في البيئة، حتى أنها تشغل المسام والقنوات التي لا تكاد تكون أوسع من الخلايا نفسها. وعلى الرغم من أن قوى الازدحام والاحتكاك تجعل من الصعب دخول هذه المساحات الضيقة، إلا أن بعض البكتيريا لا تزال تجد طريقها إلى الداخل.",
+   "url": "https://phys.org/news/2026-12-bacteria-occupy-confined-spaces.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-17",
+   "orig": "How swimming bacteria occupy confined spaces"
+  },
+  {
+   "field": "space",
+   "title": "من الممكن أن يظل الثقب الأسود ذو المركز الأملس غير مستقر في الداخل عند أفقه الداخلي",
+   "summary": "هل يمكن أن يكون للثقب الأسود مركز أملس ويظل يتفكك في الداخل؟ في النسبية العامة لأينشتاين، يخفي الثقب الأسود نقطة تفرد حيث يمتد الانحناء إلى ما لا نهاية وتفشل النظرية. العديد من مقترحات الجاذبية الكمومية تستبدل هذه النقطة بنواة ناعمة،…",
+   "url": "https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-17",
+   "orig": "A black hole with a smooth center can still be unstable inside at its inner horizon"
+  },
   {
    "field": "space",
    "title": "سديم كيس الفحم الشمالي",
@@ -10,16 +90,6 @@
    "lang": "ar",
    "date": "2026-12-17",
    "orig": "Northern Coalsack Nebula"
-  },
-  {
-   "field": "space",
-   "title": "ناسا تقوم بتحديث هندسة الاستكشاف لتتماشى مع سياسة الفضاء",
-   "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as…",
-   "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-17",
-   "orig": "NASA Updates Exploration Architecture to Align with Space Policy"
   },
   {
    "field": "physics",
@@ -3410,26 +3480,6 @@
   },
   {
    "field": "space",
-   "title": "يعرض Event Horizon Telescope ديناميكيات وهندسة نفاثات الثقب الأسود بتفاصيل دقيقة",
-   "summary": "إن تلسكوب أفق الحدث (EHT)، وهو عبارة عن تعاون دولي ضخم بين العلماء والمراصد الراديوية، يشبه الهدية التي تستمر في العطاء. في عام 2019، أعطتنا مؤسسة EHT أول صورة لثقب أسود: الثقب الأسود الهائل (SMBH)…",
-   "url": "https://phys.org/news/2026-11-event-horizon-telescope-views-dynamics.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-28",
-   "orig": "Event Horizon Telescope views the dynamics and geometry of a black hole jet in extreme detail"
-  },
-  {
-   "field": "space",
-   "title": "هل ينبغي أن تعمل مراكز البيانات الفضائية على الألواح الشمسية أو المفاعلات النووية أو كليهما؟",
-   "summary": "قمنا في الأيام القليلة الماضية بتغطية سلسلة من الأوراق البحثية للدكتورة سلافا توريشيف من مختبر الدفع النفاث التابع لناسا حول القيود المحيطة باستخدام مراكز البيانات المدارية في الفضاء. أحد الأمور التي ظهرت بشكل متكرر هو الوزن، والألواح الشمسية المستخدمة ...",
-   "url": "https://phys.org/news/2026-11-space-centers-solar-panels-nuclear.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-28",
-   "orig": "Should space data centers run on solar panels, nuclear reactors or both?"
-  },
-  {
-   "field": "space",
    "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
    "source": "NASA",
    "lang": "ar",
@@ -3438,26 +3488,6 @@
    "cover": "assets/img/news/artemis-rs25-engines.jpg",
    "title": "رائد «أرتميس ٣» يقف داخل محرك صاروخ: أربعة محركات RS-25 تستعد للرحلة",
    "summary": "زار أندريه دوغلاس مبنى تجميع المركبات في مركز كينيدي، حيث تُجهَّز المحركات التي ستدفع صاروخ SLS في مهمة تختبر التحام «أوريون» بمركبات الهبوط القمرية."
-  },
-  {
-   "field": "physics",
-   "title": "بحث جديد يحدد حد التعقيد الأساسي لتحسين الدوائر الكمومية",
-   "summary": "يعد تحسين الدوائر الكمومية مجالًا بحثيًا مهمًا، حيث تظل الموارد الحسابية المطلوبة لتنفيذ الخوارزميات الكمومية تمثل تحديًا كبيرًا. على وجه الخصوص، ترتبط العمليات ذات الكيوبت الواحد عمومًا بمعدلات خطأ أعلى من العمليات ذات الكيوبت الواحد...",
-   "url": "https://phys.org/news/2026-11-fundamental-complexity-limit-quantum-circuit.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-27",
-   "orig": "New research establishes fundamental complexity limit for quantum circuit optimization"
-  },
-  {
-   "field": "health",
-   "title": "إن استنشاق كميات أقل من الأكسجين يضاعف عمر الفئران المصابة باضطراب دماغي مميت ثلاث مرات",
-   "summary": "الأكسجين ضروري للحياة، ولكن الكثير منه يمكن أن يصبح سامًا بشكل خطير، خاصة عند الأشخاص الذين يعانون من بعض الاضطرابات العصبية والميتوكوندريا. اكتشف العلماء في معاهد جلادستون أن البروتينات المعيبة يمكن أن تعطل قدرة…",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261125045304.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-27",
-   "orig": "Breathing less oxygen tripled lifespan in mice with a deadly brain disorder"
   },
   {
    "field": "health",
@@ -3740,36 +3770,6 @@
    "cover": "assets/img/news/escapade-parting-earth.jpg",
    "title": "توأما «إسكابيد» يودّعان الأرض بصورة في الطريق إلى المريخ",
    "summary": "بعد مناورتين قرب الأرض استعان فيهما المسباران بجاذبيتها، انطلقا في رحلة تستغرق عشرة أشهر لدراسة كيف تسرق الرياح الشمسية هواء المريخ."
-  },
-  {
-   "field": "physics",
-   "title": "ربما تفتقد نظرية أينشتاين التي عمرها 120 عامًا شيئًا كبيرًا حول الانفجار الكبير",
-   "summary": "يكشف اكتشاف مفاجئ أجراه علماء الفيزياء في معهد ماساتشوستس للتكنولوجيا وجامعة كاليفورنيا في سانتا باربرا أن نظرية أينشتاين الشهيرة لحركة الجسيمات تخطئ شيئًا مهمًا عندما تتحرك الجسيمات بسرعة قريبة من سرعة الضوء. وتظهر حساباتهم الجديدة أن الكواركات الثقيلة تتحرك عبر ...",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261121221119.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-25",
-   "orig": "Einstein’s 120-year-old theory may be missing something big about the Big Bang"
-  },
-  {
-   "field": "physics",
-   "title": "إن القياس الأكثر دقة لتشتت النيوترينو والنواة المرنة المتماسكة حتى الآن يشدد القيود على القوى الجديدة",
-   "summary": "النيوترينوات عبارة عن جسيمات أولية صغيرة ذات كتلة قليلة ولا تحتوي على شحنة كهربائية. في حين أن معظم النيوترينوات تمر عبر المادة دون تفاعل، يمكن للنيوترينو أحيانًا أن ينثر خارج نواة الذرة، وينقل إليها القليل من الطاقة ويتسبب في تحركها.",
-   "url": "https://phys.org/news/2026-11-precise-coherent-elastic-neutrinonucleus-date.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-25",
-   "orig": "Most precise measurement of coherent elastic neutrino–nucleus scattering to date tightens limits on new forces"
-  },
-  {
-   "field": "tech",
-   "title": "مما يتكون الفكر؟ لماذا قد يكون الوعي البشري بعيدًا عن متناول الذكاء الاصطناعي؟",
-   "summary": "تشير نظرية جديدة إلى أن الدماغ قد يقوم بتشفير واسترجاع الذكريات كيميائيًا بدلاً من الاعتماد فقط على الإشارات الكهربائية. يقترح الباحثون أن التفاعلات بين خلايا الدماغ والمناطق الجزيئية المحيطة بها يمكن أن تساعد في تفسير العلاقة الحميمة…",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-25",
-   "orig": "What is a thought made of? Why human consciousness may be beyond AI’s reach"
   },
   {
    "field": "health",
