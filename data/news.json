@@ -1,6 +1,206 @@
 {
- "updated": "2026-12-18T12:55:50Z",
+ "updated": "2026-12-18T22:07:28Z",
  "items": [
+  {
+   "field": "space",
+   "title": "مهمة تدعمها وكالة ناسا لاختبار تقنيات الدفع المبردة",
+   "summary": "سيحمل الإطلاق القادم من نيوزيلندا حمولة مدعومة من وكالة ناسا مصممة لتعزيز تقنيات الدفع اللازمة لاستكشاف الفضاء السحيق. ستختبر الحمولة، المعروفة باسم عرض طيران الأكسجين السائل (LOXSAT)، عدة عمليات تبريد أو...",
+   "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "NASA-Supported Mission to Test Cryogenic Propellant Technologies"
+  },
+  {
+   "field": "space",
+   "title": "ناسا تنقل الاتصالات الكمومية إلى السماء",
+   "summary": "في خطوة هي الأولى من نوعها بالنسبة للباحثين الأمريكيين، أرسل خبراء وكالة ناسا جزيئات فردية من الضوء بين طائرة ومحطة أرضية، مما أدى إلى تقدم الأبحاث التي تهدف إلى المساعدة في خلق مستقبل من الاتصالات الكمومية الآمنة. هذا البحث، الذي أجري مؤخرًا في مركز جلين التابع لناسا...",
+   "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "NASA Takes Quantum Communications to Skies"
+  },
+  {
+   "field": "space",
+   "title": "احتفالات محطة الفضاء",
+   "summary": "رائدا فضاء ناسا جيسيكا واتكينز ولوك ديلاني ورائد فضاء وكالة الفضاء الكندية جوشوا كوتريك ورائد فضاء ناسا أنيل مينون يلتقطان صورة احتفالية على متن وحدة الوحدة بمحطة الفضاء الدولية في 14 ديسمبر 2026. حقوق الصورة: وكالة ناسا",
+   "url": "https://www.nasa.gov/image-article/space-station-festivities/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "Space Station Festivities"
+  },
+  {
+   "field": "space",
+   "title": "ناسا دراجونفلاي تستعد لمسبار تيتان، عنصرًا تلو الآخر",
+   "summary": "تستمر الأدوات العلمية الخاصة بمركبة Dragonfly التابعة لناسا في الوصول إلى مختبر جونز هوبكنز للفيزياء التطبيقية (APL)، حيث يتم تجميع الطائرة العمودية لرحلتها إلى قمر زحل المغطى بالضباب، تيتان. أحدث الأجهزة هي Dragonfly Gamma-ray و...",
+   "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element"
+  },
+  {
+   "field": "space",
+   "title": "يمكن لأحد أقوى المخلوقات على وجه الأرض البقاء على قيد الحياة على المريخ لأكثر من 1000 عام",
+   "summary": "يمكن للمخلوقات المجهرية المعروفة باسم tardigrades البقاء على قيد الحياة على المريخ لأكثر من 1000 عام إذا تمت حمايتها بشكل صحيح من الأشعة فوق البنفسجية أثناء وجودها في حالة سبات. إن مرونتها الرائعة، إلى جانب تعرضها المفاجئ لتربة المريخ، يمكن أن...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "One of earth’s toughest creatures could survive on Mars for over 1,000 years"
+  },
+  {
+   "field": "physics",
+   "title": "يكشف الفيزيائيون عن قاعدة أساسية لتبديل الذاكرة المغناطيسية",
+   "summary": "مع استمرار الذكاء الاصطناعي (AI)، والبيانات الضخمة والحوسبة عالية الأداء في دفع الطلب على تخزين البيانات ذات السعة العالية والسرعة الفائقة والكفاءة في استخدام الطاقة، قال فريق بحث تعاوني من جامعة هونغ كونغ للعلوم والتكنولوجيا (HKUST) و...",
+   "url": "https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "Physicists uncover a fundamental rule for magnetic memory switching"
+  },
+  {
+   "field": "physics",
+   "title": "تجاويف صغيرة تحبس ضوء تيراهيرتز لاستكشاف الاستجابة الكهرومغناطيسية للجرافين",
+   "summary": "اكتشف باحثون في جامعة كورنيل تقنية جديدة لاستكشاف الخواص الكهرومغناطيسية للمادة عن طريق إنشاء هياكل ذات تجاويف صغيرة للغاية ومن ثم فحص تلك التجاويف بالضوء. وأجري البحث في درجات حرارة تقترب من الصفر المطلق،…",
+   "url": "https://phys.org/news/2026-12-tiny-cavities-terahertz-probe-graphene.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "Tiny cavities trap terahertz light to probe graphene's electromagnetic response"
+  },
+  {
+   "field": "physics",
+   "title": "قراءة أنماط الاستقطاب المخفية بالضوء الكمومي",
+   "summary": "إلى جانب السطوع واللون، للضوء استقطاب، وهو الاتجاه الذي يتأرجح فيه مجاله الكهربائي. في ما يسمى بالحزم المتجهة، يتغير هذا الاستقطاب من نقطة إلى أخرى عبر الحزمة ويشكل أنماطًا مثل المتحدث أو الدوامات. مثل هذه الحزم يمكن…",
+   "url": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "Reading hidden polarization patterns with quantum light"
+  },
+  {
+   "field": "physics",
+   "title": "تتعلم الخلايا الاصطناعية إطلاق منتجاتها الخاصة على شكل قطرات دون أن تتمزق",
+   "summary": "تقوم الخلايا الحية بتصنيع وتعبئة وإطلاق الجزيئات بشكل مستمر مثل البروتينات والأحماض النووية. ولتحقيق ذلك، يعتمدون على آلات جزيئية معقدة للغاية تنقل البضائع عبر الأغشية الخلوية. إعادة إنشاء مثل هذه الوظائف في ...",
+   "url": "https://phys.org/news/2026-12-artificial-cells-products-droplets-rupturing.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "Artificial cells learn to release their own products as droplets without rupturing"
+  },
+  {
+   "field": "biology",
+   "title": "يتمتع هذا الضفدع الأسترالي بقوة خارقة مخفية متغيرة الألوان",
+   "summary": "يخفي ضفدع أسترالي مهدد بالانقراض سرًا بصريًا رائعًا: جلد متغير اللون يلمع بين الأزرق والأخضر. قد يفسر هذا الاكتشاف كيف تستخدم الضفادع حيل الضوء المتطورة لتعزيز دفاعاتها ضد الحيوانات المفترسة.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "This australian frog has a hidden color-shifting superpower"
+  },
+  {
+   "field": "health",
+   "title": "يكشف العلماء عن التكلفة الخفية لفقدان الوزن بسرعة كبيرة",
+   "summary": "إن فقدان الوزن بسرعة كبيرة جدًا قد يعني التضحية بما هو أكثر من مجرد الدهون غير المرغوب فيها. اكتشف الباحثون أن البروتين يمثل أكثر من ضعف نسبة فقدان الوزن المبكر لدى الرجال الذين يتبعون نظامًا غذائيًا مقيدًا بشدة بالسعرات الحرارية مقارنة بأشخاص أكثر…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "Scientists reveal the hidden cost of losing weight too quickly"
+  },
+  {
+   "field": "health",
+   "title": "يمكن للذكاء الاصطناعي اكتشاف العلامات المبكرة لمرض الزهايمر في أقل من دقيقة",
+   "summary": "يقوم العلماء بتطوير أداة فحص مدعومة بالذكاء الاصطناعي يمكنها الكشف عن العلامات الخفية للخرف ومرض الزهايمر ببساطة عن طريق تحليل طريقة كلام الناس. يمكن لهذه التقنية اكتشاف التغيرات المعرفية الدقيقة في أقل من دقيقة، وربما قبل سنوات من…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "AI could spot early signs of Alzheimer’s in under a minute"
+  },
+  {
+   "field": "health",
+   "title": "بضعة أيام من تناول الأطعمة الغنية بالدهون يمكن أن تؤدي إلى زيادة الالتهاب لأسابيع",
+   "summary": "يمكن لبضعة أيام فقط من تناول نظام غذائي غني بالدهون أن يؤدي إلى تفاقم الالتهاب بشكل كبير لدى الفئران وترك الجهاز المناعي مستعدًا للمبالغة في رد الفعل بعد أسابيع. يشير هذا الاكتشاف إلى أن الخيارات الغذائية الحديثة قد تؤثر على الالتهاب بشكل مستقل عن وزن الجسم.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075919.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "A few days of high-fat eating could fuel inflammation for weeks"
+  },
+  {
+   "field": "earth",
+   "title": "اكتشف العلماء تهديدًا خفيًا لكركدن البحر المراوغ في القطب الشمالي",
+   "summary": "يمكن أن يؤدي ارتفاع درجة حرارة مياه القطب الشمالي إلى زيادة المنافسة على الغذاء بين الفقمات وكركدن البحر، حيث يخضع النظام البيئي البحري لتغيرات جذرية. قد يكون كركدن البحر معرضًا للخطر بشكل خاص لأن نظامهم الغذائي المتخصص للغاية قد يجعل من الصعب عليهم التكيف.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "Scientists discover a hidden threat to the Arctic’s elusive narwhals"
+  },
+  {
+   "field": "earth",
+   "title": "كيف غيّر أنبوب ما قبل التاريخ الحياة على الأرض إلى الأبد",
+   "summary": "ربما تكون إحدى نقاط التحول الأكثر دراماتيكية في تاريخ الحياة على الأرض قد تغذيها شيء عادي بشكل مدهش: البراز. يقترح العلماء أن تراكم النفايات الحيوانية ساعد في حدوث الانفجار الكامبري منذ حوالي 540 مليون سنة،...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "How prehistoric poop may have changed life on Earth forever"
+  },
+  {
+   "field": "tech",
+   "title": "قد يكشف صوتك عن مدى سرعة شيخوخة عقلك وجسمك",
+   "summary": "طور العلماء \"ساعة كلام\" مدعومة بالذكاء الاصطناعي تكشف عن أدلة مفاجئة حول الشيخوخة البيولوجية، وصحة الدماغ، والخرف. ومن خلال تحليل الكلام لما يقرب من 3000 شخص، وجد الباحثون أن الأفراد الذين ظهرت أصواتهم وأنماط كلامهم...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "Your voice may reveal how fast your brain and body are aging"
+  },
+  {
+   "field": "space",
+   "title": "تساعد الصخور التي عثرت عليها مركبة الهبوط القمرية اليابانية في الكشف عن تطور قشرة عباءة القمر",
+   "summary": "في حين تم جمع ودراسة العديد من صخور القمر، إلا أن معظم الباحثين يتفقون على أن أيا منها لم ينشأ من عباءة القمر. لكن البيانات المستمدة من صخور الوشاح يمكن أن تساعد الباحثين على فهم تطور قشرة الوشاح القمري. الآن، دراستان جديدتان تعتمدان على…",
+   "url": "https://phys.org/news/2026-12-japan-lunar-lander-reveal-moon.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "Rocks found by Japan's lunar lander help to reveal the moon's mantle-crust evolution"
+  },
+  {
+   "field": "space",
+   "title": "انتقل إلى \"Dune 3\": تتساقط ديدان الفضاء لدعم مهام القمر المستقبلية",
+   "summary": "بينما يقوم الملايين برحلات إجازاتهم على القطارات المزدحمة والطرق السريعة المزدحمة، يعود طاقم من الديدان المجهرية إلى وطنهم في عيد الميلاد بعد سبعة أشهر قضوها على متن محطة الفضاء الدولية.",
+   "url": "https://phys.org/news/2026-12-dune-space-worms-splash-future.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "Move over, 'Dune 3': Space worms splash down to support future moon missions"
+  },
+  {
+   "field": "space",
+   "title": "يتعايش التوسع المحيطي مع الدوران المركزي في سحابة كارينا الجزيئية",
+   "summary": "تُظهر سحابة كارينا الجزيئية أنماط حركة متميزة في مناطق مختلفة، مع توسع واسع النطاق في مناطقها المحيطية ودوران منظم في منطقتها الوسطى، وفقًا لدراسة جديدة. وتوفر النتائج أدلة رصدية جديدة على…",
+   "url": "https://phys.org/news/2026-12-peripheral-expansion-coexists-central-rotation.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "Peripheral expansion coexists with central rotation in Carina molecular cloud"
+  },
+  {
+   "field": "space",
+   "title": "تقدم المجرة القديمة أدلة حول كيفية تشكل النجوم الأولى في الكون",
+   "summary": "ربما يكون فريق دولي من علماء الفلك، بما في ذلك باحثون من جامعة كامبريدج، قد قدم النظرة الأولى على بعض النجوم الأقدم في الكون - النجوم \"البكر\" التي لا تحتوي على عناصر أثقل من الهيدروجين والهيليوم. الباحثون…",
+   "url": "https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "Ancient galaxy offers clues to how the universe's first stars formed"
+  },
   {
    "field": "space",
    "title": "الذكاء الاصطناعي والميكانيكا السماوية يحولان مشاهدات الكويكبات القصيرة إلى تقديرات أولية للمدار",
@@ -3162,96 +3362,6 @@
    "orig": "Here’s what you need to know about AI’s potential threat to encryption"
   },
   {
-   "field": "tech",
-   "title": "زيورخ الكبرى: مختبر حدودي للذكاء الاصطناعي المادي",
-   "summary": "أغلقت شركة Enact Intelligence الناشئة ومقرها زيوريخ مؤخرًا جولة تمهيدية بقيمة 30 مليون دولار بدعم من رائد الذكاء الاصطناعي يان ليكون، والرئيس التنفيذي لشركة ميسترال آرثر مينش، والمؤسس المشارك لشركة Hugging Face توماس وولف. رهانهم هو منح الروبوتات حاسة اللمس. يمكن للروبوت التعرف على…",
-   "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-   "source": "MIT Technology Review",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "Greater Zurich: A frontier lab for physical AI"
-  },
-  {
-   "field": "space",
-   "title": "تشير حلقات أورانوس وأقماره الصغيرة إلى احتمال حدوث تصادم مبكر مع أحد أجسام حزام كويبر",
-   "summary": "كوكب أورانوس هو كوكب غريب، حيث تشير النتائج الجديدة إلى أن بعض أقماره وحلقاته لم تتشكل من مادة نموذجية موجودة في النظام الشمسي ولكن من مادة مشابهة لتلك الموجودة في حزام كويبر، وهي منطقة على شكل كعكة من الأجسام الجليدية.",
-   "url": "https://phys.org/news/2026-11-uranus-small-moons-early-collision.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "Uranus's rings and small moons suggest a possible early collision with a Kuiper Belt object"
-  },
-  {
-   "field": "space",
-   "title": "قد توفر معادن الفتحات الحرارية المائية مصدرًا للسيانيد للكيمياء قبل الحيوية",
-   "summary": "في العديد من نظريات أصل الحياة، يعتبر سيانيد الهيدروجين (HCN) جزيئًا مركزيًا. على الرغم من أنه سام لمعظم الكائنات الحية المعقدة اليوم، إلا أنه يمكن أن يكون بمثابة مادة أولية في مسارات التفاعل قبل الحيوي التي تؤدي إلى الأحماض الأمينية والقواعد النووية وغيرها.",
-   "url": "https://phys.org/news/2026-11-hydrothermal-vent-minerals-source-cyanide.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "Hydrothermal vent minerals may offer a source of cyanide for prebiotic chemistry"
-  },
-  {
-   "field": "space",
-   "title": "يمكن للثقوب السوداء القريبة أن تعطل الساعة الكونية للنجم النابض",
-   "summary": "النجوم النابضة هي نجوم نيوترونية تدور بسرعة، وهي بقايا كثيفة من النجوم الضخمة. تكتسح حزم الإشعاع التي تنبعث منها الفضاء، ويتتبع علماء الفلك النبضات المكتشفة عندما تجتاز الحزم الأرض.",
-   "url": "https://phys.org/news/2026-11-nearby-black-holes-disrupt-pulsar.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "Nearby black holes could disrupt a pulsar's cosmic clock"
-  },
-  {
-   "field": "space",
-   "title": "تمكن تلسكوب أينشتاين من اكتشاف اهتزازات المد والجزر للنجوم النيوترونية",
-   "summary": "تحتوي النجوم النيوترونية، وهي البقايا الكثيفة للانفجارات النجمية الضخمة، على مادة مضغوطة للغاية في ظل ظروف لا يمكن إعادة إنتاجها في البيئات المختبرية. وبالتالي فإن دراسة هذه النجوم يمكن أن تؤدي إلى فهم جديد لكيفية تصرف المادة تحت الظروف القصوى.",
-   "url": "https://phys.org/news/2026-11-einstein-telescope-tidal-vibrations-neutron.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "Einstein Telescope could detect the tidal vibrations of neutron stars"
-  },
-  {
-   "field": "space",
-   "title": "30 نوفمبر 2026 – القمر العملاق قبل العنقود النجمي",
-   "summary": "APOD Science APOD APOD: 2026 30 نوفمبر -... فهرس التقديمات لأرشيف APOD اليوم، البحث في التقويم، RSS التعليم حول مناقشة APOD علم الفلك، صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
-   "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "APOD: 2026 November 30 – Supermoon Before Star Cluster"
-  },
-  {
-   "field": "space",
-   "title": "ألبنغلو يستحم جبال الهيمالايا بالذهب",
-   "summary": "أضاءت أشعة الشمس ذات الزاوية المنخفضة أعلى القمم بينما سقطت الوديان المحيطة في الظل.",
-   "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "Alpenglow Bathes Himalayas in Gold"
-  },
-  {
-   "field": "health",
-   "title": "يواجه الأشخاص الذين يقضون الليل خطرًا أعلى بنسبة 70٪ للتقاعد المبكر بسبب سوء الحالة الصحية",
-   "summary": "قد يواجه الأشخاص الذين يقضون الليل خطرًا أكبر بكثير يتمثل في إجبارهم على التقاعد المبكر بسبب سوء الحالة الصحية. وجدت دراسة فنلندية استمرت 12 عامًا أن الأشخاص الذين يفضلون بطبيعة الحال البقاء مستيقظين لوقت متأخر كانوا أكثر عرضة بنسبة 70٪ للحصول على معاش العجز مقارنة بالصباح.",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "Night owls face a 70% higher risk of early retirement due to poor health"
-  },
-  {
-   "field": "health",
-   "title": "يعمل هذا المكمل المضاد للشيخوخة على تحسين وظيفة الأوعية الدموية في 60 دقيقة فقط",
-   "summary": "مكمل غذائي يستهدف آليات متعددة للشيخوخة، أدى إلى تحسين وظيفة الأوعية الدموية، وتقليل تصلب الشرايين، وخفض ضغط الدم في تجربة سريرية مدتها ستة أشهر. ظهرت بعض التحسينات خلال ساعة واحدة فقط من الجرعة الأولى، مما يوفر…",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "This anti-aging supplement improved blood vessel function in just 60 minutes"
-  },
-  {
    "field": "biology",
    "url": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
    "source": "ScienceDaily",
@@ -3367,106 +3477,6 @@
    "orig": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
    "slug": "narwhal-tusk-double-helix",
    "cover": "assets/img/news/narwhal-tusk-double-helix.jpg"
-  },
-  {
-   "field": "physics",
-   "title": "تعمل تجربتان على إطالة عمر الكيوبت دون قياسات متلازمة الخطأ المتكررة",
-   "summary": "قد تتفوق التقنيات الكمومية، وهي الأنظمة التي تعالج أو تخزن أو تجمع البيانات التي تستفيد من التأثيرات الميكانيكية الكمومية، على نظيراتها الكلاسيكية في بعض المهام. ومع ذلك، فإن الحالات الكمومية الدقيقة التي يستخدمونها لتشفير المعلومات ومعالجتها يمكن بسهولة…",
-   "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Two experiments extend qubit lifetime without repeated error syndrome measurements"
-  },
-  {
-   "field": "physics",
-   "title": "يمكن للتجربة المقترحة مع الذرات فائقة البرودة أن تحسم الجدل المستمر منذ عقود حول أوقات وصول الجسيمات الكمومية",
-   "summary": "على الرغم من نجاحها في تفسير ظواهر مثل السلوك الموجي للجسيمات، إلا أن نظرية الكم ليس لديها إجابة مقبولة عالميًا لما يبدو وكأنه سؤال أساسي للغاية: كم من الوقت يستغرق الجسيم للوصول إلى موقع معين أو كاشف معين بعد...",
-   "url": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times"
-  },
-  {
-   "field": "health",
-   "title": "يترك LSD والسيلوسيبين علامات مختلفة بشكل مدهش على الدماغ",
-   "summary": "قد يكون للأدوية المخدرة تأثيرات أكثر وضوحًا على الدماغ مما أدركه العلماء سابقًا. قارن باحثون من جامعة جنوب الدنمارك عقار إل إس دي، والسيلوسيبين، و2C-B باستخدام فحوصات الدماغ في الفئران، واكتشفوا أن كل دواء ينتج…",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "LSD and psilocybin leave surprisingly different marks on the brain"
-  },
-  {
-   "field": "biology",
-   "title": "جمع البشر الأوائل أحجارًا غريبة منذ 500 ألف سنة. وقد يعرف العلماء السبب",
-   "summary": "ربما قام البشر في عصور ما قبل التاريخ بجمع الحجارة الملونة والحفريات والأدوات القديمة كتذكارات شخصية منذ 500000 عام مضت. يقترح العلماء أن هذا السلوك الذي يبدو عاديًا ساعد في تشكيل تطور الذاكرة البشرية والشبكات الاجتماعية...",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Early humans collected strange stones 500,000 years ago. Scientists may know why"
-  },
-  {
-   "field": "space",
-   "title": "قد تستضيف مجرة بعيدة ثقبين أسودين هائلين يندمجان في ثقب واحد",
-   "summary": "اندماج المجرات أمر شائع في الكون المبكر. تم تجميع العديد من المجرات الكبيرة التي نراها الآن من خلال عمليات الاندماج. عندما تندمج مجرتان، يمكن للثقوب السوداء المركزية فائقة الكتلة أن تغوص باتجاه المركز الجديد وينتهي بها الأمر في نظام ثنائي، يدور حول كل مجرة.",
-   "url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "A distant galaxy may host two supermassive black holes merging into one"
-  },
-  {
-   "field": "space",
-   "title": "من الممكن أن تكون الثقوب السوداء الصغيرة قد سخنت الكون المبكر بشكل أكثر هدوءًا مما كان متوقعًا",
-   "summary": "توصل فريق من علماء الفيزياء الفلكية إلى أن مجموعة من الثقوب السوداء الصغيرة يمكن أن تؤدي إلى تسخين الكون المبكر أثناء تبخرها، تاركة أثرًا أكثر خفوتًا لموجات الجاذبية مما توقعته بعض النماذج. الحسابات الجديدة تضعف القيد …",
-   "url": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-29",
-   "orig": "Tiny black holes could have heated the early universe more quietly than expected"
-  },
-  {
-   "field": "physics",
-   "title": "توضح التجربة المعملية كيف تكتسب الإلكترونات الطاقة أثناء إعادة الاتصال المغناطيسي",
-   "summary": "داخل البلازما، يمكن أن تنفصل خطوط المجال المغناطيسي وتتحد مرة أخرى في ترتيب جديد، مما يؤدي إلى إطلاق كميات هائلة من الطاقة المغناطيسية المخزنة في هذه العملية. تسمى هذه الظاهرة بإعادة الاتصال المغناطيسي، ومن المعروف أنها تعمل على تشغيل التوهجات الشمسية الهائلة ولها أيضًا…",
-   "url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-28",
-   "orig": "Lab experiment shows how electrons gain energy during magnetic reconnection"
-  },
-  {
-   "field": "physics",
-   "title": "يعمل اختصار التناظر على تضييق نطاق البحث عن الأنماط المغناطيسية المخفية",
-   "summary": "في بعض المواد المغناطيسية، تصطف سپينات الذرات الفردية في أنماط مرتبة للغاية، ولكنها تشير في اتجاهات تكاد تلغي تمامًا، مما يترك المادة غير ممغنطة. الترتيب الدقيق لهذه السبينات يمكن أن يؤثر بشدة على كيفية دوران الإلكترونات.",
-   "url": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-28",
-   "orig": "Symmetry shortcut narrows the search for hidden magnetic patterns"
-  },
-  {
-   "field": "physics",
-   "title": "لماذا الضغط على صخرة يمكن أن يمزقها",
-   "summary": "عندما يتم ضغط مادة هشة، مثل عينة من السيراميك أو الصخور أو الخرسانة، بين لوحين، فإنها يمكن أن تنقسم طوليًا، حتى لو كانت الصفائح تدفع طرفيها معًا. وحتى الآن، ظل التفسير المادي لهذه الظاهرة غير واضح إلى حد كبير.",
-   "url": "https://phys.org/news/2026-11-why-squeezing-a-rock-can.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-28",
-   "orig": "Why squeezing a rock can pull it apart"
-  },
-  {
-   "field": "health",
-   "title": "تم التغاضي عن مادتين كيميائيتين إلى الأبد ترتبطان بما يصل إلى 2.5 مرة من احتمالات الإصابة بسرطان الكبد",
-   "summary": "ربط العلماء مادتين كيميائيتين أقل شهرة \"إلى الأبد\" بما يصل إلى 2.5 مرة من احتمالات الإصابة بسرطان الكبد. تكشف النتائج عن تفاعل خطير محتمل بين التعرض للمواد الكيميائية والقابلية الوراثية لمرض الكبد الدهني.",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-11-28",
-   "orig": "Two overlooked “forever chemicals” linked to up to 2.5 times the odds of liver cancer"
   },
   {
    "field": "space",
