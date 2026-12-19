@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-19T12:24:31Z",
+ "updated": "2026-12-19T21:26:46Z",
  "items": [
+  {
+   "field": "physics",
+   "title": "الصور الأولى من التلسكوب الروماني تنبئ بمستقبل مشرق",
+   "summary": "تُظهر الصور الأولى من المرصد الرئيسي الجديد التابع لناسا، تلسكوب نانسي جريس الروماني الفضائي، مدى إنتاجية التلسكوب، وفقًا لباحث كورنيل الذي يقود جزءًا من المشروع.",
+   "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-19",
+   "orig": "First images from Roman telescope foretell bright future"
+  },
+  {
+   "field": "physics",
+   "title": "تعمل البصريات الجديدة على تحسين رؤية التلسكوب الأرضي من خلال مواجهة ضبابية الغلاف الجوي",
+   "summary": "إن مراقبة السماء ليلاً من الأرض يشبه النظر إلى جسم ما في قاع حوض السباحة: تصبح صورته غير واضحة بسبب اضطراب الماء. وبنفس الطريقة تفقد صور الأجرام السماوية حدتها عندما ينقطع نورها...",
+   "url": "https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-19",
+   "orig": "New optics sharpen a ground-based telescope's view by countering atmospheric blur"
+  },
+  {
+   "field": "physics",
+   "title": "يقوم حقل ثنائي تسلا بإزاحة طاقات الإكسيتون بمقدار قياسي في طبقة أشباه الموصلات",
+   "summary": "لاحظ فريق من كلية الفيزياء في جامعة وارسو، بالتعاون مع علماء من جامعة فروتسواف للعلوم والتكنولوجيا ومن مراكز الأبحاث في مونستر وبراغ وغرونوبل، تأثيرًا قويًا بشكل ملحوظ للمغناطيس.",
+   "url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-19",
+   "orig": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor"
+  },
   {
    "field": "space",
    "title": "الفلك: 2026، 19 ديسمبر – الرسم البياني الشمسي البانورامي للثقب",
@@ -3092,26 +3122,6 @@
    "orig": "How dark matter could hide in cosmic reionization"
   },
   {
-   "field": "space",
-   "title": "قد تتمكن \"الدببة المائية\" المجففة من البقاء على قيد الحياة لمدة ألف عام على كوكب المريخ",
-   "summary": "يعد مخلوق قصير القامة لا يزيد حجمه عن النقطة الموجودة في نهاية هذه الجملة رائدًا للحياة خارج الأرض، وفقًا لفريق شارك في قيادته علماء في ولاية بنسلفانيا. الحيوانات المجهرية المتثاقلة التي تسمى بطيئات المشية، والتي يدرسها الباحثون…",
-   "url": "https://phys.org/news/2026-12-dehydrated-survive-millennium-mars.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-02",
-   "orig": "Dehydrated 'water bears' may be able to survive a millennium on Mars"
-  },
-  {
-   "field": "space",
-   "title": "2026 2 ديسمبر – حالة أبيل الغريبة 35",
-   "summary": "APOD Science APOD APOD: 2026 2 ديسمبر - ... فهرس التقديمات لأرشيف APOD اليوم، فهرس البحث، التقويم RSS التعليم حول مناقشة APOD علم الفلك صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-02",
-   "orig": "APOD: 2026 December 2 – The Curious Case of Abell 35"
-  },
-  {
    "field": "health",
    "title": "«مكابح» المغنيسيوم داخل الخلية: مركّب تجريبي يُبقي الفئران نحيفة رغم غذاء دسم",
    "summary": "مركّب تجريبي يحدّ من دخول المغنيسيوم إلى الميتوكوندريا، فحمى فئرانًا من زيادة الوزن وتراكم الدهون في الكبد رغم نظام غذائي غني بالدهون والسكر.",
@@ -3350,16 +3360,6 @@
    "orig": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
    "slug": "cygnus-xl-crs25-launch",
    "cover": "assets/img/news/cygnus-xl-crs25-launch.jpg"
-  },
-  {
-   "field": "space",
-   "title": "ما الأمر: نصائح مراقبة السماء لشهر ديسمبر 2026 من وكالة ناسا",
-   "summary": "زيارة مركبة فضائية، وزخة شهب، والقمر العملاق يوروبا كليبر يتأرجح بالقرب من الأرض، ويبلغ زخة شهب الجوزاء ذروتها تحت سماء مظلمة، وينتهي القمر العملاق في نهاية العام. يسلط الضوء على مراقبة السماء - نسخة طبق الأصل - مركبة فضائية متجهة إلى كوكب المشتري تتأرجح بالقرب من الأرض، ...",
-   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-01",
-   "orig": "What’s Up: December 2026 Skywatching Tips from NASA"
   },
   {
    "field": "biology",
