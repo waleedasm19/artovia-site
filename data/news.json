@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-18T22:07:28Z",
+ "updated": "2026-12-19T05:23:10Z",
  "items": [
+  {
+   "field": "space",
+   "title": "بيانات أداء جهاز اختبار جناح الإمالة 1 (TWTR1).",
+   "summary": "اختبار جهاز اختبار الجناح المائل 1 (TWTR1) بيانات الأداء يمثل تطوير أسطول من الطائرات الجديدة التي تستهدف سوق التنقل الجوي المتقدم تحديًا من العديد من وجهات النظر. أحد هذه التحديات هو أن أدوات التصميم الحالية لم يتم التحقق من صحتها بشكل كامل ...",
+   "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-19",
+   "orig": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data"
+  },
+  {
+   "field": "earth",
+   "title": "كيف ساعدت القوى القوية القريبة من اليابان في انتزاع ولاية باجا كاليفورنيا من المكسيك",
+   "summary": "ربما تكون القوى التكتونية القوية القريبة من اليابان قد ساعدت في تمزيق ولاية باجا كاليفورنيا بعيدًا عن البر الرئيسي للمكسيك منذ ما يقرب من 12 مليون سنة. تكشف عمليات المحاكاة الحاسوبية المتقدمة أن منطقتي الاندساس المتفاعلتين ولدتا ضغطًا إضافيًا عبر المحيط الهادئ الشاسع...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-19",
+   "orig": "How powerful forces near Japan helped rip Baja California away from Mexico"
+  },
+  {
+   "field": "space",
+   "title": "تدور معظم الكويكبات الصغيرة القريبة من الأرض بسرعة كبيرة",
+   "summary": "تقليديا، يعتقد الناس أن الكويكبات عبارة عن قطع صخرية رواقية تتحرك ببطء عبر الفضاء. غالبًا ما يتم تصويرها بهذه الطريقة في مقاطع الفيديو، وبالنسبة للأمثلة الأكبر في النظام الشمسي، فهذه الصورة صحيحة إلى حد كبير. لكن على نطاقات أصغر، تتغير القواعد...",
+   "url": "https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-19",
+   "orig": "Most small near-Earth asteroids are spinning wildly fast"
+  },
+  {
+   "field": "space",
+   "title": "ابتكارات المرحلة المبكرة لتكنولوجيا الفضاء إطلاق شراكات تكنولوجيا Smallsat",
+   "summary": "أصدر المقر الرئيسي للإدارة الوطنية للملاحة الجوية والفضاء (ناسا) التماسًا لابتكارات المرحلة المبكرة - شراكات تكنولوجيا SmallSat (ESI26-STP)، كملحق لمظلة مديرية مهام البحث والتكنولوجيا (RTMD) التابعة لناسا...",
+   "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released"
+  },
+  {
+   "field": "physics",
+   "title": "ما هي هندسة التقلبات؟ كيف يمكن للضوء في الظلام أن يعيد تشكيل المواد",
+   "summary": "هناك طريقة جديدة سريعة التطور للتعامل مع المواد الكمومية، طريقة لا تعتمد على الضغط أو الحرارة أو الليزر أو المغناطيس أو غيرها من القوى الدافعة الخارجية. يطلق عليها هندسة التقلبات، وهو نهج متعدد التخصصات يعتمد بدلاً من ذلك على ...",
+   "url": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "What is fluctuation engineering? How light in the dark can reshape materials"
+  },
+  {
+   "field": "physics",
+   "title": "يقدر تأثير كير في المياه السطحية بقوة عدة مرات كما هو الحال في المياه السائبة",
+   "summary": "الماء عبارة عن سائل متناحي الخواص ومركزي التماثل، مما يعني أن بنيته العيانية تظل دون تغيير في ظل الانعكاس المكاني حول نقطة مركزية. ويؤثر هذا التناظر الانعكاسي أيضًا على خواصها الكهروضوئية، والتي تشير إلى التغيرات في خصائص المادة…",
+   "url": "https://phys.org/news/2026-12-kerr-effect-interfacial-strong-bulk.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "Kerr effect in interfacial water estimated to be several times as strong as in bulk water"
+  },
+  {
+   "field": "space",
+   "title": "من الشفق القطبي إلى الجليد: طريق محتمل نحو البدايات الكيميائية للحياة",
+   "summary": "كيف أصبح الكوكب الذي لا حياة فيه مكانًا يمكن للجزيئات المعقدة أن تنتظم فيه في نهاية المطاف في أنظمة حية؟ لقد قام العلماء منذ فترة طويلة بالتحقيق في المكونات الكيميائية ومصادر الطاقة التي ربما ساهمت في أصل الحياة. البرق،…",
+   "url": "https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-18",
+   "orig": "From auroras to ice: A possible pathway toward life's chemical beginnings"
+  },
   {
    "field": "space",
    "title": "مهمة تدعمها وكالة ناسا لاختبار تقنيات الدفع المبردة",
@@ -3290,76 +3360,6 @@
    "lang": "ar",
    "date": "2026-12-01",
    "orig": "Hubble Spots Sea of Stars"
-  },
-  {
-   "field": "physics",
-   "title": "هل يمكن أن تنقلب الجاذبية يومًا ما؟ تشير دراسة جديدة إلى أن ذلك قد يكون ممكنًا، في عالم الكم",
-   "summary": "في الأساس، الجاذبية تجذب. ولكن ماذا لو كان يمكن صد؟ تشير ورقة بحثية جديدة نُشرت في الأول من ديسمبر في مجلة Physical Review A إلى أن هذا قد يكون ممكنًا. وتعتمد الفكرة على ظاهرة التراكب الكمي، حيث يمكن للجسيم أن يتواجد في مزيج من اثنين…",
-   "url": "https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-01",
-   "orig": "Could gravity ever be flipped? New study suggests it could be possible—in the quantum realm"
-  },
-  {
-   "field": "space",
-   "title": "2026، 1 ديسمبر – الكويكبات ديديموس وديمورفوس بعد الاصطدام",
-   "summary": "APOD Science APOD APOD: 2026 1 ديسمبر -... فهرس التقديمات لأرشيف APOD اليوم، فهرس البحث، التقويم RSS التعليم حول مناقشة APOD علم الفلك، صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-01",
-   "orig": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact"
-  },
-  {
-   "field": "space",
-   "title": "هابل يدرس مجرة شبيهة بدرب التبانة",
-   "summary": "تحتل مجرة رائعة ذات شريط مجري مميز يسمى NGC 4394 مركز الصدارة في صورة تلسكوب هابل الفضائي التابعة لناسا ووكالة الفضاء الأوروبية والتي تم إصدارها في 24 نوفمبر 2026. بفضل أذرعها الحلزونية الرشيقة وشريطها المركزي من النجوم، تشبه NGC 4394 إلى حد كبير ما يعتقده علماء الفلك...",
-   "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "Hubble Studies Galaxy Similar to Milky Way"
-  },
-  {
-   "field": "physics",
-   "title": "قد تظل متفردة الثقب الأسود بعيدة عن متناول بعض المسابر الكمومية إلى الأبد",
-   "summary": "في مركز الثقب الأسود توجد نقطة ذات كثافة لا متناهية، تسمى المتفردة، والتي تحتوي على كل الكتلة التي \"استهلكها\" الثقب الأسود. إلا أن الفيزيائيين لا يعرفون حتى الآن ما إذا كانت تلك النقطة هي جسم مادي حقيقي أم أن كوكبنا الحالي…",
-   "url": "https://phys.org/news/2026-11-black-hole-singularity-quantum-probes.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "A black hole's singularity may lie forever out of reach for certain quantum probes"
-  },
-  {
-   "field": "physics",
-   "title": "يُظهر \"صمام تسلا الإلكتروني\" كيف يمكن للإلكترونات أن تتدفق مثل السائل",
-   "summary": "مستوحاة من صمام السوائل الرائد الذي صممه نيكولا تيسلا منذ أكثر من قرن من الزمان، وجد الفيزيائيون في روسيا أدلة دامغة على أن الإلكترونات يمكن أن تتدفق بشكل جماعي، تماما مثل السائل اللزج.",
-   "url": "https://phys.org/news/2026-11-electron-tesla-valve-electrons-fluid.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "'Electron Tesla valve' shows how electrons can flow like a fluid"
-  },
-  {
-   "field": "physics",
-   "title": "لماذا يكون الجليد زلقًا جدًا؟ مجرد ملليمتر واحد من الانزلاق يمكن أن يجعله أكثر انزلاقًا",
-   "summary": "يعد المشي على الجليد أمرًا صعبًا للغاية، حيث تميل أقدامنا إلى الانزلاق مما يزيد من خطر وقوع الحوادث. لقد حاول العديد من العلماء فهم سبب كون الجليد زلقًا جدًا، وغالبًا ما يقترحون تفسيرات مختلفة مبنية على النظرية.",
-   "url": "https://phys.org/news/2026-11-ice-slippery-millimeter-slicker.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "Why ice is so slippery—just a millimeter of sliding can make it slicker"
-  },
-  {
-   "field": "tech",
-   "title": "إليك ما تحتاج إلى معرفته حول التهديد المحتمل الذي يشكله الذكاء الاصطناعي للتشفير",
-   "summary": "تشرح MIT Technology Review ما يلي: اسمح لكتابنا بتفكيك عالم العلوم والتكنولوجيا المعقد والفوضوي لمساعدتك على فهم ما سيأتي بعد ذلك. يمكنك قراءة المزيد من السلسلة هنا. يشاع أن أحد المختبرات الحدودية يجلس على قاعة رياضية ...",
-   "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-   "source": "MIT Technology Review",
-   "lang": "ar",
-   "date": "2026-11-30",
-   "orig": "Here’s what you need to know about AI’s potential threat to encryption"
   },
   {
    "field": "biology",
