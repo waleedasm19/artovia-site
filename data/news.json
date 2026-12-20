@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-19T21:26:46Z",
+ "updated": "2026-12-20T05:13:07Z",
  "items": [
+  {
+   "field": "physics",
+   "title": "يطور الباحثون طرقًا جديدة لفهم الارتباط بالبروتينات المعقدة",
+   "summary": "الأميلويدات، وهي سلاسل طويلة من البروتينات غير المطوية المرتبطة بأمراض مثل مرض الزهايمر، تتجمع معًا لتشكل لويحات. يمكن لهذه اللويحات أن تربط السكريات والمعادن والبروتينات الموجودة بشكل طبيعي في الجسم، مما يؤدي إلى تكوين كورونا الأميلويد. جامعة رايس أنجيل مارتي ...",
+   "url": "https://phys.org/news/2026-12-ways-complex-proteins.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-20",
+   "orig": "Researchers develop new ways to understand binding in complex proteins"
+  },
+  {
+   "field": "physics",
+   "title": "يقدم التجميع الذاتي للبروتين أدلة حول كيفية بناء الخلايا العصبية لمشابكها العصبية",
+   "summary": "تعتمد كل فكرة وذاكرة وحركة على مليارات الخلايا العصبية التي تتبادل الإشارات مع بعضها البعض. لكي يحدث هذا الاتصال بشكل موثوق، يجب على الخلايا العصبية بناء وصلات متخصصة تسمى المشابك العصبية، حيث تنتقل الرسائل الكيميائية من خلية إلى أخرى.",
+   "url": "https://phys.org/news/2026-12-protein-clues-neurons-synapses.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-19",
+   "orig": "Protein self-assembly offers clues to how neurons build their synapses"
+  },
+  {
+   "field": "space",
+   "title": "اكتشافات موجات الجاذبية تكشف أسرار الثقب الأسود",
+   "summary": "يشكل علماء الفيزياء الفلكية في جامعة برمنغهام جزءًا من تعاون دولي أكد وجود 100 إشارة جديدة لموجات الجاذبية، مما يكشف عن أدلة جديدة حول كيفية تشكل الثقوب السوداء ونموها وتصادمها.",
+   "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-19",
+   "orig": "Gravitational wave discoveries reveal black hole mysteries"
+  },
   {
    "field": "physics",
    "title": "الصور الأولى من التلسكوب الروماني تنبئ بمستقبل مشرق",
@@ -3090,36 +3120,6 @@
    "lang": "ar",
    "date": "2026-12-02",
    "orig": "Yale scientists develop brain-computer interface that lets you play video games with your mind"
-  },
-  {
-   "field": "space",
-   "title": "النهج فوق أفريقيا",
-   "summary": "في هذه الصورة الملتقطة في 26 نوفمبر 2026، تقترب مركبة الشحن الفضائية Progress 97، التي تحمل حوالي ثلاثة أطنان من الطعام والوقود والإمدادات، من محطة الفضاء الدولية فوق الكثبان الرملية والهضاب الصخرية والتلال الصخرية المعزولة في وادي الساورة بالجزائر. ال…",
-   "url": "https://www.nasa.gov/image-article/approach-above-africa/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-02",
-   "orig": "Approach Above Africa"
-  },
-  {
-   "field": "tech",
-   "title": "كيف يمكن أن تعمل مصادر الطاقة المتجددة معًا للحصول على طاقة أرخص",
-   "summary": "الشراكة يمكن أن تكون شيئاً جميلاً، خاصة عندما تكون نقاط القوة لدى كل عضو مكملة لنقاط القوة لدى الطرف الآخر. أفكر في زبدة الفول السوداني والجيلي، وثيلما ولويز، وبالطبع طاقة الرياح والطاقة الشمسية. ومن المعروف أن الشمس لا تشرق دائماً والرياح لا تشرق...",
-   "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
-   "source": "MIT Technology Review",
-   "lang": "ar",
-   "date": "2026-12-02",
-   "orig": "How renewables can work together for cheaper power"
-  },
-  {
-   "field": "space",
-   "title": "كيف يمكن للمادة المظلمة أن تختبئ في إعادة التأين الكوني",
-   "summary": "أنشأت دراسة جديدة أجراها مرصد شنغهاي الفلكي التابع للأكاديمية الصينية للعلوم إطارًا نظريًا يربط خصائص المادة المظلمة بتكوين المجرات المبكر وملاحظات إعادة التأين الكوني. ال…",
-   "url": "https://phys.org/news/2026-12-dark-cosmic-reionization.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-02",
-   "orig": "How dark matter could hide in cosmic reionization"
   },
   {
    "field": "health",
