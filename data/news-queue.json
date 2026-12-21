@@ -1,87 +1,6 @@
 [
  {
   "field": "space",
-  "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-  "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-  "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-12-14"
- },
- {
-  "field": "space",
-  "title": "Record Heat in California’s Coastal Waters",
-  "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-  "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-12-14"
- },
- {
-  "field": "space",
-  "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
-  "summary": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-14"
- },
- {
-  "field": "space",
-  "title": "NASA’s Roman Telescope captures billions of years of cosmic history in a single snapshot",
-  "summary": "A stunning new image from NASA’s Roman Space Telescope reveals thousands of galaxies spanning billions of light-years, including cosmic collisions, ancient galaxies, and remarkable distortions of light caused by gravity. The single snapshot showcases Roman’s…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261212012817.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-14"
- },
- {
-  "field": "physics",
-  "title": "Diamonds aren’t forever at eight times the speed of sound",
-  "summary": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-14"
- },
- {
-  "field": "physics",
-  "title": "Tiny wires that outperform copper could revolutionize computer chips",
-  "summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-14"
- },
- {
-  "field": "physics",
-  "title": "How milliseconds become decades: New model explains epigenetic aging",
-  "summary": "Aging is a complex process that happens on very different timescales. Chemical changes in DNA, known as DNA methylation, play an important role. This methylation alters DNA through enzyme binding on a millisecond timescale.",
-  "url": "https://phys.org/news/2026-12-milliseconds-decades-epigenetic-aging.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-12-14"
- },
- {
-  "field": "biology",
-  "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
-  "summary": "Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredictable climate. The discovery overturns a traditional assumption that early humans only diversified…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-14"
- },
- {
-  "field": "tech",
-  "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-  "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those…",
-  "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-  "source": "MIT Technology Review",
-  "lang": "en",
-  "date": "2026-12-14"
- },
- {
-  "field": "space",
   "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
   "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
   "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
@@ -313,5 +232,14 @@
   "source": "NASA",
   "lang": "en",
   "date": "2026-12-20"
+ },
+ {
+  "field": "physics",
+  "title": "A Dutch train platform reveals the physics of waiting",
+  "summary": "At Eindhoven Central Station in the Netherlands, between two buildings, one of which houses a café and a waiting room, there is a bench on platform 2, between tracks 3 and 4. Every day, hundreds of people come and go around it: some sit down, others give up…",
+  "url": "https://phys.org/news/2026-12-dutch-platform-reveals-physics.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-21"
  }
 ]
