@@ -1,68 +1,5 @@
 [
  {
-  "field": "biology",
-  "title": "Your pet may not be the stress reliever you think it is",
-  "summary": "Cats and dogs appear to offer similar emotional benefits, but scientists have uncovered a surprising difference in how interactions with them may affect stressed owners. The findings challenge the popular belief that pets improve emotional well-being by…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-17"
- },
- {
-  "field": "health",
-  "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
-  "summary": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough offers new hope for treating a condition that was once…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-17"
- },
- {
-  "field": "tech",
-  "title": "These 10 charts show what changed in AI in 2026",
-  "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a…",
-  "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-  "source": "MIT Technology Review",
-  "lang": "en",
-  "date": "2026-12-17"
- },
- {
-  "field": "space",
-  "title": "Heaviest known 'sleeping' black hole may be a relic of the young Milky Way",
-  "summary": "Most stellar-mass black holes detected in the Milky Way so far are pulling material from their companion stars in binary systems. They are primarily spotted because of their X-ray emission. But there are also inactive, nonaccreting or \"dormant\" black holes.…",
-  "url": "https://phys.org/news/2026-12-heaviest-black-hole-relic-young.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-12-17"
- },
- {
-  "field": "physics",
-  "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
-  "summary": "For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity—also known as Einstein's theory of gravity—and quantum mechanics. But because these theories…",
-  "url": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-12-17"
- },
- {
-  "field": "physics",
-  "title": "Extreme cold advance paves the way for interconnected quantum computers",
-  "summary": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reach that point, quantum systems must become significantly larger than they are…",
-  "url": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-12-17"
- },
- {
-  "field": "space",
-  "title": "The Star of Bethlehem may not have been a real star",
-  "summary": "The description of the Star of Bethlehem in the Gospel of Matthew may not be consistent with the movements of a natural celestial object, according to a study published in npj Heritage Science. The findings, based on astronomical modeling and analysis of…",
-  "url": "https://phys.org/news/2026-12-star-bethlehem-real.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-12-17"
- },
- {
   "field": "space",
   "title": "LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave signals",
   "summary": "The LIGO–Virgo–KAGRA Collaboration has released results from its most recent observing run, bringing the network's total number of gravitational-wave detections to 490. The results, which are reported in a catalog used by scientists, include 100 new…",
@@ -718,5 +655,68 @@
   "source": "Phys.org",
   "lang": "en",
   "date": "2026-12-22"
+ },
+ {
+  "field": "space",
+  "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+  "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-17"
+ },
+ {
+  "field": "physics",
+  "title": "Modular self-assembly of giant braided molecular architectures from torus links",
+  "summary": "The structural intricacy of braided handicrafts on the macroscale has inspired scientists to design topologically entangled supramolecular architectures at the molecular level. These three-dimensional braided molecular structures may offer hollow cavities and…",
+  "url": "https://phys.org/news/2026-12-modular-giant-braided-molecular-architectures.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-23"
+ },
+ {
+  "field": "chemistry",
+  "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+  "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-17"
+ },
+ {
+  "field": "earth",
+  "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+  "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-17"
+ },
+ {
+  "field": "tech",
+  "title": "This astrophysicist’s techniques could reveal the very first stars",
+  "summary": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t…",
+  "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "date": "2026-12-23"
+ },
+ {
+  "field": "biology",
+  "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+  "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes…",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+  "source": "ScienceDaily",
+  "lang": "en",
+  "date": "2026-12-17"
+ },
+ {
+  "field": "space",
+  "title": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
+  "summary": "The James Webb Space Telescope (JWST) has been discovering many bright galaxies that appear to be forming stars vigorously just a few hundred million years after the Big Bang. On the other hand, it has found that some early galaxies have stopped forming stars.",
+  "url": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-23"
  }
 ]
