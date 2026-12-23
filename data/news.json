@@ -1,6 +1,186 @@
 {
- "updated": "2026-12-23T13:57:55Z",
+ "updated": "2026-12-23T23:08:30Z",
  "items": [
+  {
+   "field": "space",
+   "title": "طائرات MoonFall القمرية بدون طيار التابعة لناسا تتشكل في مختبر الدفع النفاث",
+   "summary": "مستوحاة من الرحلات الجوية الرائدة التي قامت بها مروحية Ingenuity Mars التابعة لناسا عبر سماء الكوكب الأحمر، تتقدم مهمة إرسال مجموعة من الطائرات بدون طيار إلى منطقة القطب الجنوبي للقمر في مختبر الدفع النفاث التابع للوكالة في الجنوب...",
+   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "NASA’s MoonFall Lunar Drones Taking Shape at JPL"
+  },
+  {
+   "field": "space",
+   "title": "أصبحت المركبة الفضائية Curiosity Mars Rover التابعة لناسا هي أطول مهمة سطحية تشغيلية",
+   "summary": "في يوم الأربعاء، حطمت المركبة الفضائية كيوريوسيتي التابعة لناسا الرقم القياسي لأطول مهمة تشغيلية على سطح المريخ، والتقطت صورة شخصية تحسبًا لهذا الإنجاز. منذ هبوطها في Gale Crater في عام 2012، عملت المركبة لمدة 5112 يومًا مريخيًا، أو يومًا مريخيًا.",
+   "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission"
+  },
+  {
+   "field": "space",
+   "title": "عيد الميلاد في مدار أرضي منخفض",
+   "summary": "نشر رائد الفضاء ناسا أنيل مينون هذه الصورة على X في 17 ديسمبر 2026، مع تسمية توضيحية تقول \"لقد بدأ يبدو مثل عيد الميلاد إلى حد كبير في مدار أرضي منخفض ...\". احتفل طاقم محطة الفضاء الدولية بعيد الشكر، وعيد الميلاد، والحانوكا، والعام الجديد، وأعياد الميلاد، ...",
+   "url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "Christmas in Low Earth Orbit"
+  },
+  {
+   "field": "physics",
+   "title": "يستخدم الفيزيائيون الضوء \"لرؤية\" الذرة، دون إلقاء الضوء عليها فعليًا",
+   "summary": "تخيل أن تسليط مصباح يدوي على غرفة حالكة السواد يسمح لك \"برؤية\" جسم ما كان لا يزال في الظلام، خارج شعاع الضوء تمامًا. وهذا ما تمكن فيزيائيو معهد ماساتشوستس للتكنولوجيا من القيام به على المستوى الكمي.",
+   "url": "https://phys.org/news/2026-12-physicists-atom-illuminating.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "Physicists use light to 'see' an atom, without actually illuminating it"
+  },
+  {
+   "field": "physics",
+   "title": "يستضيف الجرافين المكدس حالات مغناطيسية وفائقة التوصيل غير عادية على أسطحه",
+   "summary": "يتم استخدام الجرافين، وهو مادة مكونة من طبقة واحدة من ذرات الكربون مرتبة في شبكة سداسية على شكل قرص العسل، في تطبيقات مختلفة بسبب خصائصه المفيدة العديدة. عندما يتم تكديس عدة طبقات من الجرافين فوق بعضها البعض، فإن الطريق...",
+   "url": "https://phys.org/news/2026-12-stacked-graphene-hosts-unusual-magnetic.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces"
+  },
+  {
+   "field": "physics",
+   "title": "يساعد ضبط سمك طبقة القصدير على تحويل دوران الإلكترون إلى إشارات كهربائية",
+   "summary": "يمكن لأجهزة الكمبيوتر من الجيل التالي استخدام الخصائص المغناطيسية للإلكترونات لتخزين ومعالجة المعلومات بطاقة أقل. يعمل هذا النهج، المعروف باسم الإلكترونيات السبينية، على تعزيز دوران الإلكترون، وهي الخاصية الفيزيائية التي تجعل الإلكترونات تتصرف مثل المغناطيسات الصغيرة. إلى…",
+   "url": "https://phys.org/news/2026-12-tuning-tin-thickness-electron-electrical.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "Tuning tin film thickness helps convert electron spin into electrical signals"
+  },
+  {
+   "field": "physics",
+   "title": "تربط الواجهة الكمومية أكثر من 100 ذرة بألياف ضوئية واحدة مع الحفاظ على إمكانية الوصول إلى كل منها",
+   "summary": "يتطلب توصيل الأجهزة الكمومية بشبكات أكبر واجهات تربط الذرات التي يمكن التحكم فيها بشكل فردي بالفوتونات الموجودة في الألياف الضوئية. في دراسة حديثة، طور باحثون من اليابان واجهة كمومية تقترن بأكثر من 100 نقطة يمكن معالجتها بشكل فردي…",
+   "url": "https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible"
+  },
+  {
+   "field": "health",
+   "title": "هل نبدأ الستاتينات بعد فوات الأوان؟ تقدم دراسة أجريت على ما يقرب من 20 ألف شاب أدلة",
+   "summary": "دراسة أجريت على ما يقرب من 20.000 من البالغين المعرضين للخطر تحت سن 40 عامًا، ربطت استخدام الستاتين بانتظام بانخفاض خطر الإصابة بأمراض القلب والأوعية الدموية الكبرى على مدى خمس سنوات. وتشير النتائج إلى أن بدء العلاج لخفض الكولسترول في وقت مبكر من الحياة يمكن أن يوفر فوائد صحية للقلب.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues"
+  },
+  {
+   "field": "health",
+   "title": "هذه الترقية البسيطة لنظام البحر الأبيض المتوسط الغذائي تقلل من خطر الإصابة بالسكري بنسبة 31٪",
+   "summary": "أدى اتباع نظام غذائي متوسطي معزز مع ممارسة التمارين الرياضية المعتدلة والدعم المهني إلى تقليل خطر الإصابة بمرض السكري من النوع الثاني بنسبة 31٪ في تجربة سريرية كبرى مدتها ست سنوات. وتسلط النتائج الضوء على كيف يمكن لتغييرات نمط الحياة المتواضعة نسبيا أن تساعد في مكافحة تزايد...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%"
+  },
+  {
+   "field": "tech",
+   "title": "المشكلة مع وقود الطائرات القائم على المحاصيل",
+   "summary": "وتضاعفت أسعار وقود الطائرات بشكل أساسي خلال العام الماضي. ألن يكون رائعًا لو تمكنا من إنتاج المزيد من الوقود لتشغيل طائراتنا؟ هذا هو الوعد الذي توفره بعض أنواع وقود الطيران المستدام، أو SAFs، والتي يمكن تصنيعها من محاصيل مثل الذرة وفول الصويا. لكن…",
+   "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "The problem with crop-based jet fuel"
+  },
+  {
+   "field": "tech",
+   "title": "اطلع على البيانات وراء تحقيقنا في الوفيات على الحدود",
+   "summary": "إن تحقيقنا في سبب وفاة الناس حيث تراقب بعض تقنيات المراقبة الأكثر تقدمًا في البلاد الحدود بين الولايات المتحدة والمكسيك يعني أننا تعاملنا مع الكثير من البيانات. والآن، تعمل MIT Technology Review على إتاحة هذه البيانات للآخرين لتحليلها و...",
+   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "See the data behind our investigation of deaths at the border"
+  },
+  {
+   "field": "tech",
+   "title": "يمكن أن يكشف فيديو المراقبة الفيدرالية حقيقة الوفيات على الحدود. لكن المحققين المحليين لا يرون ذلك.",
+   "summary": "بعد وفاة ابنه، تلقى أرماندو راميريز مكالمة هاتفية من مكتب الفحص الطبي في مقاطعة سان دييغو. قام المحقق عبر الهاتف بإرشاد راميريز لنتائج تشريح الجثة. عرف راميريز أن ابنه إدسون عبر الحدود بين الولايات المتحدة والمكسيك سيرًا على الأقدام في...",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it."
+  },
+  {
+   "field": "space",
+   "title": "تتشكل طائرات MoonFall بدون طيار قبل مهمة عام 2028 لاستكشاف القطب الجنوبي للقمر",
+   "summary": "مستوحاة من الرحلات الجوية الرائدة التي تم إجراؤها عبر سماء الكوكب الأحمر بواسطة مروحية Ingenuity Mars التابعة لناسا، تتقدم مهمة إرسال مجموعة من الطائرات بدون طيار إلى منطقة القطب الجنوبي للقمر في مختبر الدفع النفاث التابع للوكالة في الجنوب.",
+   "url": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole"
+  },
+  {
+   "field": "space",
+   "title": "سجلت المركبة الفضائية Curiosity Mars التابعة لناسا الرقم القياسي لأطول مهمة سطحية",
+   "summary": "في يوم الأربعاء، حطمت المركبة الفضائية كيوريوسيتي التابعة لناسا الرقم القياسي لأطول مهمة تشغيلية على سطح المريخ، والتقطت صورة شخصية تحسبًا لهذا الإنجاز. منذ هبوطها في Gale Crater في عام 2012، عملت المركبة لمدة 5112 يومًا مريخيًا، أو يومًا مريخيًا.",
+   "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "NASA's Curiosity Mars rover sets record for longest-operating surface mission"
+  },
+  {
+   "field": "space",
+   "title": "كيفية مشاهدة القمر العملاق الأخير لهذا العام",
+   "summary": "وسيظهر القمر العملاق الأخير لهذا العام مساء الأربعاء.",
+   "url": "https://phys.org/news/2026-12-supermoon-year.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "How to watch the last supermoon of the year"
+  },
+  {
+   "field": "space",
+   "title": "يحقق الكوروناغراف الروماني التابع لناسا هدفًا رئيسيًا، وهو قمع الوهج النجمي بأكثر من 10 ملايين مرة",
+   "summary": "لقد اجتازت أداة Coronagraph الموجودة على تلسكوب Nancy Grace Roman الفضائي التابع لناسا معلمًا رئيسيًا. الأداة التي تحجب الضوء القادم من النجوم البعيدة لتكشف عن الكواكب الخافتة من حولها، تحجب الضوء الصادر عن النجم بعامل يزيد عن 10...",
+   "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-23",
+   "orig": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold"
+  },
+  {
+   "field": "physics",
+   "title": "يمكن لنجم يندفع حول ثقب أسود أن يكشف أين تنهار نظرية أينشتاين",
+   "summary": "يمكن لنجم مكتشف حديثًا يدور حول الثقب الأسود الهائل في مجرة درب التبانة أن يدفع نظرية الجاذبية لأينشتاين إلى أقصى حدودها. قد يساعد مداره الشديد العلماء على اكتشاف العيوب الدقيقة في فهمنا للجاذبية ويجعلهم أقرب إلى حلها.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-22",
+   "orig": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down"
+  },
+  {
+   "field": "biology",
+   "title": "ينتشر سرطان معدي غريب من الأسماك إلى الأسماك",
+   "summary": "اكتشف العلماء سرطانًا غير عادي بشكل ملحوظ ينتشر مباشرة بين أسماك السلور، حيث تتصرف الخلايا السرطانية الحية مثل الطفيليات المعدية. ربما يكون المرض موجودًا منذ قرون، ويشير إلى أن السرطانات المعدية يمكن أن تكون أكثر انتشارًا…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-22",
+   "orig": "A bizarre contagious cancer is spreading from fish to fish"
+  },
   {
    "field": "space",
    "title": "2026 22 ديسمبر – النجوم يرقصون ويغنون مع جايا",
@@ -2462,46 +2642,6 @@
    "orig": "Astronomers are running out of time to study a bizarre giant planet"
   },
   {
-   "field": "physics",
-   "title": "عيوب صغيرة في معدن غريب تفتح لغزًا كميًا عمره قرن من الزمان",
-   "summary": "تمكن علماء في جامعة كولومبيا من محاصرة موجات الإلكترون داخل معدن لأول مرة، مما يؤكد تنبؤًا كميًا عمره قرن تقريبًا. على الرغم من وجود عدد لا يحصى من طرق الهروب المحتملة، تظل الإلكترونات محصورة بسبب تداخل موجاتها...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201200727.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-06",
-   "orig": "Tiny flaws in a strange metal unlock a century-old quantum mystery"
-  },
-  {
-   "field": "health",
-   "title": "ترتبط مكملات النوم الشائعة بزيادة خطر الإصابة بقصور القلب بنسبة 90٪",
-   "summary": "تم ربط استخدام الميلاتونين على المدى الطويل بزيادة خطر الإصابة بقصور القلب والاستشفاء والوفاة في دراسة أولية كبيرة للبالغين الذين يعانون من الأرق المزمن. وتثير النتائج المفاجئة مخاوف بشأن سلامة أحد…",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-06",
-   "orig": "Popular sleep supplement linked to a 90% higher risk of heart failure"
-  },
-  {
-   "field": "space",
-   "title": "نفس الفيزياء التي تجمع المادة معًا يمكن أن تؤدي إلى انفصال الكون",
-   "summary": "قد يكون لأحد أعظم الألغاز في الفيزياء الحديثة تفسير مألوف بشكل غير متوقع. يقترح الباحثون في جامعة كولومبيا البريطانية وجامعة شيفيلد أن الطاقة المظلمة، القوة الغامضة التي تحرك التوسع المتسارع...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-06",
-   "orig": "The same physics that holds matter together could be driving the universe apart"
-  },
-  {
-   "field": "space",
-   "title": "2026 6 ديسمبر: باركر: أصوات الرياح الشمسية",
-   "summary": "APOD Science APOD APOD: 2026 6 ديسمبر: باركر:... فهرس التقديمات لأرشيف APOD اليوم بحث التقويم RSS التعليم حول مناقشة APOD علم الفلك صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-06",
-   "orig": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind"
-  },
-  {
    "field": "space",
    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
    "source": "NASA",
@@ -2740,146 +2880,6 @@
    "orig": "Shades of Autumn and Winter in Japan",
    "slug": "japan-alps-autumn-snow",
    "cover": "assets/img/news/japan-alps-autumn-snow.jpg"
-  },
-  {
-   "field": "physics",
-   "title": "يمكن أن يساعد اختراق الاندماج النووي في إطلاق قوة الشمس على الأرض",
-   "summary": "طور العلماء في EPFL نظرية جديدة يمكن أن تساعد في التغلب على أحد أكبر التحديات في الاندماج النووي: الحفاظ على استقرار البلازما شديدة الحرارة بدرجة كافية لإنتاج الطاقة بكفاءة. على مدى أكثر من أربعة عقود، عرف الباحثون أن التسخين...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-05",
-   "orig": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth"
-  },
-  {
-   "field": "health",
-   "title": "قد يؤثر السبب الخفي الذي يمكن علاجه لارتفاع ضغط الدم على الملايين",
-   "summary": "اكتشف العلماء طفرات مخفية في الهرمونات الليلية يمكن أن تفسر سبب عدم تشخيص السبب الشائع والمحتمل لارتفاع ضغط الدم. يمكن لجهاز مبتكر يمكن ارتداؤه أن يساعد الأطباء على اكتشاف هذه التشوهات في وقت مبكر، ...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261203012630.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-05",
-   "orig": "A hidden and potentially curable cause of high blood pressure may affect millions"
-  },
-  {
-   "field": "health",
-   "title": "الأشخاص الذين يعيشون حتى 100 عام يتشاركون في سمة مدهشة من بكتيريا الأمعاء",
-   "summary": "اكتشف العلماء وظيفة وقائية محتملة لبكتيريا الأمعاء مرتبطة بطول عمر الإنسان الاستثنائي. وقد أدى تعزيز هذا النشاط باستخدام البكتيريا المهندسة إلى تحسين الصحة الأيضية لدى الفئران المسنة، مما يشير إلى استراتيجية جديدة واعدة…",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-05",
-   "orig": "People who live to 100 share a surprising gut bacteria trait"
-  },
-  {
-   "field": "tech",
-   "title": "يكشف علماء معهد ماساتشوستس للتكنولوجيا عن عدد القتلى الخفي في مراكز البيانات الأمريكية",
-   "summary": "يقدر باحثو معهد ماساتشوستس للتكنولوجيا أن تلوث الهواء الناجم عن الطلب على الكهرباء في مراكز البيانات ساهم في 650 حالة وفاة مبكرة في جميع أنحاء الولايات المتحدة في عام 2023 وحده. من المثير للدهشة أن المجتمعات التي تبعد مئات الأميال عن مراكز البيانات الرئيسية قد تواجه بعضًا من ...",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-05",
-   "orig": "MIT scientists reveal the hidden death toll of America’s data centers"
-  },
-  {
-   "field": "space",
-   "title": "جايا تكشف عن خريطة 2 مليار نجم لمجرتنا وخارجها",
-   "summary": "أطلق غايا، مصمم خرائط درب التبانة التابع لوكالة الفضاء الأوروبية، منجمًا ذهبيًا استثنائيًا من البيانات الكونية: نصف الملاحظات التي تم جمعها على مدار عمر المهمة البالغ 11 عامًا. ويكشف عن الآلاف من الكواكب الخارجية المحتملة الجديدة وأكبر عدد من الكواكب \"النائمة\"...",
-   "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-05",
-   "orig": "Gaia unveils 2-billion-star map of our galaxy and beyond"
-  },
-  {
-   "field": "space",
-   "title": "تنتهي الأنهار الجليدية المخفية داخل الحفر المريخية بجدران شاهقة من الجليد والصخور",
-   "summary": "المريخ هو حلم الجيولوجيين، ببراكينه العملاقة، ووديانه الشاسعة، ومناظره الطبيعية المليئة بالحفر البركانية. وداخل بعض هذه الأنهار، حدد العلماء مجموعة غير عادية من الأنهار الجليدية التي يمكن أن تكشف المزيد عن الماضي المناخي للكوكب.",
-   "url": "https://phys.org/news/2026-12-hidden-glaciers-martian-craters-towering.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-05",
-   "orig": "Hidden glaciers inside Martian craters end in towering walls of ice and rock"
-  },
-  {
-   "field": "space",
-   "title": "رائد فضاء ناسا يستعد لسباق الماراثون في المحطة الفضائية",
-   "summary": "قد يكون رائد الفضاء ناسا أنيل مينون يتجول بسرعة حول الأرض، ولكن سيتعين عليه بذل جهد كبير مثل أي عداء آخر عندما يتنافس في ماراثون سانت جود ممفيس في نهاية هذا الأسبوع من محطة الفضاء الدولية.",
-   "url": "https://phys.org/news/2026-12-nasa-astronaut-gears-marathon-space.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-05",
-   "orig": "NASA astronaut gears up to run a marathon on the space station"
-  },
-  {
-   "field": "space",
-   "title": "APOD: 2026، 5 ديسمبر – اليوم الأول لرسالة MESSENGER",
-   "summary": "APOD Science APOD APOD: 2026 5 ديسمبر -... فهرس التقديمات لأرشيف APOD اليوم، فهرس البحث، التقويم RSS التعليم حول مناقشة APOD علم الفلك صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
-   "url": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-05",
-   "orig": "APOD: 2026 December 5 – MESSENGER’s First Day"
-  },
-  {
-   "field": "physics",
-   "title": "تساعد اهتزازات البلورات النانوية على تحويل ضوء الأشعة تحت الحمراء القريبة إلى ضوء مرئي بكفاءة قياسية",
-   "summary": "قام فريق بحث بقيادة البروفيسور لو هايبينج، الأستاذ المشارك في قسم الكيمياء بجامعة هونغ كونغ للعلوم والتكنولوجيا (HKUST)، بتطوير نظام خالٍ من الرصاص يستخدم الاهتزازات داخل البلورات النانوية للمساعدة في تحويل…",
-   "url": "https://phys.org/news/2026-12-nanocrystal-vibrations-infrared-visible-efficiency.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-04",
-   "orig": "Nanocrystal vibrations help turn near-infrared light into visible light at record efficiency"
-  },
-  {
-   "field": "physics",
-   "title": "الحركة المرنة لألياف ذيل البكتيريا تعدل العدوى",
-   "summary": "تجتذب العاثيات، التي تصيب البكتيريا بشكل انتقائي، اهتمامًا متزايدًا باعتبارها نهجًا علاجيًا واعدًا للتغلب على مسببات الأمراض البكتيرية المقاومة للأدوية المتعددة. كجزء من التعاون الدولي، قام فريق بحث بقيادة زميل…",
-   "url": "https://phys.org/news/2026-12-flexible-motion-bacteriophage-tail-fibers.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-04",
-   "orig": "Flexible motion of bacteriophage tail fibers modulates infection"
-  },
-  {
-   "field": "physics",
-   "title": "يمكن لمضخم النقطة المتوسطة أن يتغلب على عائق رئيسي أمام الاتصالات الكمومية بعيدة المدى",
-   "summary": "أظهر باحثون من جامعة جريفيث طريقة جديدة لتعزيز إشارات الاتصال الكمومية التي يمكن أن تساعد في التغلب على أحد أكبر العوائق أمام الشبكات الكمومية المستقبلية: فقدان الإشارة عبر مسافات طويلة.",
-   "url": "https://phys.org/news/2026-12-midpoint-amplifier-key-barrier-distance.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-04",
-   "orig": "Midpoint amplifier could overcome a key barrier to long-distance quantum communication"
-  },
-  {
-   "field": "physics",
-   "title": "إعادة كتابة القواعد الخاصة بكيفية تشكل الزجاج الدوار",
-   "summary": "تعتبر النظارات المغزلية من بين المراحل المغناطيسية الأكثر غموضًا والأقل فهمًا للمادة. في المغناطيس التقليدي، تستقر العزوم المغناطيسية الصغيرة، أو السبينات، في ترتيب منظم تحت درجة حرارة معينة. ومع ذلك، في نظارات الدوران، فإن الدورات التي لها ...",
-   "url": "https://phys.org/news/2026-12-rewriting-glass.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-04",
-   "orig": "Rewriting the rules on how a spin glass can form"
-  },
-  {
-   "field": "tech",
-   "title": "إليكم كيف يقوم الذكاء الاصطناعي باختطاف صناعة الأدوية من الداخل",
-   "summary": "في فيلم الكابتن فيليبس مع توم هانكس، يصعد قرصان جائع على متن سفينة شحن ويلقي الجملة التي لا تُنسى والمهددة: \"أنا القبطان الآن\". في الآونة الأخيرة، يبدو أن أنثروبيك، مختبر الذكاء الاصطناعي الحدودي الذي تم طرحه للاكتتاب العام في أكبر طرح للأسهم في التاريخ...",
-   "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-   "source": "MIT Technology Review",
-   "lang": "ar",
-   "date": "2026-12-04",
-   "orig": "Here’s how AI is hijacking the drug industry from the inside"
-  },
-  {
-   "field": "tech",
-   "title": "تتنافس محركات تنفس الهواء للوصول إلى أدنى مدارات الأرض",
-   "summary": "هناك سباق دولي للسيطرة على مدار أرضي منخفض للغاية، وهي المنطقة الفضائية الأقرب إلى الغلاف الجوي لكوكبنا. تعمل فرق متعددة على تكنولوجيا تسمح للأقمار الصناعية بالبقاء في هذا المدار لفترة طويلة، وذلك باستخدام تقنية جديدة...",
-   "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-   "source": "MIT Technology Review",
-   "lang": "ar",
-   "date": "2026-12-04",
-   "orig": "Air-breathing engines are in a race for the lowest Earth orbits"
   },
   {
    "field": "health",
