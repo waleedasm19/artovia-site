@@ -682,5 +682,32 @@
   "source": "NASA",
   "lang": "en",
   "date": "2026-12-23"
+ },
+ {
+  "field": "space",
+  "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+  "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+  "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-24"
+ },
+ {
+  "field": "physics",
+  "title": "Gallium oxide detector achieves improved energy resolution",
+  "summary": "A new study has improved the energy resolution of a gallium oxide (Ga2O3)-based alpha-particle detector from 4.3% to 3.05%, further enhancing its spectroscopic performance.",
+  "url": "https://phys.org/news/2026-12-gallium-oxide-detector-energy-resolution.html",
+  "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-24"
+ },
+ {
+  "field": "tech",
+  "title": "AI is giving people an extreme case of future shock",
+  "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what…",
+  "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+  "source": "MIT Technology Review",
+  "lang": "en",
+  "date": "2026-12-24"
  }
 ]
