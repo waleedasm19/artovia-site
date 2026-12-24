@@ -1,15 +1,6 @@
 [
  {
   "field": "space",
-  "title": "LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave signals",
-  "summary": "The LIGO–Virgo–KAGRA Collaboration has released results from its most recent observing run, bringing the network's total number of gravitational-wave detections to 490. The results, which are reported in a catalog used by scientists, include 100 new…",
-  "url": "https://phys.org/news/2026-12-ligo-virgo-kagra-gravitational.html",
-  "source": "Phys.org",
-  "lang": "en",
-  "date": "2026-12-17"
- },
- {
-  "field": "space",
   "title": "Perseverance Update: The Martian Graffiti Artist",
   "summary": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples…",
   "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
@@ -115,15 +106,6 @@
   "source": "ScienceDaily",
   "lang": "en",
   "date": "2026-12-21"
- },
- {
-  "field": "space",
-  "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
-  "summary": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-17"
  },
  {
   "field": "space",
@@ -657,15 +639,6 @@
   "date": "2026-12-22"
  },
  {
-  "field": "space",
-  "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
-  "summary": "Astronomers have stumbled upon an extraordinarily primitive galaxy containing almost nothing but hydrogen and helium from the Big Bang. The unexpected discovery could unlock the secrets of how the earliest stars formed and reshape our understanding of the…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-17"
- },
- {
   "field": "physics",
   "title": "Modular self-assembly of giant braided molecular architectures from torus links",
   "summary": "The structural intricacy of braided handicrafts on the macroscale has inspired scientists to design topologically entangled supramolecular architectures at the molecular level. These three-dimensional braided molecular structures may offer hollow cavities and…",
@@ -673,24 +646,6 @@
   "source": "Phys.org",
   "lang": "en",
   "date": "2026-12-23"
- },
- {
-  "field": "chemistry",
-  "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
-  "summary": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-17"
- },
- {
-  "field": "earth",
-  "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-  "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-17"
  },
  {
   "field": "tech",
@@ -702,20 +657,29 @@
   "date": "2026-12-23"
  },
  {
-  "field": "biology",
-  "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-  "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-17"
- },
- {
   "field": "space",
   "title": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
   "summary": "The James Webb Space Telescope (JWST) has been discovering many bright galaxies that appear to be forming stars vigorously just a few hundred million years after the Big Bang. On the other hand, it has found that some early galaxies have stopped forming stars.",
   "url": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html",
   "source": "Phys.org",
+  "lang": "en",
+  "date": "2026-12-23"
+ },
+ {
+  "field": "space",
+  "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+  "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+  "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-24"
+ },
+ {
+  "field": "space",
+  "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+  "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it…",
+  "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+  "source": "NASA",
   "lang": "en",
   "date": "2026-12-23"
  }
