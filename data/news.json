@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-24T14:07:34Z",
+ "updated": "2026-12-24T23:02:16Z",
  "items": [
+  {
+   "field": "physics",
+   "title": "تعمل سقالات البروتين المخصصة على توجيه نمو البلورات بدقة ذرية",
+   "summary": "اتخذ الباحثون في معهد الطب بجامعة ويسكونسن لتصميم البروتين خطوة كبيرة نحو برمجة تجميع المواد غير العضوية: لقد قاموا بإنشاء بروتينات يمكنها توجيه نمو المعادن والقيام بذلك بدقة على المستوى الذري.",
+   "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-24",
+   "orig": "Custom protein scaffolds guide crystal growth with atomic precision"
+  },
+  {
+   "field": "physics",
+   "title": "يؤدي تغيير لون الليزر إلى إعادة توجيه الإلكترونات من جزيء واحد دون تحريك الشعاع",
+   "summary": "وجد الباحثون بقيادة هيروفومي ياناجيساوا في جامعة شيزوكا طريقة للتحكم في مكان هروب الإلكترونات من جزيء واحد باستخدام لون الضوء. وضم الفريق هيروتاكا كيتوه-نيشيوكا من جامعة كينداي ونيل لامبرت من معهد RIKEN...",
+   "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-24",
+   "orig": "Changing laser color redirects electrons from a single molecule without moving the beam"
+  },
+  {
+   "field": "physics",
+   "title": "تكشف الحقول فائقة القوة عن هضبة مغنطة جزئية في مغناطيس كاجومي الكمي",
+   "summary": "لاحظ فريق بحث دولي هضبة مغنطة جزئية بنسبة 5/9 في مغناطيس كمي kagome لأول مرة. باستخدام مجالات مغناطيسية فائقة الارتفاع تصل إلى 120 تسلا (T) في معهد فيزياء الحالة الصلبة (ISSP) بجامعة…",
+   "url": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-24",
+   "orig": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet"
+  },
+  {
+   "field": "physics",
+   "title": "يحسب الباحثون كيف يمكن لنبضات الليزر ذات التركيز الطائر أن تزيد من إنتاجية أشعة جاما",
+   "summary": "طور الباحثون نموذجًا رياضيًا لتقييم فعالية نبضات الليزر ذات التركيز الطائر في مصادر إشعاع كومبتون. سيساعد النموذج الجديد في إنشاء مصادر مدمجة وعالية الطاقة للأشعة السينية وأشعة جاما للأدوية والمواد غير المدمرة ...",
+   "url": "https://phys.org/news/2026-12-flying-focus-laser-pulses-gamma.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-24",
+   "orig": "Researchers calculate how flying-focus laser pulses can increase gamma-ray yield"
+  },
+  {
+   "field": "biology",
+   "title": "اكتشف العلماء سمة بشرية مدهشة لدى قرود البابون",
+   "summary": "تخلى اثنان من قرد البابون مرارًا وتكرارًا عن مكافآت الطعام السهلة لصالح مهام أكثر تحديًا. ويشير هذا الاكتشاف المفاجئ إلى أن بعض القرود قد تجد التعلم مجزيا بطبيعته، مما يكشف عن شكل أعمق من الفضول الحيواني.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-24",
+   "orig": "Scientists discover a surprisingly human trait in baboons"
+  },
+  {
+   "field": "earth",
+   "title": "اليونسكو تحذر من أن تسونامي البحر الأبيض المتوسط أمر لا مفر منه",
+   "summary": "حذرت اليونسكو من أن حدوث تسونامي في البحر الأبيض المتوسط ​​أمر لا مفر منه تقريبًا خلال الإطار الزمني المتوقع، في حين تسلط الأبحاث الحديثة الضوء على مخاطر الزلازل الكامنة تحت مياه المنطقة. ومع قدرة بعض الأمواج على الوصول إلى الشاطئ في أقل من 10 دقائق،…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-24",
+   "orig": "UNESCO warns that a Mediterranean tsunami is inevitable"
+  },
+  {
+   "field": "tech",
+   "title": "5 دقائق فقط مع الذكاء الاصطناعي غيرت رأي 1 من كل 3 أشخاص تقريبًا",
+   "summary": "أقنعت محادثة مدتها خمس دقائق مع برنامج الدردشة الآلي الذي يعمل بالذكاء الاصطناعي واحدًا تقريبًا من كل ثلاثة مشاركين بالتخلي عن اعتقاد خاطئ. والمثير للدهشة أن برنامج الدردشة الآلي كان أكثر إقناعًا عندما اعتقد الناس أنهم يتحدثون مع خبير بشري.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-24",
+   "orig": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds"
+  },
+  {
+   "field": "space",
+   "title": "اكتشف تلسكوب جيمس ويب الفضائي \"The Bazaar\"، وهي مجموعة من المجرات المبكرة التي تتشكل كنواة عنقودية مجرية",
+   "summary": "اكتشف علماء الفلك مجموعة مدمجة من خمس مجرات ذات انزياح أحمر 3.74، يطلق عليها اسم \"البازار\". بعد 1.7 مليار سنة فقط من الانفجار الكبير، يبدو أن هذه المجموعة تتجمع في ألمع مجرة ​​عنقودية (BCG). تمت ملاحظتها باستخدام جيمس ويب سبيس…",
+   "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-24",
+   "orig": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core"
+  },
+  {
+   "field": "space",
+   "title": "رواد الفضاء يقومون بالسير في الفضاء عشية عيد الميلاد لاستبدال مضخة التبريد في محطة الفضاء الدولية",
+   "summary": "قام رائدا فضاء على متن محطة الفضاء الدولية (ISS) بالسير في الفضاء عشية عيد الميلاد يوم الخميس لاستبدال مضخة تبريد معطلة في المختبر المداري.",
+   "url": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-24",
+   "orig": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump"
+  },
+  {
+   "field": "space",
+   "title": "يرصد هابل علامات المجال المغناطيسي للنجم الذي يسحب الغلاف الجوي الهارب للكوكب",
+   "summary": "الكواكب الصغيرة خارج نظامنا الشمسي، والتي تسمى الكواكب الخارجية، يمكن أن تتعرض لضغوط شديدة تحت تأثير نجمها المضيف، خاصة إذا كانت في مدارات قريبة. يمكن للرياح القوية والإشعاع القوي للنجم النشط أن تجرد الكوكب من…",
+   "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-24",
+   "orig": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere"
+  },
+  {
+   "field": "space",
+   "title": "تشير دراسة المادة المظلمة إلى أن رقم الباريون قد يكون القطعة المفقودة في لغز الهيليوم الكوني",
+   "summary": "تقترح دراسة حديثة لرسائل المراجعة الفيزيائية فئة من النماذج التي تفنى فيها المادة المظلمة إلى جسيمات تحمل رقم الباريون، مما يوفر تفسيرًا محتملاً لنوى المادة المضادة غير العادية التي تم اكتشافها مبدئيًا بواسطة تجربة AMS-02.",
+   "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-24",
+   "orig": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests"
+  },
   {
    "field": "space",
    "title": "طائرات MoonFall القمرية بدون طيار التابعة لناسا تتشكل في مختبر الدفع النفاث",
@@ -650,6 +760,46 @@
    "lang": "ar",
    "date": "2026-12-18",
    "orig": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life"
+  },
+  {
+   "field": "space",
+   "title": "اكتشف العلماء السر وراء الشرارات الصغيرة التي ربما تكون قد بدأت الحياة على الأرض",
+   "summary": "اكتشف الفيزيائيون أن طبقة رقيقة للغاية من جزيئات الكربون البيئية يمكنها التحكم في كيفية تدفق الشحنة الكهربائية بين الجزيئات المتصادمة، مما يحل لغزًا علميًا طويل الأمد. يمكن أن يساعد هذا الاختراق في تفسير…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-17",
+   "orig": "Scientists discover the secret behind the tiny sparks that may have started life on Earth"
+  },
+  {
+   "field": "space",
+   "title": "اكتشف علماء الفلك بالصدفة المجرة الأكثر نظافة كيميائيًا على الإطلاق",
+   "summary": "عثر علماء الفلك على مجرة بدائية للغاية لا تحتوي إلا على الهيدروجين والهيليوم من الانفجار الكبير. يمكن لهذا الاكتشاف غير المتوقع أن يكشف أسرار كيفية تشكل النجوم الأولى ويعيد تشكيل فهمنا للكون.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-17",
+   "orig": "Astronomers accidentally discover the most chemically pristine galaxy ever seen"
+  },
+  {
+   "field": "chemistry",
+   "title": "وداعا للبلاستيك؟ يطور العلماء مادة خارقة تنافس المعدن في القوة",
+   "summary": "قام العلماء بهندسة البكتيريا لإنتاج مواد قابلة للتحلل تكون قوية مثل بعض المعادن ولكنها تظل مرنة وشفافة وقابلة للطي. يمكن أن يؤدي هذا الاختراق إلى إطلاق العنان لجيل جديد من البدائل المستدامة للمواد البلاستيكية، مع تطبيقات...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-17",
+   "orig": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength"
+  },
+  {
+   "field": "biology",
+   "title": "تحمل \"ديدان القضيب\" القديمة أسرارًا وراثية منذ فجر الحياة الحيوانية",
+   "summary": "تساعد الديدان البحرية القديمة ذات الجينومات المحفوظة جيدًا العلماء على كشف أسرار تطور الحيوانات التي تعود إلى 540 مليون سنة. اكتشاف مفاجئ مخبأ في الحمض النووي الخاص بهم يتحدى المعتقدات القديمة حول كيفية حدوث التغيرات الجينية.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-17",
+   "orig": "Ancient “penis worms” hold genetic secrets from the dawn of animal life"
   },
   {
    "field": "space",
@@ -2252,146 +2402,6 @@
    "orig": "NASA Releases First Images From Nancy Grace Roman Space Telescope"
   },
   {
-   "field": "space",
-   "title": "تُظهر الصورة الرومانية لسديم أوريون التابعة لناسا ولادة النجوم على نطاق واسع",
-   "summary": "استكشف صورة رومان أوريون لتتعرف على كيفية قيام المرصد بتوسيع خليط النوافذ الصغيرة عالية الدقة من التلسكوبات السابقة على السديم بأكمله، مما يكشف عن المزيد من النظام البيئي الكوني للمصنع النجمي بتفاصيل واضحة.",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-07",
-   "orig": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth"
-  },
-  {
-   "field": "space",
-   "title": "رومان ناسا يكشف عن قلب درب التبانة، موطن الثقب الأسود الوحشي",
-   "summary": "تُظهر صورة جديدة التقطتها تلسكوب نانسي جريس رومان الفضائي التابع لناسا جزءًا كبيرًا من شريط درب التبانة، وهو منظرنا الجانبي لمجرتنا الحلزونية. الفسيفساء التي تم إصدارها يوم الاثنين هي لقطة من أفلام درب التبانة المستقبلية التي سيصورها رومان أثناء البحث عن…",
-   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-07",
-   "orig": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole"
-  },
-  {
-   "field": "space",
-   "title": "يبدو أورانوس ونبتون وكأنهما توأمان، لكن أصولهما قد تكون مختلفة تمامًا",
-   "summary": "قد يبدو أورانوس ونبتون وكأنهما توأم كوكبي، لكن كيمياءهما الخفية تشير إلى أنهما من أصول مختلفة بشكل ملحوظ. باستخدام ملاحظات الغلاف الجوي ونماذج الكمبيوتر المتطورة، اكتشف فريق دولي من الباحثين أن أعماق نبتون…",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-07",
-   "orig": "Uranus and Neptune look like twins, but their origins may be worlds apart"
-  },
-  {
-   "field": "physics",
-   "title": "يؤدي تمديد الماس إلى فتح قوة كمية مخفية",
-   "summary": "يمكن أن تصبح العيوب الصغيرة في الماس الأساس لجيل جديد من أجهزة الاستشعار الكمومية فائقة الحساسية. اكتشف الباحثون أن تمديد أو ضغط الماس يغير الضوء المنبعث من هذه العيوب بشكل متوقع، مما يحولها بشكل فعال إلى…",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-07",
-   "orig": "Stretching diamonds unlocks a hidden quantum power"
-  },
-  {
-   "field": "physics",
-   "title": "تعمل العملية فائقة السرعة على تحويل الأخشاب والمواد الزراعية غير المعالجة إلى بلورات نانوية من السليلوز",
-   "summary": "تجمع المواد النانوية، مثل بلورات السليلوز النانوية، بين تجدد النباتات والقوة غير العادية والصلابة وخفة الوزن. وهي مشتقة من الكتلة الحيوية مثل الخشب والخيزران وسيقان المحاصيل، وتوفر بديلاً مستدامًا وقابلاً للتحلل الحيوي لمنتج اليوم...",
-   "url": "https://phys.org/news/2026-12-ultrafast-untreated-wood-agricultural-materials.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-07",
-   "orig": "Ultrafast process turns untreated wood and agricultural materials into cellulose nanocrystals"
-  },
-  {
-   "field": "physics",
-   "title": "هل يستطيع فلوريد الفضة النانوية محاربة التجاويف دون ترك وصمة عار؟ ربما تبدأ الإجابة على الرف",
-   "summary": "اكتشف باحثون في جامعة ولاية أوريغون طرقًا لتحسين علاج جديد واعد وغير جراحي لتسوس الأسنان، وهو علاج يتضمن قيام طبيب أسنان بتطبيق خليط سائل من جزيئات الفضة النانوية والفلورايد على الأسنان المتحللة.",
-   "url": "https://phys.org/news/2026-12-nanosilver-fluoride-cavities-shelf.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-07",
-   "orig": "Can nanosilver fluoride fight cavities without leaving a stain? The answer may start on the shelf"
-  },
-  {
-   "field": "biology",
-   "title": "مضاد حيوي طبيعي ينزع سلاح الفطريات القاتلة دون قتلها",
-   "summary": "اكتشف الباحثون أن مضادًا حيويًا بكتيريًا طبيعيًا يسمى الجلاديولين يمكن أن يوقف بشكل فعال السلوك العدواني للفطريات التي قد تكون مميتة. إنه يخدع المبيضات البيضاء في استنفاد إمدادات الجلوكوز بسرعة، مما يجبرها...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-07",
-   "orig": "A natural antibiotic disarms a deadly fungus without killing it"
-  },
-  {
-   "field": "health",
-   "title": "تكشف دراسة مرض السكري التكلفة الخفية للحفاظ على نسبة السكر في الدم ثابتة للغاية",
-   "summary": "قد يتمتع الأشخاص المصابون بداء السكري بنوعية حياة أفضل عندما يسمحون ببعض التقلبات الطبيعية في نسبة السكر في الدم مع الحفاظ على مستويات الجلوكوز الصحية. يشير الباحثون إلى أن الضغط لتحقيق استقرار تام في نسبة السكر في الدم يمكن أن يؤدي إلى نشوء حالة غير ضرورية...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261203012936.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-07",
-   "orig": "Diabetes study reveals the hidden cost of keeping blood sugar too steady"
-  },
-  {
-   "field": "tech",
-   "title": "كشفت مخاوف التشفير التي يسببها الذكاء الاصطناعي عن مشكلة في الاتصال لن تنتهي",
-   "summary": "ظهرت هذه القصة في الأصل في The Algorithm، رسالتنا الإخبارية الأسبوعية حول الذكاء الاصطناعي. للحصول على قصص مثل هذه في بريدك الوارد أولاً، قم بالتسجيل هنا. التشفير - الذي يخفي البيانات الحساسة مثل المعلومات المصرفية وأسرار الدولة خلف عمليات حسابية صعبة للغاية - هو...",
-   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-   "source": "MIT Technology Review",
-   "lang": "ar",
-   "date": "2026-12-07",
-   "orig": "AI’s cryptography scare exposed a communication problem that isn’t going away"
-  },
-  {
-   "field": "tech",
-   "title": "كبير علماء OpenAI: \"يجب علينا تحديد نقطة توقف\"",
-   "summary": "في كل مرة أتحدث فيها مع جاكوب باتشوكي، كبير العلماء في شركة OpenAI، يبدو أكثر قلقًا بشأن المستقبل مما كان عليه في المرة السابقة. قال لي يوم الثلاثاء الماضي: \"السيناريو الذي يقلقني أكثر هو أننا سندخل في سباق تسلح على الذكاء الاصطناعي\". \"أنا قلق من أن ...",
-   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-   "source": "MIT Technology Review",
-   "lang": "ar",
-   "date": "2026-12-07",
-   "orig": "OpenAI’s chief scientist: “We must establish a stopping point”"
-  },
-  {
-   "field": "space",
-   "title": "قد يشبه النظام الكوكبي البعيد نظامنا في مراحله المبكرة",
-   "summary": "وجدت دراسة أجراها معهد أبحاث الجنوب الغربي أوجه تشابه بين PDS 70، وهو نظام كوكبي أولي شاب يقع على بعد 370 سنة ضوئية من الأرض، ونظامنا الشمسي في مراحله المبكرة. PDS 70 هو نجم شاب نسبيًا في كوكبة قنطورس. انها…",
-   "url": "https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-07",
-   "orig": "A distant planetary system may resemble our own in its early stages"
-  },
-  {
-   "field": "space",
-   "title": "تشير خرائط جاذبية القمر إلى أربعة أنابيب حمم مخفية يمكن أن توفر يومًا ما ملاذًا آمنًا لرواد الفضاء",
-   "summary": "ويتعرض سطح القمر لتقلبات شديدة في درجات الحرارة وإشعاعات خطيرة، وكلاهما يتعارض مع حياة الإنسان. وعلى الرغم من عدم وجود خطة قوية لسكن الإنسان على سطح القمر في أي وقت قريب، فقد وضع برنامج أرتميس التابع لناسا مؤخرًا…",
-   "url": "https://phys.org/news/2026-12-gravity-moon-hint-hidden-lava.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-07",
-   "orig": "Gravity maps of the moon hint at four hidden lava tubes that could someday provide a safe haven for astronauts"
-  },
-  {
-   "field": "space",
-   "title": "قد تعطي الموجات الصوتية الرياح الشمسية أول دفعة من الحرارة",
-   "summary": "لأكثر من 50 عامًا، ظل علماء الفلك في صراع مع هذا اللغز. يجب أن تصبح البلازما المتدفقة بعيدًا عن سطح الشمس أكثر برودة أثناء تحركها عبر الهالة، وهي الطبقة الخارجية للغلاف الجوي للشمس.",
-   "url": "https://phys.org/news/2026-12-solar.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-07",
-   "orig": "Sound waves may give solar wind its first burst of heat"
-  },
-  {
-   "field": "space",
-   "title": "هل يوجد برق في كوكب الزهرة الجهنمي؟ العلماء ينطلقون من نظرية عمرها 50 عامًا",
-   "summary": "البرق هو أكثر عجائب الدنيا الطبيعية بريقًا. ولكن إذا كان موجودًا على كوكب الزهرة، فإنه سيبقى خجولًا.",
-   "url": "https://phys.org/news/2026-12-hellish-venus-lightning-scientists-zap.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-07",
-   "orig": "Does hellish Venus have lightning? Scientists zap a 50-year-old theory"
-  },
-  {
    "field": "health",
    "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
    "source": "ScienceDaily",
@@ -2630,16 +2640,6 @@
    "orig": "APOD: 2026 December 3 – The Dragon's Egg",
    "slug": "dragons-egg-nebula",
    "cover": "assets/img/news/dragons-egg-nebula.jpg"
-  },
-  {
-   "field": "space",
-   "title": "ينفد الوقت لدى علماء الفلك لدراسة كوكب عملاق غريب",
-   "summary": "اكتشف علماء الفلك كوكبا متطرفا يدور حول نجم شديد الحرارة كل يومين في مدار غريب يشير إلى ماض كوني عنيف. يمكن أن يكشف هذا الاكتشاف النادر عن كيفية هجرة الكواكب العملاقة وتطورها، لكن العلماء ليس لديهم سوى وقت طويل...",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075021.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-06",
-   "orig": "Astronomers are running out of time to study a bizarre giant planet"
   },
   {
    "field": "space",
