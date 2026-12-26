@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-26T13:20:03Z",
+ "updated": "2026-12-26T22:11:10Z",
  "items": [
+  {
+   "field": "physics",
+   "title": "تتحدى عمليات المحاكاة الحاسوبية فكرة أن الرحم مظلم تمامًا",
+   "summary": "قد لا يكون الرحم البشري هو البيئة المظلمة تمامًا التي افترضناها ذات يوم. ونظرًا لطبقات الجلد والدهون والعضلات التي يجب أن يمر الضوء من خلالها للوصول إلى الرحم، كان يُعتقد أن القليل جدًا، إن وجد، سيصل إلى هذا الحد.",
+   "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-26",
+   "orig": "Computer simulations challenge the idea that the womb is completely dark"
+  },
+  {
+   "field": "math",
+   "title": "ربما يكون الذكاء الاصطناعي قد حل أحد أعظم ألغاز الرياضيات، لكن لا يوجد إنسان يفهم الدليل",
+   "summary": "بعد أكثر من 165 عامًا، ربما وجدت إحدى أشهر المسائل الرياضية غير المحلولة نظيرًا لها أخيرًا. استخدم عالم الرياضيات ليفنت ألبوج الذكاء الاصطناعي لإنتاج دليل مزعوم لفرضية ريمان المعممة، ونشره في أكثر من 17 مليون سطر...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-26",
+   "orig": "AI may have solved one of math’s greatest mysteries, but no human understands the proof"
+  },
+  {
+   "field": "biology",
+   "title": "اكتشف العلماء بالصدفة زهرة عمرها 100 مليون سنة مخبأة داخل صخرة",
+   "summary": "تم اكتشاف زهرة صغيرة أزهرت خلال عصر الديناصورات مختبئة داخل عينة صخرية متحفية تم جمعها منذ أكثر من 130 عامًا. باستخدام تقنية المسح بالأشعة السينية المتقدمة، اكتشف العلماء بالصدفة جسمًا محفوظًا بشكل ملحوظ…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-26",
+   "orig": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock"
+  },
+  {
+   "field": "space",
+   "title": "رواد الفضاء يقومون بالسير في الفضاء للمرة الثانية لاستبدال مضخة التبريد في محطة الفضاء الدولية",
+   "summary": "سيقوم رائدا فضاء على متن محطة الفضاء الدولية بجولة ثانية في الفضاء يوم الأحد لمواصلة استبدال مضخة التبريد الفاشلة في المختبر المداري.",
+   "url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-26",
+   "orig": "Astronauts to take second spacewalk to replace ISS cooling pump"
+  },
   {
    "field": "physics",
    "title": "ما هي الخصائص الجزيئية التي تسمح لنا باكتشاف الروائح؟ ذلك يعتمد على الرائحة",
@@ -2360,46 +2400,6 @@
    "lang": "ar",
    "date": "2026-12-10",
    "orig": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench"
-  },
-  {
-   "field": "tech",
-   "title": "التحول EV قادم. ماذا يحدث لمحطات الوقود؟",
-   "summary": "تخيل مستقبلًا يتحول فيه معظم السائقين إلى السيارات الكهربائية، ولا يوجد سوى عدد قليل من السيارات المتطرفة التي تعمل بالغاز والتي تتجول في مدينتك. ستظل تلك المحطات بحاجة إلى التزود بالوقود، لكنها بالتأكيد لن تحتاج إلى جميع محطات الوقود العاملة اليوم.",
-   "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
-   "source": "MIT Technology Review",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "The EV transition is coming. What happens to gas stations?"
-  },
-  {
-   "field": "tech",
-   "title": "الموائد المستديرة: ما الذي ينجح، ما الذي سيتغير، ما هي الخطوة التالية في عام 2027",
-   "summary": "استمع إلى الجلسة أو شاهد أدناه مع اقتراب عام 2026 من نهايته، ما هي أكبر الوقائع المنظورة التي تكشفت عبر الذكاء الاصطناعي وتكنولوجيا المناخ؟ وماذا سيأتي في عام 2027؟ انضم إلى المحرر التنفيذي لمعهد ماساتشوستس للتكنولوجيا MIT Technology Review، نيال فيرث، في محادثة مع أحد كبار مسؤولي المناخ...",
-   "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-   "source": "MIT Technology Review",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027"
-  },
-  {
-   "field": "tech",
-   "title": "يكشف الذكاء الاصطناعي عن الآثار الجانبية المخفية لـ Ozempic في 400000 منشور على Reddit",
-   "summary": "استخدم العلماء الذكاء الاصطناعي لتحليل أكثر من 400 ألف منشور على موقع Reddit، واكتشفوا الأعراض التي قد يتم التغاضي عنها بين مستخدمي أدوية إنقاص الوزن والسكري الشائعة مثل Ozempic، وWegovy، وMounjaro، وZepbound. أبلغت المرضى عن عدم انتظام الدورة الشهرية، قشعريرة، ...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts"
-  },
-  {
-   "field": "space",
-   "title": "لماذا ربما توقفت بعض المجرات في مجموعة Spiderweb الأولية عن تكوين النجوم في الكون المبكر؟",
-   "summary": "أظهرت دراستان شارك فيهما معهد جزر الكناري للفيزياء الفلكية (IAC) وجامعة لا لاغونا (ULL) ونشرتا في مجلة علم الفلك والفيزياء الفلكية أن بعض المجرات في مجموعة Spiderweb الأولية - وهي مجموعة كثيفة تضم أكثر من 100 مجرة...",
-   "url": "https://phys.org/news/2026-12-galaxies-spiderweb-protocluster-stars-early.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "Why some galaxies in the Spiderweb protocluster may have stopped forming stars in the early universe"
   },
   {
    "field": "health",
