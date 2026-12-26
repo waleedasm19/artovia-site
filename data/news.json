@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:05:33Z",
+ "updated": "2026-12-26T13:20:03Z",
  "items": [
   {
    "field": "physics",
@@ -440,6 +440,46 @@
    "lang": "ar",
    "date": "2026-12-20",
    "orig": "Researchers develop new ways to understand binding in complex proteins"
+  },
+  {
+   "field": "physics",
+   "title": "يمكن لاختراع عمره 72 عامًا أن يفتح المجال أمام أجهزة كمبيوتر كمومية أكثر قوة",
+   "summary": "يمكن لتقنية منسية تقريبًا تم اختراعها قبل الليزر أن تساعد في التغلب على أحد أكبر تحديات الحوسبة الكمومية. طور العلماء مضخمًا بالموجات الدقيقة قائمًا على الماس، يعمل على تعزيز الإشارات الخافتة أكثر من 1000 ضعف، مع إضافة…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-19",
+   "orig": "A 72-year-old invention could unlock more powerful quantum computers"
+  },
+  {
+   "field": "physics",
+   "title": "يكشف تلسكوب القطب الجنوبي عن أوضح خريطة حتى الآن للكون غير المرئي",
+   "summary": "باستخدام الضوء القديم الناتج عن الانفجار الكبير، أنشأ العلماء خريطتهم الأكثر حساسية حتى الآن لكيفية توزيع المادة عبر الكون. يمكن لهذا الإنجاز الرائع أن يفتح أسرارًا حول المادة المظلمة، والجسيمات الغامضة، واللحظات الأولى من…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-19",
+   "orig": "South Pole Telescope reveals the clearest map yet of the invisible universe"
+  },
+  {
+   "field": "tech",
+   "title": "فقط ثلاث مقايضات غذائية بسيطة يمكن أن تجعل وجباتك أكثر صحة وأرخص بنسبة تصل إلى 34٪",
+   "summary": "طور الباحثون نظام ذكاء اصطناعي يمكنه جعل الوجبات اليومية أكثر صحة وبأسعار معقولة من خلال تبديل مكون واحد إلى ثلاثة مكونات فقط. وأظهرت الاختبارات الحسابية أن هذه التغييرات البسيطة يمكن أن تحسن الجودة الغذائية بنسبة 10% مع تقليل الوجبات...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-19",
+   "orig": "Just three simple food swaps could make your meals healthier and up to 34% cheaper"
+  },
+  {
+   "field": "tech",
+   "title": "يستطيع الذكاء الاصطناعي التنبؤ بخطر وفاتك من خلال صورة واحدة فقط لوجهك",
+   "summary": "قد تحتوي صورة الوجه الواحدة على أدلة مخفية تسمح للذكاء الاصطناعي بالتنبؤ بخطر وفاة المريض بشكل أكثر دقة من تقييمات قسم الطوارئ التقليدية. قد يساعد هذا الاختراق الأطباء على تحديد الأمراض الخطيرة…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-19",
+   "orig": "AI can predict your risk of death from just one photo of your face"
   },
   {
    "field": "physics",
@@ -2360,46 +2400,6 @@
    "lang": "ar",
    "date": "2026-12-10",
    "orig": "Why some galaxies in the Spiderweb protocluster may have stopped forming stars in the early universe"
-  },
-  {
-   "field": "space",
-   "title": "تختبر عمليات المحاكاة العمل الجماعي للمركبة الجوالة قبل المهام القمرية",
-   "summary": "مع بقاء دقائق قليلة، تتوقف المركبة الفضائية القمرية مؤقتًا بينما يقوم السائق والملاح الموجود على الأرض بتقييم التضاريس الصخرية والمليئة بالحفر في الأمام. هل يمكنهم توجيه السيارة إلى وجهتها في الوقت المناسب دون تعرضها لأضرار جسيمة؟",
-   "url": "https://phys.org/news/2026-12-simulations-rover-teamwork-lunar-missions.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "Simulations test rover teamwork ahead of lunar missions"
-  },
-  {
-   "field": "space",
-   "title": "الفضاء السحيق أولاً: تتعلم مهمة الكويكب هيرا الطيران بنفسها",
-   "summary": "في سابقة هي الأولى من نوعها في أي مهمة أوروبية إلى الفضاء السحيق، أطلقت مركبة الفضاء هيرا التابعة لوكالة الفضاء الأوروبية دافعاتها لتغيير مسارها دون إشراف من التحكم الأرضي على الأرض، وذلك باستخدام الكاميرات الخاصة بها لحساب المناورة وتنفيذها.",
-   "url": "https://phys.org/news/2026-12-deep-space-hera-asteroid-mission.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "Deep-space first: Hera asteroid mission learns to fly itself"
-  },
-  {
-   "field": "space",
-   "title": "قد تكون زراعة الغذاء على القمر والمريخ أصعب من المتوقع",
-   "summary": "بينما يضع برنامج أرتميس التابع لوكالة ناسا الأسس لوجود بشري مستدام على القمر، فإن أحد التحديات يلوح في الأفق بشكل مدهش: العشاء.",
-   "url": "https://phys.org/news/2026-12-food-moon-mars-harder.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "Growing food on the moon and Mars could be harder than expected"
-  },
-  {
-   "field": "math",
-   "title": "تخلق شريحة صغيرة ألوانًا جديدة من الضوء وتحل مشكلة فيزيائية طويلة الأمد",
-   "summary": "ابتكر الباحثون شريحة صغيرة يمكنها تحويل لون واحد من ضوء الليزر بشكل موثوق إلى ثلاثة ألوان جديدة تمامًا. يتغلب الترتيب المبتكر للحلقات المجهرية على تحدي هندسي طويل الأمد دون الحاجة إلى ضبط نشط أو المزيد...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-09",
-   "orig": "A tiny chip creates new colors of light and cracks a longstanding physics problem"
   },
   {
    "field": "health",
