@@ -36,33 +36,6 @@
   "date": "2026-12-21"
  },
  {
-  "field": "space",
-  "title": "Mars may still be capable of supporting life today, scientists say",
-  "summary": "Mars repeatedly experienced conditions capable of supporting life over billions of years, alternating between warm, wet environments and cold, dry landscapes. Scientists are now exploring whether hidden pockets of habitability could persist today, raising…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-19"
- },
- {
-  "field": "physics",
-  "title": "A 72-year-old invention could unlock more powerful quantum computers",
-  "summary": "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges. Scientists have developed a diamond-based microwave amplifier that boosts faint signals more than 1,000-fold while adding remarkably…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-19"
- },
- {
-  "field": "physics",
-  "title": "South Pole Telescope reveals the clearest map yet of the invisible universe",
-  "summary": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable achievement could unlock secrets about dark matter, mysterious particles, and the earliest moments of…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-19"
- },
- {
   "field": "physics",
   "title": "A revolution in exoplanet direct imaging",
   "summary": "More than 6,000 exoplanets—distant worlds orbiting stars other than our sun—have been detected, yet fewer than 1% have actually been directly observed. Now, direct observation of exoplanets is entering a new era with the first on-sky observations with PLACID…",
@@ -178,24 +151,6 @@
   "source": "ScienceDaily",
   "lang": "en",
   "date": "2026-12-20"
- },
- {
-  "field": "tech",
-  "title": "Just three simple food swaps could make your meals healthier and up to 34% cheaper",
-  "summary": "Researchers have developed an AI system that can make everyday meals healthier and more affordable by swapping just one to three ingredients. Computational tests showed that these simple changes could improve nutritional quality by 10% while reducing meal…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-19"
- },
- {
-  "field": "tech",
-  "title": "AI can predict your risk of death from just one photo of your face",
-  "summary": "A single facial photograph may contain hidden clues that allow artificial intelligence to predict a patient’s risk of death more accurately than conventional emergency department assessments. The breakthrough could help doctors identify dangerously ill…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-19"
  },
  {
   "field": "space",
@@ -637,5 +592,14 @@
   "source": "MIT Technology Review",
   "lang": "en",
   "date": "2026-12-24"
+ },
+ {
+  "field": "space",
+  "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+  "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+  "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2026-12-26"
  }
 ]
