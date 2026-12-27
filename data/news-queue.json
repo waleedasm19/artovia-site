@@ -1,14 +1,5 @@
 [
  {
-  "field": "space",
-  "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-  "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-  "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-12-20"
- },
- {
   "field": "physics",
   "title": "A Dutch train platform reveals the physics of waiting",
   "summary": "At Eindhoven Central Station in the Netherlands, between two buildings, one of which houses a café and a waiting room, there is a bench on platform 2, between tracks 3 and 4. Every day, hundreds of people come and go around it: some sit down, others give up…",
@@ -72,15 +63,6 @@
   "date": "2026-12-21"
  },
  {
-  "field": "chemistry",
-  "title": "Scientists discover a hidden weakness in “forever chemicals”",
-  "summary": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-20"
- },
- {
   "field": "biology",
   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
   "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the…",
@@ -108,24 +90,6 @@
   "date": "2026-12-21"
  },
  {
-  "field": "health",
-  "title": "Two natural molecules could rival Ozempic with fewer side effects",
-  "summary": "Two naturally occurring peptides discovered by Stanford researchers can suppress appetite and promote weight loss in animals through entirely different pathways from Ozempic, without triggering signs of nausea. The findings could pave the way for more…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261219011213.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-20"
- },
- {
-  "field": "health",
-  "title": "Japanese scientists discover a powerful anti-aging compound in aged garlic",
-  "summary": "Scientists have discovered that a natural compound in aged garlic extract activates a surprising biological pathway connecting fat tissue, the brain, and muscles. The compound significantly improved muscle strength and reduced frailty in aging mice, offering…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261218015847.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-20"
- },
- {
   "field": "earth",
   "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
   "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
@@ -142,15 +106,6 @@
   "source": "MIT Technology Review",
   "lang": "en",
   "date": "2026-12-21"
- },
- {
-  "field": "math",
-  "title": "A stunning breakthrough could transform video calls into lifelike 3D holograms",
-  "summary": "Scientists have developed a real-time holographic communication system that captures and reproduces actual light waves rather than relying on computer-generated 3D approximations. The breakthrough could pave the way for remarkably lifelike holographic video…",
-  "url": "https://www.sciencedaily.com/releases/2026/12/261211205619.htm",
-  "source": "ScienceDaily",
-  "lang": "en",
-  "date": "2026-12-20"
  },
  {
   "field": "space",
