@@ -1,6 +1,176 @@
 {
- "updated": "2026-12-28T06:50:44Z",
+ "updated": "2026-12-28T22:36:17Z",
  "items": [
+  {
+   "field": "space",
+   "title": "ناسا وشركاء اتفاقيات أرتميس يبنون زخمًا لاستكشاف القمر",
+   "summary": "ستتجه ناسا إلى عام 2027 حيث تعمل 40٪ من دول العالم مع الوكالة من خلال اتفاقيات أرتميس لتعزيز استكشاف الفضاء بشكل شفاف وسلمي ومسؤول وآمن. وبهذا النمو، فإن حوالي ثلثي الدول الأطراف في…",
+   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration"
+  },
+  {
+   "field": "space",
+   "title": "من الاستحواذ إلى التطبيقات: كيف يقوم برنامج CSDA بتقييم بيانات الأقمار الصناعية التجارية",
+   "summary": "تضمن عملية التقييم التي يقودها الخبراء في CSDA أن يتم تقييم بيانات الأقمار الصناعية التجارية بخبرة للتأكد من دقتها وفائدتها.",
+   "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data"
+  },
+  {
+   "field": "space",
+   "title": "تلسكوب ويب يجلب النجوم المخفية إلى النور",
+   "summary": "يظهر NGC 602، وهو عنقود نجمي في سحابة ماجلان الصغيرة، في هذه الصورة الملتقطة في 18 ديسمبر من تلسكوب جيمس ويب الفضائي التابع لناسا. من المحتمل أن هذه المنطقة بدأت رحلة تكوين النجوم قبل 8 ملايين سنة، عندما اصطدمت قذيفتان من غاز الهيدروجين ببعضهما البعض.",
+   "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "Webb Telescope Brings Hidden Stars to Light"
+  },
+  {
+   "field": "space",
+   "title": "التشوهات الغريبة في الضوء الكوني يمكن أن تكشف المادة المظلمة",
+   "summary": "طور علماء الفيزياء الفلكية عمليات محاكاة رائدة توضح كيف يمكن للمادة المظلمة الشبيهة بالموجة أن تترك بصمات مخفية في الضوء القادم من الأجسام الكونية البعيدة. وتشير النتائج التي توصلوا إليها إلى أن عدسة الجاذبية يمكن أن تساعد في الكشف عن الطبيعة الحقيقية للكائنات الفضائية.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "Strange distortions in cosmic light could unmask dark matter"
+  },
+  {
+   "field": "physics",
+   "title": "اكتشف العلماء شكلاً غريبًا من المغناطيسية موجودًا في بُعد واحد فقط",
+   "summary": "اكتشف العلماء شكلاً غريبًا من المغناطيسية الكمومية في أكسيد الصوديوم الفائق الذي يعمل بفعالية في بعد واحد فقط. عند تبريدها إلى درجات حرارة منخفضة للغاية، يبدو أن المادة تدخل في حالة غير مغناطيسية غير عادية مثل الإلكترون المجاور...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "Scientists discover a strange form of magnetism that exists in just one dimension"
+  },
+  {
+   "field": "physics",
+   "title": "يقوم طرف المجهر بتركيز ضوء الأشعة تحت الحمراء لإثارة أول أكسيد الكربون بخطوة اهتزازية واحدة في كل مرة",
+   "summary": "يقدم الإثارة الانتقائية للاهتزازات الجزيئية طريقًا واعدًا نحو التحكم في التفاعلات الكيميائية. يتم تكميم الطاقة الاهتزازية للجزيء، وتشكيل سلم من مستويات الطاقة المنفصلة. من خلال الامتصاص المتتالي لفوتونات الأشعة تحت الحمراء (IR)،…",
+   "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time"
+  },
+  {
+   "field": "physics",
+   "title": "يكشف الباحثون عن هياكل المضيف والضيف في المناطق غير المتبلورة للبوليمر",
+   "summary": "إن فهم كيفية دخول الجزيئات واحتلال المساحات داخل المواد المضطربة أمر مهم لدراسة بنيتها الداخلية. وجد الباحثون في جامعة كيو وجامعة كانازاوا أنه عندما تدخل جزيئات المذيبات إلى المناطق غير المتبلورة...",
+   "url": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "Researchers uncover host–guest structures in the amorphous regions of a polymer"
+  },
+  {
+   "field": "physics",
+   "title": "يكشف الفيزيائيون كيف يمكن للتفاعلات الإلكترونية الجماعية أن تعكس الاستجابات المغناطيسية في المواد الكمومية",
+   "summary": "إن تطبيق مجال مغناطيسي ضعيف على طبقة رقيقة ذريًا من مادة كمومية متموجة يمكن أن يؤدي إلى استجابة مغناطيسية في الاتجاه المعاكس تمامًا لما تتنبأ به النظريات المبسطة التقليدية. دراسة جديدة بقيادة البروفيسور لي شياو من قسم ...",
+   "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials"
+  },
+  {
+   "field": "physics",
+   "title": "تم قياس استقرار المغناطيس فائق التوصيل الخالي من الهيليوم السائل باستخدام فوتونات من أيون كالسيوم واحد",
+   "summary": "استخدم مختبر مصائد الأيونات والليزر في جامعة غرناطة (UGR) أيون كالسيوم واحد كجهاز استشعار لتوصيف المجال المغناطيسي لمغناطيس فائق التوصيل بقوة 7 تسلا يتم تبريده بدون هيليوم سائل. قام الباحثون بحصر الأيون في حاوية…",
+   "url": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion"
+  },
+  {
+   "field": "health",
+   "title": "قد يحمل المعدن الشائع المفتاح لإيقاف التهاب الأمعاء",
+   "summary": "اكتشف الباحثون أن السيلينيوم يساعد في تنشيط المفتاح البيولوجي الذي يمكّن جهاز المناعة من حل الالتهابات واستعادة صحة الأنسجة. يمكن أن يؤدي هذا الاختراق إلى علاجات أكثر استهدافًا لمرض التهاب الأمعاء وغيره من الأمراض.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "A common mineral may hold the key to shutting down gut inflammation"
+  },
+  {
+   "field": "tech",
+   "title": "هذا الضوء غير المرئي يمكن أن يجعل الهواء الداخلي أكثر أمانًا",
+   "summary": "من خلال الركوب على جسيم مجهري في الجهاز التنفسي، ينطلق فيروس الأنفلونزا من رئتي الشخص المصاب. قبل أن يستنشقه أي شخص آخر، قد يلتقطه مرشح الهواء، أو قد تحمله التهوية إلى الخارج، أو - إذا التقطت مصابيح جديدة لمكافحة الأمراض...",
+   "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "This invisible light could make indoor air safer"
+  },
+  {
+   "field": "tech",
+   "title": "ما هو التالي في الفضاء لعام 2027؟",
+   "summary": "في عام 2027، سيحتفل العالم بمرور 70 عامًا على فجر عصر الفضاء. في أكتوبر 1957، أطلق الاتحاد السوفييتي القمر الصناعي سبوتنيك 1، وهو أول قمر صناعي من صنع الإنسان. لقد حطم الاتحاد السوفييتي خططه لإنشاء قمر صناعي أكثر تطوراً بدلاً من القمر الصناعي البسيط ...",
+   "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "What’s next in space for 2027"
+  },
+  {
+   "field": "biology",
+   "title": "تكشف عظمة نادرة عمرها 140 ألف عام عن أسرار جديدة لقريب بشري غامض",
+   "summary": "اكتشف العلماء أول عظمة ساعد معروفة للدينيسوفان إلى جانب أربع حفريات أخرى في كهف بجنوب غرب الصين. يقدم مزيجها المذهل من السمات البشرية الحديثة الشبيهة بإنسان النياندرتال أدلة جديدة حول كيفية عيش هؤلاء البشر القدماء الغامضين و...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative"
+  },
+  {
+   "field": "space",
+   "title": "يتعاون القمر والشمس في عام آخر من الأحداث المذهلة في الفضاء في عام 2027",
+   "summary": "يجتمع القمر والشمس في عام 2027 في عام رائع آخر من الأحداث الفضائية المذهلة.",
+   "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "The moon and sun team up for another banner year of space spectaculars in 2027"
+  },
+  {
+   "field": "space",
+   "title": "تكشف دراسة جديدة عن كتلتي النجمين في HD 70510",
+   "summary": "تعتبر الكتل النجمية ضرورية لفهم كيفية تكوين النجوم وكيفية تطورها. توفر الأنظمة الثنائية قيودًا جماعية قيمة، لكن الميل المداري غير المعروف غالبًا ما يمنع علماء الفلك من تحديد الكتل الفردية للنجوم في…",
+   "url": "https://phys.org/news/2026-12-reveals-masses-stars-hd.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "New study reveals masses of both stars in HD 70510"
+  },
+  {
+   "field": "space",
+   "title": "أول اكتشاف بالأشعة تحت الحمراء لفئة الجزيئات المعتمدة على الكربون يقدم رؤى جديدة لدورة حياة النجوم",
+   "summary": "يساعد باحث من جامعة تشابمان في تعزيز فهمنا لكيمياء الكون بعد استخدام الملاحظات من تلسكوب جيمس ويب الفضائي التابع لناسا (JWST) لتحديد الأدلة على فئة من الجزيئات القائمة على الكربون والتي لم يتم اكتشافها من قبل في...",
+   "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars"
+  },
+  {
+   "field": "space",
+   "title": "عيون حمراء: قد تكون نقطتان أحمرتان صغيرتان باهتتان مختبئتين في مجرة مبكرة عادية",
+   "summary": "وفي دراسة جديدة أجراها هيروتو ياناجيساوا من جامعة طوكيو، اكتشف علماء الفلك نقطتين أحمرتين صغيرتين باهتتين تفصل بينهما مسافة 150 فرسخًا فلكيًا (حوالي 490 سنة ضوئية). يقع الزوج الملقب بـ \"العيون الحمراء\" في مجرة ​​شوهدت بعد حوالي 700 مليون سنة من...",
+   "url": "https://phys.org/news/2026-12-red-eyes-faint-dots-ordinary.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-28",
+   "orig": "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy"
+  },
   {
    "field": "space",
    "title": "2026 28 ديسمبر – كورونا القمر والهالة والأقواس فوق مانيتوبا",
@@ -480,6 +650,46 @@
    "lang": "ar",
    "date": "2026-12-22",
    "orig": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time"
+  },
+  {
+   "field": "space",
+   "title": "قد لا تكون النقاط الحمراء الصغيرة الغامضة لجيمس ويب هي ما كنا نعتقده",
+   "summary": "يقترح علماء الفلك أن النقاط الحمراء الصغيرة الغامضة التي اكتشفها جيمس ويب قد تكون عناقيد كروية قديمة في طور التكوين، مدعومة بنجوم ضخمة للغاية. هذا الارتباط المفاجئ يمكن أن يفسر الاختفاء الواضح لهذه ...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-21",
+   "orig": "James Webb’s mysterious Little Red Dots may not be what we thought"
+  },
+  {
+   "field": "chemistry",
+   "title": "اكتشف العلماء طريقة أفضل لجعل المواد تتوهج في الظلام",
+   "summary": "اكتشف الباحثون الأسرار الجزيئية لإنتاج مواد عضوية أكثر كفاءة وطويلة الأمد تتوهج في الظلام دون الاعتماد على العناصر الأرضية النادرة. يمكن أن يؤدي هذا الاختراق إلى إطلاق العنان لجيل جديد من المواد المتوهجة القابلة للتخصيص من أجل السلامة، ...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-21",
+   "orig": "Scientists discover a better way to make materials glow in the dark"
+  },
+  {
+   "field": "biology",
+   "title": "وجد العلماء العناصر الغذائية المفقودة التي يحتاجها النحل، مما يؤدي إلى تعزيز المستعمرات بما يصل إلى 15 ضعفًا",
+   "summary": "اكتشف الباحثون أن توفير مغذيات حبوب اللقاح المفقودة مكّن مستعمرات نحل العسل من رفع ما يصل إلى 15 ضعفًا من عدد الشباب النامي إلى مرحلة العذراء. أدت التجارب الميدانية الحديثة للأعلاف ذات الصلة إلى خفض خسائر المستعمرات الشتوية إلى النصف تقريبًا، مما يكشف عن ...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-21",
+   "orig": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold"
+  },
+  {
+   "field": "earth",
+   "title": "تشكل أحد أكبر ثقوب الأوزون منذ ما يقرب من 50 عامًا فوق القارة القطبية الجنوبية",
+   "summary": "تضخم ثقب الأوزون في القارة القطبية الجنوبية إلى واحد من أكبر أحجامه منذ ما يقرب من نصف قرن، مدفوعًا بدوامة قطبية قوية ومستمرة بشكل غير عادي. ومع ذلك فإن عمليات رصد الأقمار الصناعية تكشف أخباراً مطمئنة: ألا وهي أن تعافي طبقة الأوزون في الأمد البعيد لا يزال يسير على المسار الصحيح.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-21",
+   "orig": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica"
   },
   {
    "field": "space",
@@ -2190,216 +2400,6 @@
    "lang": "ar",
    "date": "2026-12-11",
    "orig": "A chemical strategy for controlling magnetic orientation in solid-state materials"
-  },
-  {
-   "field": "physics",
-   "title": "يكشف المجهر الإلكتروني كيف تظهر الأخاديد الحلزونية على جزيئات الذهب النانوية",
-   "summary": "Chirality هي خاصية موجودة في جميع أنحاء الطبيعة. أيدينا هي المثال الأكثر شهرة: فهي صور مرآة لبعضها البعض ولكن لا يمكن تركيبها بشكل مثالي. في الكيمياء والبيولوجيا، تعد اللامركزية ذات أهمية خاصة لأن هناك نسختين من الصور المرآة للكائن...",
-   "url": "https://phys.org/news/2026-12-electron-microscopy-reveals-spiral-grooves.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Electron microscopy reveals how spiral grooves emerge on chiral gold nanoparticles"
-  },
-  {
-   "field": "physics",
-   "title": "تكشف الأشعة السينية كيف يستشعر البروتين الضوء عن طريق فتحه ببطء",
-   "summary": "في تعاون دولي، تابع علماء من جامعة تايوان الوطنية ومرفق الإشعاع السنكروتروني الأوروبي، في خطوات زمنية دقيقة، كيف يستجيب الكريبتوكروم، وهو نوع من البروتين الحساس للضوء، للإضاءة عن طريق الكشف. ال…",
-   "url": "https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "X-rays reveal how a protein senses light by slowly unfolding"
-  },
-  {
-   "field": "health",
-   "title": "قد يفسد الحشيش نومك دون أن تدرك ذلك",
-   "summary": "قد يكون ضرر الحشيش أكثر من نفعه للنوم، وفقًا لدراسة استمرت لعقود من الزمن وربطت استخدام الماريجوانا بنوم أكثر تجزؤًا وأقل كفاءة. والمثير للدهشة أن المستخدمين عمومًا لم يلاحظوا انخفاض جودة النوم الذي اكتشفته الأجهزة القابلة للارتداء...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Cannabis may be ruining your sleep without you even realizing it"
-  },
-  {
-   "field": "health",
-   "title": "ترتبط هذه العادة الأسبوعية البسيطة بانخفاض خطر الإصابة بالخرف بنسبة تصل إلى 67%",
-   "summary": "وارتبط إعداد وجبة مطبوخة في المنزل مرة واحدة على الأقل في الأسبوع بانخفاض خطر الإصابة بالخرف بنسبة 25% تقريبًا، مع وصول الانخفاض إلى 67% بين كبار السن ذوي مهارات الطهي المحدودة. وتشير النتائج إلى أن التحديات العقلية والجسدية اليومية التي يواجهها…",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209060303.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "This simple weekly habit is linked to up to 67% lower dementia risk"
-  },
-  {
-   "field": "tech",
-   "title": "أربعة إنجازات غير متوقعة ستشكل عام 2027",
-   "summary": "في كل عام، تنتج غرفة الأخبار لدينا قائمة تضم 10 تقنيات متقدمة. إنه أحد مشاريعنا المفضلة، وهو مشروع فكرنا فيه كثيرًا. نأمل أن يساعد جمهورنا في معرفة التطورات التي تستحق اهتمامك حقًا. هذه ليست تلك القائمة. راحة…",
-   "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
-   "source": "MIT Technology Review",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Four not-quite-breakthroughs that will shape 2027"
-  },
-  {
-   "field": "tech",
-   "title": "الذكاء الاصطناعي يتسلل إلى التلقيح الاصطناعي. لا نعرف ما إذا كان ذلك يساعد بالفعل.",
-   "summary": "الذكاء الاصطناعي يتسلل بسرعة إلى الطب. يتم استخدام أدوات الذكاء الاصطناعي لتدوين مواعيد الطبيب وفرز المرضى وتحليل عمليات الفحص. وربما يكونون قادرين على مساعدة الناس على إنجاب الأطفال. هذا هو أمل الكثير من الأطباء و…",
-   "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-   "source": "MIT Technology Review",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "AI is infiltrating IVF. We don’t know if it’s actually helping."
-  },
-  {
-   "field": "tech",
-   "title": "يتفوق الذكاء الاصطناعي على البشر في الكتابة الإبداعية، لكن لديه نقطة ضعف مفاجئة",
-   "summary": "اكتشف العلماء أن البشر والذكاء الاصطناعي يجلبان نقاط قوة تكميلية بشكل مدهش للمهام الإبداعية، حيث يعزز الذكاء الاصطناعي الخيال ويحافظ البشر على التنوع. ومن خلال العمل معًا، حققوا توازنًا بين الإبداع والأصالة لا مثيل له ...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "AI beats humans at creative writing but has one surprising weakness"
-  },
-  {
-   "field": "space",
-   "title": "اكتشف العلماء أن الأنماط الصخرية على القمر تكشف تاريخًا خفيًا",
-   "summary": "درس علماء ناسا كيفية توزيع الصخور عبر سهول الحمم البركانية القريبة من القمر لمعرفة ما يمكن أن يكشفه هذا النمط عن التاريخ الجيولوجي للمنطقة. باستخدام تقديرات مدى صخرية السطح، بناءً على قياسات درجة حرارة السطح…",
-   "url": "https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Rock patterns on moon reveal hidden history, scientists find"
-  },
-  {
-   "field": "space",
-   "title": "قد يؤدي عبور نجم لقرص غاز الثقب الأسود إلى إطلاق انفجارات أشعة سينية متكررة",
-   "summary": "ظلت الومضات المتقطعة التي ترصدها أقمار الأشعة السينية ـ المنبعثة من مراكز المجرات ـ لغزا منذ فترة طويلة. اللغز، الذي كان يُعتقد في السابق أنه غير قابل للتفسير، قد تم حله على الأرجح باستخدام عمليات محاكاة رقمية متقدمة.",
-   "url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "A star crossing a black hole's gas disk may trigger recurring X-ray bursts"
-  },
-  {
-   "field": "space",
-   "title": "يوجد الصوديوم والكلور في ريوجو كأنواع ممتزة بدلاً من الملح",
-   "summary": "مجموعة بحثية تضم البروفيسور كيسوكي فوكوشي من معهد الطبيعة والتكنولوجيا البيئية بجامعة كانازاوا؛ تاكاهيرو كاواي (طالب دراسات عليا وقت إجراء البحث)؛ والبروفيسور يوشيو تاكاهاشي من كلية الدراسات العليا في ...",
-   "url": "https://phys.org/news/2026-12-sodium-chlorine-ryugu-adsorbed-species.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Sodium and chlorine in Ryugu exist as adsorbed species rather than salt"
-  },
-  {
-   "field": "space",
-   "title": "في اقتران كوني نادر، من المحتمل أن يكون رفيق القزم الأبيض قزمًا بنيًا منذ البداية",
-   "summary": "عثر علماء الفلك في جامعة وارويك على أول دليل قوي على وجود قزم أبيض وقزم بني يتشكلان كزوجين، مما يؤكد التنبؤ القديم.",
-   "url": "https://phys.org/news/2026-12-rare-cosmic-pairing-white-dwarf.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "In rare cosmic pairing, a white dwarf's companion was likely a brown dwarf from the start"
-  },
-  {
-   "field": "space",
-   "title": "تعمل أبحاث محطة الفضاء التابعة لناسا على تطوير البنية التحتية للقمر المستقبلي والمريخ",
-   "summary": "يعد نقل البشر إلى القمر والمريخ أحد التحديات. والبقاء هناك أمر آخر، حيث يتطلب طرقًا جديدة لبناء الموائل وتصنيع المواد وإصلاح المعدات بعيدًا عن الأرض. توفر محطة الفضاء الدولية بيئة فريدة لاختبار التكنولوجيا…",
-   "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure"
-  },
-  {
-   "field": "space",
-   "title": "نسخة طبق الأصل من بدلة الفضاء في سفارة إيطاليا",
-   "summary": "تظهر نسخة طبق الأصل من بدلة الفضاء في يوم الفضاء الإيطالي في سفارة إيطاليا في واشنطن، الثلاثاء، 8 ديسمبر 2026. وقع مدير ناسا جاريد إسحاقمان والسفير والمفوض الخاص ماريو كوسبيتو من وكالة الفضاء الإيطالية اتفاقية...",
-   "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "Replica Spacesuit at Embassy of Italy"
-  },
-  {
-   "field": "space",
-   "title": "يعمل مشروع HiCAM التابع لناسا على تطوير تقنيات تصنيع الطائرات",
-   "summary": "وصل مشروع تصنيع الطائرات المركبة عالي السرعة (HiCAM) التابع لناسا إلى مرحلة رئيسية في تطوير إنتاج الطائرات بشكل أسرع عندما توصلت فرق التصنيع التابعة لها إلى اتفاق بشأن تصميمات العروض التوضيحية واسعة النطاق للأجنحة وجسم الطائرة المخطط لها في عام 2028 و...",
-   "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies"
-  },
-  {
-   "field": "space",
-   "title": "2026 10 ديسمبر – نحو مركز المجرة الروماني",
-   "summary": "APOD Science APOD APOD: 2026 10 ديسمبر -... فهرس التقديمات لأرشيف APOD اليوم، فهرس البحث، التقويم RSS التعليم حول مناقشة APOD علم الفلك صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "APOD: 2026 December 10 – Toward the Galactic Center Roman"
-  },
-  {
-   "field": "space",
-   "title": "تكشف المركبة الفضائية أوروبا كليبر المتجهة إلى كوكب المشتري التابعة لناسا عن الجانب الخفي من الأرض",
-   "summary": "التقطت مركبة أوروبا كليبر التابعة لناسا مناظر مذهلة للأشعة تحت الحمراء والهلال للأرض أثناء تحليقها مما أدى إلى تسريع رحلتها إلى كوكب المشتري. قدم اللقاء اختبارًا قيمًا لقدرة المركبة الفضائية على استكشاف القشرة الجليدية لأوروبا والبحث عن...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth"
-  },
-  {
-   "field": "space",
-   "title": "علماء الفلك يكتشفون أول \"كوكب مختفي\" معروف",
-   "summary": "اكتشف علماء الفلك أول \"كوكب مختفي\" معروف، وهو عالم عملاق حارق يميل مداره بشكل كبير بسبب جاذبية جار غير مرئي. من المرجح أن يظل الكوكب مخفيًا عن عمليات رصد العبور لعقود من الزمن، مما يعرض…",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "Astronomers discover the first known “disappearing planet”"
-  },
-  {
-   "field": "physics",
-   "title": "الكيوبت السطحي: مستشعر كمي جديد يقترب من أهدافه",
-   "summary": "يمكن لأجهزة الاستشعار الكمومية اكتشاف المجالات المغناطيسية الصغيرة والجزيئات الفردية ودوران الذرات والإلكترونات. ومع ذلك، لكي تعمل هذه الأجهزة بشكل أفضل، فإنها تحتاج إلى الاقتراب مما تقيسه، ومعظم أجهزة الاستشعار الحالية عالقة داخل البلورات التي تجعلها تعمل.",
-   "url": "https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "The surface qubit: New quantum sensor gets closer to its targets"
-  },
-  {
-   "field": "physics",
-   "title": "تساعد آلية كيميائية شائعة في تفسير سبب إطلاق جميع الكائنات الحية للحرارة",
-   "summary": "تستخدم جميع الكائنات الحية – سواء البشر أو الحيوانات الأخرى أو النباتات أو البكتيريا – جزءًا كبيرًا من طعامها لتوليد الحرارة. من الناحية الفيزيائية الحيوية، قد يبدو هذا غير فعال للوهلة الأولى: الحرارة عبارة عن طاقة \"مهدورة\" لا يمكن للمرء استعادتها. و...",
-   "url": "https://phys.org/news/2026-12-common-chemical-mechanism.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "A common chemical mechanism helps explain why all living things give off heat"
-  },
-  {
-   "field": "physics",
-   "title": "تُظهِر أشباه الموصلات المرتبطة بالسيليكون تأثيرات كمومية غير عادية",
-   "summary": "السيليكون هو أساس صناعة الرقائق الحديثة. ولكن يمكن أيضًا دمج عناصر المجموعة الرابعة الأخرى في الجدول الدوري بسهولة نسبية في عمليات CMOS بسبب خصائصها الكيميائية المتشابهة وبنيتها البلورية. الجرمانيوم مثلا...",
-   "url": "https://phys.org/news/2026-12-silicon-semiconductor-unusual-quantum-effects.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "Silicon-related semiconductor shows unusual quantum effects"
-  },
-  {
-   "field": "physics",
-   "title": "تظهر لقاحات الجسيمات النانوية الفسيفسائية حماية واسعة النطاق ضد الفيروسات التاجية",
-   "summary": "صمم فريق بحث لقاحات جسيمات بروتين الفسيفساء النانوية (NP) لتحفيز استجابات الأجسام المضادة في البلازما لفيروسات كورونا. ولوحظت استجابة مناعية قوية في الاختبارات المعملية لهذه اللقاحات المصممة للحماية من سلالات الفيروس الذي يسبب…",
-   "url": "https://phys.org/news/2026-12-mosaic-nanoparticle-vaccines-broad-coronaviruses.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-10",
-   "orig": "Mosaic nanoparticle vaccines show broad protection against coronaviruses"
   },
   {
    "field": "health",
