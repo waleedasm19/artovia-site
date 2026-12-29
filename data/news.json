@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-29T07:18:24Z",
+ "updated": "2026-12-29T20:04:59Z",
  "items": [
+  {
+   "field": "space",
+   "title": "مشهد درامي وملون في Orion A",
+   "summary": "ظهرت أوريون A، وهي سحابة عملاقة من الغاز والغبار بين النجوم، في هذه الصورة التي تم إصدارها في 16 ديسمبر 2026. تعتبر السحب مثل هذه مواقع مثالية لتكوين النجوم. الأشعة السينية من مرصد شاندرا للأشعة السينية ووكالة الفضاء الأوروبية (وكالة الفضاء الأوروبية) XMM-Newton (الوردي و...",
+   "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-29",
+   "orig": "Dramatic, Colorful Scene in Orion A"
+  },
+  {
+   "field": "space",
+   "title": "تعيد صخور أبولو مون التي يبلغ عمرها عقودًا كتابة قصة محيطات الأرض",
+   "summary": "كشفت صخور أبولو مون أن النيازك الغنية بالمياه التي وصلت خلال الـ 4 مليارات سنة الماضية لا يمكن أن تكون قد زودت الأرض بمعظم المياه. يتحدى هذا الاكتشاف نظرية طويلة الأمد حول أصل محيطاتنا ويقدم أدلة جديدة حول كيفية…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-29",
+   "orig": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans"
+  },
+  {
+   "field": "physics",
+   "title": "يقوم الباحثون بتطوير صورة ثلاثية الأبعاد للاستقطاب رباعي الأبعاد، مما يعيد تعريف تقييم المخاطر البيئية للمواد البلاستيكية النانوية",
+   "summary": "قام فريق بحثي بقيادة البروفيسور إدموند لام من قسم الهندسة الكهربائية وهندسة الحاسبات في كلية الهندسة بجامعة هونغ كونغ (HKU) بتطوير مجهر التصوير المجسم الاستقطابي (PHIM)، وهو مجهر تصوير ثلاثي الأبعاد (4D)…",
+   "url": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-29",
+   "orig": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics"
+  },
+  {
+   "field": "physics",
+   "title": "تعمل نبضة الضوء على عكس محاذاة دوران الإلكترون دون الاعتماد على المجال المغناطيسي",
+   "summary": "اكتشف فريق بحث من جامعة ريغنسبورغ كيف يمكن استخدام الضوء لتشغيل وإيقاف الخصائص المغناطيسية بشكل انتقائي في مادة غير مغناطيسية. نجح علماء الفيزياء بقيادة البروفيسور روبرت هوبر في السيطرة على...",
+   "url": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-29",
+   "orig": "A pulse of light reverses electron spin alignment without relying on a magnetic field"
+  },
+  {
+   "field": "physics",
+   "title": "يمكن لنفايات كوز الذرة إنتاج مواد كيميائية صناعية قيمة",
+   "summary": "يتم التعامل مع أكواز الذرة، وهي الأجزاء الخشبية الصلبة من آذان الذرة التي تحمل البذور، في الغالب على أنها قمامة عديمة الفائدة. بعد إزالة النواة، يتم التخلص من قطعة خبز. تنتج نيجيريا أكثر من 12 مليون طن متري (13.2 مليون طن أمريكي) من الذرة كل عام. ل...",
+   "url": "https://phys.org/news/2026-12-corncob-valuable-industrial-chemicals.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-29",
+   "orig": "Corncob waste can produce valuable industrial chemicals"
+  },
+  {
+   "field": "physics",
+   "title": "موصل فائق الطبقات يقاوم المجالات المغناطيسية الشديدة",
+   "summary": "الموصلات الفائقة هي مواد تظهر مقاومة كهربائية قدرها صفر في ظل ظروف مناسبة من درجة الحرارة والمجال المغناطيسي والتيار. تعتبر هذه المواد مفيدة للغاية لتطوير العديد من التقنيات، بدءًا من الأجهزة الطبية إلى ...",
+   "url": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-29",
+   "orig": "Layered superconductor withstands extreme magnetic fields"
+  },
+  {
+   "field": "health",
+   "title": "اكتشف العلماء نقطة ضعف خفية في سرطان الثدي المقاوم للأدوية",
+   "summary": "اكتشف العلماء نقطة ضعف خفية في سرطانات الثدي التي تطور مقاومة للعلاجات القياسية. أدى استهداف نقطة الضعف هذه إلى إبطاء نمو الورم وإطالة البقاء على قيد الحياة في النماذج قبل السريرية، مما يوفر الأمل في استراتيجية علاجية جديدة.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-29",
+   "orig": "Scientists discover a hidden weakness in drug-resistant breast cancer"
+  },
+  {
+   "field": "earth",
+   "title": "لم تتشقق الأرض فحسب، بل انحنت. وتم التقاطه بالكاميرا",
+   "summary": "تمكن العلماء، الذين قاموا بتحليل لقطات مذهلة لزلزال ميانمار عام 2025، من التقاط أول دليل مرئي على أن الصدوع الزلزالية يمكن أن تنزلق على طول مسارات منحنية. ويؤكد هذا الاكتشاف نظرية جيولوجية طويلة الأمد ويمكن أن يحسن نماذج الزلازل.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-29",
+   "orig": "The Earth didn’t just crack, it curved. And it was caught on camera"
+  },
+  {
+   "field": "tech",
+   "title": "كيف سنعرف أننا وجدنا حياة خارج الأرض؟",
+   "summary": "تشرح MIT Technology Review ما يلي: اسمح لكتابنا بتفكيك عالم العلوم والتكنولوجيا المعقد والفوضوي لمساعدتك على فهم ما سيأتي بعد ذلك. يمكنك قراءة المزيد من السلسلة هنا. قبل خمسين عامًا، وقف روبوت صعب المراس وحيدًا في الجو البارد الجاف...",
+   "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-29",
+   "orig": "How will we know when we’ve found life beyond Earth?"
+  },
+  {
+   "field": "tech",
+   "title": "أربعة تنبؤات للأمن السيبراني في عام 2027",
+   "summary": "في الفترة الأخيرة من عام 2026، بدا الأمر وكأن كل يوم يحمل أخبارًا عن انقطاع أو اختراق أو ثغرة أمنية أو هجوم إلكتروني آخر. ولم تكن حتى أكبر الشركات أو الوكالات الحكومية في العالم محصنة. على مدى أسبوع واحد في نوفمبر، انقطعت الكهرباء بسبب…",
+   "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-29",
+   "orig": "Four predictions for cybersecurity in 2027"
+  },
+  {
+   "field": "tech",
+   "title": "حتى الرابط المعطل يمكن أن يؤدي إلى \"انهيار\" خطير للذكاء الاصطناعي",
+   "summary": "اكتشف باحثو جامعة كورنيل للتكنولوجيا أن الأخطاء التقنية العادية يمكن أن تؤدي إلى \"انهيارات\" الذكاء الاصطناعي، مما يجعل العملاء يبحثون عن معلومات حساسة، ويتجاوزون القيود، ويتصلون بالأشخاص دون إذن. ما يقرب من 65٪ من الاختبارات التي تنطوي على أخطاء محاكاة أسفرت عن ...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-29",
+   "orig": "Even a broken link can trigger a dangerous AI “meltdown”"
+  },
+  {
+   "field": "biology",
+   "title": "كان فيلوسيرابتور يخفي ثلاثة أنواع جديدة من الديناصورات على مرأى من الجميع",
+   "summary": "كشفت طريقة جديدة رائدة لتحديد الأنواع الأحفورية أن الحفريات التي تم تصنيفها سابقًا على أنها نوع واحد من فيلوسيرابتور تمثل في الواقع أربعة أنواع متميزة. ويشير هذا الاكتشاف إلى أن تنوع الديناصورات ربما كان أمرا خطيرا...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-29",
+   "orig": "Velociraptor was hiding three new dinosaur species in plain sight"
+  },
+  {
+   "field": "space",
+   "title": "لماذا إي.تي. قد تستخدم منارات النجوم المجرية لجذب الانتباه",
+   "summary": "إن فكرة أن الحضارات التكنولوجية المتقدمة تقوم عمدا بتلويث نجومها لجذب الانتباه على مسافات بعيدة -مثل إرسال الأرواح الضائعة إشارات الدخان- كانت موجودة منذ عقود.",
+   "url": "https://phys.org/news/2026-12-galactic-stellar-beacons-attention.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-29",
+   "orig": "Why E.T. might use galactic stellar beacons to attract attention"
+  },
+  {
+   "field": "space",
+   "title": "كيف يؤثر الإشعاع الشمسي على الغلاف الجوي العلوي للأرض وحركة الأقمار الصناعية",
+   "summary": "يعد استخدام بيانات الملاحة الروتينية عبر الأقمار الصناعية لدراسة التغيرات في الغلاف الجوي العلوي للأرض طريقة واعدة لتحسين مراقبة الطقس الفضائي، وفقًا لما ذكره باحثون من Science Tokyo. وقام الفريق بتحليل قياسات GNSS من NinjaSat…",
+   "url": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-29",
+   "orig": "How solar radiation affects the Earth's upper atmosphere and satellite movement"
+  },
+  {
+   "field": "space",
+   "title": "يمكن أن تكون الحلقات الغريبة أكثر سطوعًا من كواكبها",
+   "summary": "لا يزال أمام مرصد العوالم الصالحة للسكن (HWO) التابع لناسا أكثر من عقد من الزمن قبل الإطلاق. ومع ذلك، فإن أهداف مهمتها المقترحة، وخاصة البحث عن البصمات الحيوية للكواكب الخارجية، توفر للباحثين عددًا كبيرًا من الفرص العلمية.",
+   "url": "https://phys.org/news/2026-12-alien-brighter-planets.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-29",
+   "orig": "Alien rings could be brighter than their own planets"
+  },
   {
    "field": "space",
    "title": "2026 29 ديسمبر – حلقات وأقمار أورانوس",
@@ -610,6 +760,36 @@
    "lang": "ar",
    "date": "2026-12-23",
    "orig": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold"
+  },
+  {
+   "field": "space",
+   "title": "تكشف صخور القمر المختومة منذ عام 1972 عن توقيع كيميائي لا يشبه أي شيء على الأرض",
+   "summary": "اكتشف العلماء الذين قاموا بتحليل عينات أبولو 17 وجود بصمة كبريتية غامضة لا تشبه أي شيء موجود على الأرض. ويمكن أن يكشف عن أدلة على الغلاف الجوي القديم للقمر أو يحافظ على الآثار الكيميائية للاصطدام الكوكبي الذي أدى إلى تكوينه.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-22",
+   "orig": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth"
+  },
+  {
+   "field": "biology",
+   "title": "اكتشف علماء جامعة ستانفورد مأكولات بحرية مفاجئة يمكنها عكس علامات الشيخوخة",
+   "summary": "تعمل المركبات الطبيعية الموجودة في نافورات البحر على تحسين الذاكرة وتقليل التهاب الدماغ وتحفيز نمو الشعر الشبابي لدى الفئران المسنة. وتشير النتائج إلى أن البلازمالوجينات يمكن أن تساعد في عكس التدهور المعرفي المرتبط بالعمر وتعزيز…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-22",
+   "orig": "Stanford scientists discover a surprising seafood that may reverse signs of aging"
+  },
+  {
+   "field": "tech",
+   "title": "يصبح هذا الكمبيوتر الذي يعمل بالبكتيريا أكثر قوة مع نموه",
+   "summary": "ابتكر العلماء جهاز كمبيوتر حيًا يستخدم البكتيريا التي تتكاثر بسرعة لاستكشاف عدد لا يحصى من الاحتمالات الرياضية في وقت واحد، مما يتطلب موارد أقل بكثير من أجهزة الكمبيوتر التقليدية. يمكن أن يساعد هذا الاختراق في معالجة غير عادي ...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-22",
+   "orig": "This bacteria-powered computer gets more powerful as it grows"
   },
   {
    "field": "physics",
@@ -2220,186 +2400,6 @@
    "lang": "ar",
    "date": "2026-12-11",
    "orig": "Motion of Free Falling Object"
-  },
-  {
-   "field": "physics",
-   "title": "مستقبل ALMA Band 6 من الجيل التالي يحقق الضوء الأول",
-   "summary": "حقق جهاز الاستقبال المتطور Band 6 الإصدار 2 لمصفوفة Atacama Large Millimeter/submillimeter (ALMA) الضوء الأول. ولأول مرة، اكتشف النموذج الأولي إشارات راديوية من السماء على هوائي ALMA. الاختبار الناجح يمثل…",
-   "url": "https://phys.org/news/2026-12-generation-alma-band.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Next-generation ALMA Band 6 receiver achieves first light"
-  },
-  {
-   "field": "physics",
-   "title": "تُظهر الأوامر المضادة للمغناطيسية ديناميكيات دوران فائقة السرعة تحت الإثارة بالليزر",
-   "summary": "لقد وجد الباحثون أن نوعين متميزين من الترتيب المضاد للمغناطيسية في الأغشية الرقيقة YVO3 يظهران ديناميكيات دوران مختلفة بشكل ملحوظ في ظل نفس ظروف الإثارة الليزرية فائقة السرعة.",
-   "url": "https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation"
-  },
-  {
-   "field": "physics",
-   "title": "تكتسب الإلكترونات حدًا أقصى للسرعة عندما يبرد الجرافين المحاكى إلى أقل من 10 كلفن",
-   "summary": "يستكشف عالم فيزياء الحالة الصلبة لوكاس يانسن وباحث ما بعد الدكتوراه زي هونغ ليو كيف تتصرف الإلكترونات في المواد الصلبة. لقد قاموا بمحاكاة طبقة ثنائية من الجرافين: طبقتين مكدستين من الكربون، سمك كل منهما ذرة واحدة فقط. عندما يتم تبريد المادة المحاكية إلى أقل من 10 ...",
-   "url": "https://phys.org/news/2026-12-electrons-gain-limit-simulated-graphene.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Electrons gain a speed limit as simulated graphene cools below 10 kelvin"
-  },
-  {
-   "field": "tech",
-   "title": "لماذا تعتبر مصانع البرمجيات المعتمة هي الطريق إلى الأمام؟",
-   "summary": "في الثمانينيات، لم تكن معظم السيارات تُصنع بالجودة التي هي عليها اليوم. في كثير من الأحيان، لم تكن الأجزاء متوافقة تمامًا مع بعضها البعض، وخرجت من خط التجميع ولا تزال بحاجة إلى العمل. كان المصنعون يبنون الحجم من خلال عقلية الإصلاح في النهاية. ثم، في عام 1992،…",
-   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-   "source": "MIT Technology Review",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Why dim software factories are the way forward"
-  },
-  {
-   "field": "space",
-   "title": "أهلاً أيتها الأرض، وداعاً أيتها الأرض. لقطات فراق سفينة أوروبا كليبر لكوكبنا",
-   "summary": "الأرض هي حلم فني أدوات المركبات الفضائية. نحن نفهم خصائص كوكبنا جيدًا لدرجة أنه لا يوجد مكان أفضل لاختبار ومعايرة أدوات المركبات الفضائية. تستفيد العديد من المركبات الفضائية من هذه الحقيقة، وتعد مركبة أوروبا كليبر التابعة لناسا هي الأكثر…",
-   "url": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Hello, Earth, goodbye, Earth. The Europa Clipper's parting shots of our planet"
-  },
-  {
-   "field": "space",
-   "title": "لمحت كويكبات هيرا في المحاذاة",
-   "summary": "يبدو أن كويكبين أصبحا واحدًا في هذه الصور الأخيرة من مهمة هيرا التابعة لوكالة الفضاء الأوروبية للدفاع عن الكواكب. يظهر قمر ديمورفوس الذي يبلغ قطره 151 مترًا (495 قدمًا) مثل كومة على سطح قطره 730 مترًا…",
-   "url": "https://phys.org/news/2026-12-hera-asteroids-glimpsed-alignment.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Hera's asteroids glimpsed in alignment"
-  },
-  {
-   "field": "space",
-   "title": "العوامل التي تؤثر على الرفع",
-   "summary": "دليل المبتدئين إلى عوامل الطيران التي تؤثر على الرفع الرفع كل ما هو ضروري لإنشاء الرفع هو تحويل تدفق الهواء. سوف يقوم الجنيح الديناميكي الهوائي المنحني بتحويل التدفق. ولكن الأمر نفسه ينطبق أيضًا على اللوحة المسطحة البسيطة، إذا كانت مائلة إلى التدفق. جسم الطائرة…",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/factors-that-affect-lift/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Factors That Affect Lift"
-  },
-  {
-   "field": "space",
-   "title": "تأثيرات الغسل السفلي على الرفع",
-   "summary": "دليل المبتدئين لعلم الطيران تأثيرات الغسل الهابط على الرفع الرفع الديناميكي الهوائي هناك العديد من العوامل التي تؤثر على مقدار الرفع الديناميكي الهوائي الذي يولده الجسم. يعتمد الرفع على شكل وحجم وميل وظروف تدفق الهواء الذي يمر عبر ...",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/downwash-effects-on-lift/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Downwash Effects on Lift"
-  },
-  {
-   "field": "space",
-   "title": "العوامل التي تؤثر على السحب",
-   "summary": "دليل المبتدئين إلى علم الطيران العوامل التي تؤثر على قوة السحب الديناميكية الهوائية عندما يتم تحريك جسم صلب عبر سائل (غاز أو سائل)، فإن السائل يقاوم الحركة. يتعرض الجسم لقوة ديناميكية هوائية في اتجاه معاكس للحركة التي...",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/factors-that-affect-drag/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Factors that Affect Drag"
-  },
-  {
-   "field": "space",
-   "title": "تأثيرات الحجم على السحب",
-   "summary": "دليل المبتدئين إلى الطيران تأثيرات الحجم على السحب يعتمد مقدار السحب الناتج عن كائن على حجم الكائن. السحب هو قوة ديناميكية هوائية، وبالتالي يعتمد على تغير ضغط الهواء حول الجسم أثناء تحركه عبر…",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/size-effects-on-drag/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Size Effects on Drag"
-  },
-  {
-   "field": "physics",
-   "title": "يمكن لمواد التنظيف الذاتي الجديدة أن تجعل الألواح الشمسية أكثر كفاءة",
-   "summary": "يحتوي الهواء من حولنا على عدد كبير من جزيئات الغبار. العديد منها تتراكم على الأسطح. نتذكر هذا في كل مرة ننظر فيها من خلال نافذة لم يتم تنظيفها منذ فترة.",
-   "url": "https://phys.org/news/2026-12-selfcleaning-materials-solar-panels-efficient.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "New self‑cleaning materials could make solar panels more efficient"
-  },
-  {
-   "field": "space",
-   "title": "لماذا تحدث زخات الشهب في نفس الوقت كل عام؟",
-   "summary": "إذا استلقيت تحت النجوم في ليلة صافية، فسوف ترى في النهاية نيزكًا، وهو وميض قصير من الضوء على شكل حبة غبار تصطدم بالغلاف الجوي للأرض. في أي ليلة من العام، بمجرد أن تتكيف عيناك مع الظلام، يجب أن ترى حفنة من هذه…",
-   "url": "https://phys.org/news/2026-12-meteor-showers-year.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Why do meteor showers happen at the same time every year?"
-  },
-  {
-   "field": "space",
-   "title": "القوات على الصاروخ",
-   "summary": "دليل المبتدئين لقوى الطيران على الصاروخ تعد دراسة الصواريخ طريقة ممتازة للطلاب لتعلم أساسيات القوى واستجابة الجسم للقوى الخارجية. حركة الجسم استجابة لقوة خارجية كانت في البداية...",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-rocket/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Forces on a Rocket"
-  },
-  {
-   "field": "space",
-   "title": "وزن الصاروخ",
-   "summary": "دليل المبتدئين لعلم الطيران وزن الصاروخ الوزن الوزن هو القوة الناتجة عن جاذبية الصاروخ. نحن نعرف الوزن أكثر من القوى الأخرى المؤثرة على الصاروخ، لأن كل واحد منا لديه وزنه الخاص الذي...",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-weight/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Rocket Weight"
-  },
-  {
-   "field": "space",
-   "title": "الديناميكا الهوائية الصاروخية",
-   "summary": "دليل المبتدئين إلى علم الطيران الديناميكا الهوائية للصواريخ القوى الديناميكية الهوائية تتولد القوى الديناميكية الهوائية وتؤثر على الصاروخ أثناء تحليقه في الهواء. القوى هي كميات متجهة لها مقدار واتجاه. حجم الديناميكا الهوائية…",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-aerodynamics/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Rocket Aerodynamics"
-  },
-  {
-   "field": "space",
-   "title": "محاكاة الصواريخ التفاعلية",
-   "summary": "دليل المبتدئين إلى الطيران نموذج الصواريخ المحاكاة التفاعلية صاروخ نموذجي تم تطوير هذه المحاكاة في مركز أبحاث جلين التابع لناسا في محاولة لتعزيز التعلم العملي القائم على الاستقصاء في العلوم والرياضيات. RocketModeler هو جهاز محاكاة…",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/rocket-modeler-interactive-simulator/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Rocket Modeler Interactive Simulator"
-  },
-  {
-   "field": "space",
-   "title": "قد تدين الأرض بوجودها إلى العواصف المغناطيسية العملاقة على النجوم المحتضرة",
-   "summary": "كشفت العواصف المغناطيسية القوية والثوران الهائل على العملاق الأحمر ميرا عن آلية تم التغاضي عنها سابقًا لنشر اللبنات الأساسية للنجوم والكواكب والحياة في جميع أنحاء المجرة. ويتحدى هذا الاكتشاف عقودًا من الدراسات الفلكية...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Earth may owe its existence to giant magnetic storms on dying stars"
-  },
-  {
-   "field": "space",
-   "title": "أقوى زخات شهب لهذا العام تصل إلى ذروتها في نهاية هذا الأسبوع مع ما يصل إلى 50 شهابًا في الساعة",
-   "summary": "من المقرر أن تضيء زخة شهب الجوزاء سماء الليل يومي 13 و14 ديسمبر، مع ما يصل إلى 50 نيزكًا في الساعة وتدخلًا بسيطًا من القمر. على عكس معظم زخات الشهب، تنشأ شهب الجوزاء من كويكب غامض وليس من مذنب. العلماء…",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour"
   },
   {
    "field": "health",
