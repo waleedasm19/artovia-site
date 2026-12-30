@@ -1,6 +1,186 @@
 {
- "updated": "2026-12-30T06:42:31Z",
+ "updated": "2026-12-30T23:29:51Z",
  "items": [
+  {
+   "field": "space",
+   "title": "جوائز الشرف لمركز الهندسة والسلامة التابع لناسا لعام 2026",
+   "summary": "جائزة NESC للقيادة Janelle L. Coutts تقديرًا للقيادة الفنية المتميزة التي توجه التقييمات الكيميائية والمواد والحرارية لتعزيز التعاون وصنع القرار بين الوكالات. سوزانا بي دوغلاس تقديرًا للرؤية...",
+   "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "2026 NASA Engineering & Safety Center Honor Awards"
+  },
+  {
+   "field": "space",
+   "title": "شرح العد التنازلي لاختبار الخزانات القصيرة Artemis III التابع لناسا",
+   "summary": "قبل أن ترسل مهمة Artemis III رواد فضاء ناسا راندي بريسنيك وأندريه دوجلاس وفرانك روبيو ورائد الفضاء التابع لوكالة الفضاء الأوروبية لوكا بارميتانو لاختبار سلسلة من أهداف الالتقاء والالتحام في مدار أرضي منخفض مع إصدارات تجريبية من المركبات التجارية...",
+   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained"
+  },
+  {
+   "field": "space",
+   "title": "تي بي 26-11: الأقمشة المنسوجة للاستخدام في بيئة عالية الأوكسجين",
+   "summary": "لمزيد من المعلومات، اتصل بكاميلي جي شو، مركز أبحاث لانجلي، kamili.j.shaw@nasa.gov. تنزيل ملف PDF هنا يتم الإبلاغ عن نتائج اختبار القابلية للاشتعال للأقمشة المنسوجة التجارية الجاهزة للاستخدام في بيئات الأكسجين المرتفعة المتوقع...",
+   "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment"
+  },
+  {
+   "field": "space",
+   "title": "شيكاغو الثلجية",
+   "summary": "منظر طبيعي شتوي يحيط بشيكاغو، إلينوي، على طول الساحل الجنوبي لبحيرة ميشيغان في هذه الصورة الملتقطة في 16 ديسمبر 2026، والتي تم التقاطها من محطة الفضاء الدولية أثناء دورانها على ارتفاع 259 ميلًا فوق الأرض. يبدو أن نهر كانكاكي الصغير (على اليمين) يتشقق...",
+   "url": "https://www.nasa.gov/image-article/snowy-chicago/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "Snowy Chicago"
+  },
+  {
+   "field": "space",
+   "title": "من الممكن أن تكون الحياة على المريخ مختبئة على بعد ملليمترات فقط من السطح",
+   "summary": "يمكن أن تكون الحياة على المريخ مختبئة على بعد ملليمترات فقط تحت السطح، حيث تسحب الماء من الهواء وتبقى في حالة سبات طوال العام المريخي بأكمله تقريبًا. حدد العلماء خمس استراتيجيات رائعة للبقاء يمكن أن تساعد في توجيه البحث عن العيش...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "Life on Mars could be hiding just millimeters beneath the surface"
+  },
+  {
+   "field": "physics",
+   "title": "تكشف الزوابع المغناطيسية الصغيرة عن عيوب خفية في الأجهزة الكمومية",
+   "summary": "اكتشف الفيزيائيون أن الدوامات المغناطيسية الصغيرة يمكنها كشف العيوب الخفية داخل الأجهزة الكمومية دون تفكيكها. قد يؤدي هذا الاكتشاف غير المتوقع إلى تحسين ذاكرة الكمبيوتر وأجهزة استشعار أكثر قوة بجزء بسيط من تكلفة...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices"
+  },
+  {
+   "field": "physics",
+   "title": "يؤدي الارتداد النووي عالي الطاقة غير المعتاد إلى نظرية تقترح قوة أساسية جديدة",
+   "summary": "لقد كانت المادة المظلمة في الغالب تفسيرًا لجاذبية الكون الزائدة، والتي لا يمكن تفسيرها بالمادة العادية المرصودة. حتى الآن، لم تتمكن أي تجارب من العثور على جسيمات المادة المظلمة.",
+   "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force"
+  },
+  {
+   "field": "physics",
+   "title": "عائلة جديدة من الجسيمات الغريبة المصنوعة بالكامل من الكواركات الساحرة",
+   "summary": "لقد وجدت مؤسسة CMS Collaboration أدلة دامغة على وجود عائلة من الجسيمات الغريبة التي تحتوي على كواركين ساحرين وكواركين مضادين ساحرين. توفر النتائج صورة أوضح لهذه الحالات وتقدم رؤى جديدة حول كيفية ربط التفاعل القوي…",
+   "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "A new family of exotic particles made entirely of charm quarks"
+  },
+  {
+   "field": "physics",
+   "title": "تشريح دفقة بسيطة من السائل",
+   "summary": "عند المشاهدة بالحركة البطيئة، تكون الاستجابة لجسم يسقط في الماء جميلة. في الفيديو، تسقط قطرة ماء على سطح أملس من الماء.",
+   "url": "https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "The anatomy of a simple splash of liquid"
+  },
+  {
+   "field": "biology",
+   "title": "اكتشف العلماء كيف يمكن لأوراق الفراولة المهملة أن تساعد في مكافحة مرض باركنسون",
+   "summary": "تحتوي أوراق الفراولة على مادة البوليفينول المضادة للأكسدة أكثر من الفاكهة نفسها وقد تساعد في حماية خلايا الدماغ من التلف المرتبط بمرض باركنسون. وجد الباحثون أن مستخلص أوراق الفراولة يحسن الحركة ويقلل من تلف الخلايا العصبية لدى الفئران.",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s"
+  },
+  {
+   "field": "health",
+   "title": "هل قرارات العام الجديد ناجحة حقًا؟ العلماء لديهم إجابة مفاجئة",
+   "summary": "ما يقرب من ستة من كل عشرة أشخاص استجابوا لدراسة استمرت لمدة عام ما زالوا ملتزمين بقراراتهم للعام الجديد، مما يتحدى الاعتقاد السائد بأن معظمهم يفشلون حتماً. من المثير للدهشة أن النصائح التقليدية لتحديد الأهداف لم تحدث فرقًا كبيرًا، مما يشير إلى أن ...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "Do New Year’s resolutions really work? Scientists have a surprising answer"
+  },
+  {
+   "field": "health",
+   "title": "اختبار دم بسيط يكشف 3 من 4 أخطاء تشخيصية لمرض الزهايمر",
+   "summary": "اكتشف اختبار دم بسيط بدقة السمة المميزة لمرض الزهايمر وأشار إلى التشخيص الصحيح في ثلاث من أصل أربع حالات أخطأ فيها الأطباء في البداية. يمكن أن يساعد الاختبار الذي تمت الموافقة عليه من قبل إدارة الأغذية والعقاقير (FDA) المرضى في الحصول على إجابات عاجلاً، وربما ...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors"
+  },
+  {
+   "field": "tech",
+   "title": "المسميات الوظيفية للمستقبل: مدرب زراعة عصبية",
+   "summary": "في صباح أحد أيام صيف عام 2023، جلس نيكولاس كارد في أول جلسة من أصل 84 جلسة تدريبية مع كيسي هاريل، ناشط المناخ الذي تأثر خطابه بشكل كبير بسبب التصلب الجانبي الضموري (ALS). وقبل أيام، كان الجراحون قد زرعوا أربعة…",
+   "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "Job titles of the future: Neural implant trainer"
+  },
+  {
+   "field": "tech",
+   "title": "فيما يلي أعلى وأدنى مستويات المناخ لعام 2026",
+   "summary": "إن تغطية تغير المناخ في أي عام من الأعوام تتطلب فهم مزيج من التقدم والانتكاسات. نحن نتلقى باستمرار أخبارًا عن الإنجازات التكنولوجية، وتعثرات السوق، والتقدم السياسي، وتفاقم التأثيرات المناخية. لكن عام 2026 كان…",
+   "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "Here are the climate highs and lows of 2026"
+  },
+  {
+   "field": "tech",
+   "title": "طاولات مستديرة: الكشف عن 10 تقنيات متقدمة لعام 2027",
+   "summary": "الثلاثاء 12 يناير 2027 في كل عام، تنشر MIT Technology Review قائمة سنوية بأهم عشر تقنيات متقدمة سيكون لها أكبر الأثر على طريقة عيشنا وعملنا في المستقبل. انضم إلى رئيس التحرير مات هونان، والمحرر التنفيذي إيمي...",
+   "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027"
+  },
+  {
+   "field": "space",
+   "title": "تقدم فقاعات الراديو العملاقة أدلة حول أصل دوائر الراديو الفردية",
+   "summary": "اكتشف علماء الفلك قذيفتين راديويتين كبيرتين ومتداخلتين حول المجرة الإهليلجية LEDA 217397. يبلغ نصف قطر كل قذيفة حوالي 114 كيلو فرسخ فلكي، أو ما يقرب من 372000 سنة ضوئية. قد تحمل هذه الهياكل أدلة حول أصل الإغماء الغامض ...",
+   "url": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "Giant radio bubbles offer clues to the origin of odd radio circles"
+  },
+  {
+   "field": "space",
+   "title": "تشكل الجاذبية البراكين في قاع البحر في عوالم المحيطات",
+   "summary": "عندما نفكر في عوالم المحيطات، غالبًا ما نفكر في الأرض لأنها الكوكب الوحيد الذي نعرفه والذي يحتوي على محيطات. ومع ذلك، على الرغم من أن الأرض بها محيطات سطحية، إلا أن هناك العديد من الأجسام الكوكبية داخل نظامنا الشمسي التي تحتوي على محيطات تحت السطح يمكن أن تكون...",
+   "url": "https://phys.org/news/2026-12-gravity-seafloor-volcanoes-ocean-worlds.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "Gravity shapes seafloor volcanoes on ocean worlds"
+  },
+  {
+   "field": "space",
+   "title": "يُظهر الكوكب المتشكل WISPIT 2b مدارًا غريب الأطوار إلى حد ما",
+   "summary": "تعد دراسة الكواكب الأولية، والتي تسمى أيضًا الأجنة الكوكبية أو الكواكب \"الصغيرة\"، أمرًا ضروريًا لفهم كيفية تشكل الأرض وتطورها وكيف يمكننا البحث عن الحياة خارج الأرض. ولتحقيق ذلك، يقوم علماء الفلك بمراقبة وتحليل الكواكب الأولية في الكواكب الخارجية…",
+   "url": "https://phys.org/news/2026-12-planet-wispit-2b-moderately-eccentric.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-30",
+   "orig": "Forming planet WISPIT 2b shows moderately eccentric orbit"
+  },
   {
    "field": "space",
    "title": "مشهد درامي وملون في Orion A",
@@ -2220,176 +2400,6 @@
    "lang": "ar",
    "date": "2026-12-14",
    "orig": "We might be easier to clone than we think"
-  },
-  {
-   "field": "physics",
-   "title": "قد يكون للوقت نفسه عيب صغير لا يمكن لأي ساعة أن تفلت منه",
-   "summary": "لقد كشف الفيزيائيون عن احتمال مدهش: الوقت نفسه قد يكون غير مؤكد بطبيعته. تشير نظريتان كميتان غير تقليديتين إلى أن التقلبات الصغيرة في الزمكان يمكن أن تفرض حدًا أساسيًا على دقة حتى الساعة الأكثر مثالية...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-13",
-   "orig": "Time itself may have a tiny flaw that no clock can escape"
-  },
-  {
-   "field": "space",
-   "title": "يكشف التلسكوب الفضائي الروماني التابع لناسا عن الآثار المذهلة لاصطدام المجرة",
-   "summary": "كشف التلسكوب الفضائي الروماني التابع لناسا عن الحطام المذهل لاندماج المجرات المستمر، وكشف عن تيارات من النجوم النازحة، ومجرة قزمة ممزقة، وثقب أسود نشط فائق الكتلة. هذه الصورة غير المسبوقة التي تم التقاطها خلال تسع ساعات فقط...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-12",
-   "orig": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision"
-  },
-  {
-   "field": "space",
-   "title": "يلتقط التلسكوب الروماني التابع لناسا مليوني نجم في صورة مذهلة تبلغ مساحتها مليار بكسل",
-   "summary": "التقط التلسكوب الفضائي الروماني التابع لناسا صورة بانورامية غير عادية تبلغ مليار بكسل لمجمع سديم كارينا، وكشف عن أكثر من مليوني نجم بتفاصيل كونية غير مسبوقة. يُقدم هذا الإنجاز الرائع، الذي تم إنجازه في تسع ساعات فقط، لمحة عن كيفية...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-12",
-   "orig": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image"
-  },
-  {
-   "field": "physics",
-   "title": "يمكن أن يكشف اضمحلال البوزون هيغز بنسبة واحد من كل 5000 سرًا أساسيًا عن الطبيعة",
-   "summary": "وجد الفيزيائيون أقوى دليل حتى الآن على اضمحلال بوزون هيغز النادر للغاية، والذي يمكن أن يساعد في كشف أسرار كيفية اكتساب الجسيمات الأساسية للكتلة. تعزز النتائج النموذج القياسي لفيزياء الجسيمات وتجذب العلماء…",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-12",
-   "orig": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature"
-  },
-  {
-   "field": "physics",
-   "title": "يستخدم البلاستيك الجديد الفوضى الذرية لمنع الحرارة دون التضحية بالقوة",
-   "summary": "اكتشف الباحثون طريقة لإبطاء حركة الحرارة عبر المواد البلاستيكية عن طريق تعطيل الاهتزازات على المستوى الذري، وإنشاء مادة مثبطة للهب دون التضحية بالخصائص الميكانيكية المرغوبة. قد يؤدي هذا الاختراق إلى تقدم…",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-12",
-   "orig": "New plastic uses atomic chaos to block heat without sacrificing strength"
-  },
-  {
-   "field": "physics",
-   "title": "يمكن ربط الضوء بعقد مشرقة ومعقدة",
-   "summary": "عندما يمر الضوء عبر بركة متموجة من الماء، فإنه يمكن أن يشكل أنماطًا مشرقة تسمى \"المواد الكاوية\"، حيث تتجمع العديد من أشعة الضوء. يمكن أيضًا ترتيب المواد الكاوية في حلقات مربوطة - ولكن حتى الآن، رسمت هذه \"العقد البصرية\" خطوطًا داكنة أو قاتمة، مما يجعلها...",
-   "url": "https://phys.org/news/2026-12-bright-complex.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-12",
-   "orig": "Light can be tied into bright, complex knots"
-  },
-  {
-   "field": "biology",
-   "title": "تكشف الكاميرات المثبتة على أسماك القرش عن الحياة السرية لأكبر سمكة في العالم",
-   "summary": "كشفت الكاميرات المثبتة على أسماك القرش أن أسماك قرش الحوت هي مغذيات متعددة الاستخدامات بشكل مدهش، حيث تتغذى بشكل عرضي في الأعماق التي تجاهلها الباحثون سابقًا. قد تفسر استراتيجيات التغذية المتنوعة الخاصة بهم كيف تزدهر أكبر الأسماك في العالم في المحيطات حيث...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-12",
-   "orig": "Shark-mounted cameras reveal the secret lives of the world’s largest fish"
-  },
-  {
-   "field": "health",
-   "title": "ارتبط عقار مونجارو الشهير لإنقاص الوزن بانخفاض خطر الوفاة بسبب العدوى بنسبة 60%",
-   "summary": "قد يقدم Tirzepatide (Mounjaro) فوائد صحية ملحوظة تتجاوز فقدان الوزن، مع دراسة كبيرة تربط الدواء بانخفاض مخاطر الإصابة بمضاعفات القلب والأوعية الدموية والالتهابات الخطيرة بشكل كبير. وكان المرضى الذين يتناولون الدواء أقل عرضة للإصابة بنسبة 36٪ ...",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-12",
-   "orig": "Popular weight-loss drug Mounjaro linked to a stunning 60% lower risk of death from infections"
-  },
-  {
-   "field": "health",
-   "title": "اكتشف العلماء مفتاحًا مناعيًا خفيًا يمكنه إيقاف التهاب الأمعاء",
-   "summary": "اكتشف الباحثون آلية مناعية غير متوقعة يمكنها قمع التهاب الأمعاء المزمن عن طريق منع إشارة خلوية رئيسية بدلاً من تنشيطها. يمكن أن يفتح هذا الاختراق استراتيجيات علاجية جديدة لمرض التهاب الأمعاء والغذاء…",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209235655.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-12",
-   "orig": "Scientists discover a hidden immune switch that could shut down gut inflammation"
-  },
-  {
-   "field": "health",
-   "title": "يمكن لمركب فيتامين ب2 أن يفتح دفاعًا مناعيًا خفيًا ضد السرطان",
-   "summary": "اكتشف العلماء أن مركبًا مشتقًا من فيتامين ب2 يمكن أن يعمل مع البكتيريا الموجودة داخل أورام الرئة لإيقاظ فرع قوي ولكنه مهمل من جهاز المناعة. يمكن أن يمهد هذا الاكتشاف الطريق لجيل جديد من العلاجات المناعية للسرطان التي…",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-12",
-   "orig": "A vitamin B2 compound could unlock a hidden immune defense against cancer"
-  },
-  {
-   "field": "space",
-   "title": "يمكن لهذا الروبوت المتحرك المستقل استكشاف أنابيب الحمم القمرية",
-   "summary": "يمكن أن تكون أنابيب الحمم البركانية هي المفتاح لاستكشاف القمر، وربما المريخ أيضًا. وهي عبارة عن ملاجئ طبيعية جاهزة تحت السطح ويمكن تحويلها إلى أماكن صالحة للسكن، وحتى إلى مختبرات، مع بعض العمل. لكنهم بحاجة إلى مزيد من الاستكشاف الشامل قبل أن نتمكن من معرفة ...",
-   "url": "https://phys.org/news/2026-12-autonomous-robot-explore-lunar-lava.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-12",
-   "orig": "This autonomous hovering robot could explore lunar lava tubes"
-  },
-  {
-   "field": "space",
-   "title": "APOD: 2026 12 ديسمبر – حضنة فايتون",
-   "summary": "APOD Science APOD APOD: 2026 12 ديسمبر -... فهرس التقديمات لأرشيف APOD اليوم بحث التقويم RSS التعليم حول مناقشة APOD علم الفلك صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
-   "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-12",
-   "orig": "APOD: 2026 December 12 – Phaethon’s Brood"
-  },
-  {
-   "field": "physics",
-   "title": "كيف يمكن للطائرات بدون طيار أن تساعد في مراقبة الماشية",
-   "summary": "قد يكون تتبع كل حيوان في قطيع كبير من الأغنام أمرًا صعبًا، خاصة عندما ترعى الحيوانات في مناطق واسعة أو يصعب الوصول إليها. يمكن للطائرات بدون طيار أن تسهل هذه المهمة من خلال توفير نظرة جوية عامة على القطيع، ومساعدة المزارعين...",
-   "url": "https://phys.org/news/2026-12-drones-livestock.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-12",
-   "orig": "How drones could help monitor livestock"
-  },
-  {
-   "field": "space",
-   "title": "عرض رومان التفصيلي للمجرة المتغيرة",
-   "summary": "حازت الصور الأولى لتلسكوب نانسي جريس الروماني الفضائي (NGRST) على كل الحماس الذي ولّدته عندما تم إصدارها في وقت سابق من هذا الأسبوع. أشعلت الصور الملونة والمذهلة لسديم أوريون ومجمع سديم كارينا دهشة أدمغتنا...",
-   "url": "https://phys.org/news/2026-12-roman-view-galaxy.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-12",
-   "orig": "Roman's detailed view of a changing galaxy"
-  },
-  {
-   "field": "space",
-   "title": "معرض نفق الرياح التاريخي",
-   "summary": "دليل المبتدئين إلى الطيران كميزة إضافية لدليل المبتدئين إلى أنفاق الرياح، قمنا بتضمين معرض للصور الفوتوغرافية لأنفاق الرياح. هذه صور تاريخية لأنفاق الرياح التي تستخدمها وكالة ناسا حاليًا. نفق الرياح التاريخي…",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Historical Wind Tunnel Gallery"
-  },
-  {
-   "field": "space",
-   "title": "حركة الكائن الأساسية",
-   "summary": "دليل المبتدئين لعلم الطيران الأجسام الأساسية التي تتحرك بها الأجسام نحن نعيش في عالم يتم تحديده بثلاثة أبعاد مكانية وبُعد زمني واحد. تتحرك الكائنات داخل هذا المجال بطريقتين. يترجم الكائن أو يغير موقعه من نقطة إلى ...",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Basic Object Motion"
-  },
-  {
-   "field": "space",
-   "title": "حركة الجسم السقوط الحر",
-   "summary": "دليل المبتدئين إلى علم الطيران حركة الأجسام المتساقطة سقوطًا حرًا الجسم الذي يسقط في الفراغ يتعرض لقوة خارجية واحدة فقط، وهي قوة الجاذبية، ويُعبَّر عنها بوزن الجسم. جسم لا يتحرك إلا بسبب...",
-   "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-11",
-   "orig": "Motion of Free Falling Object"
   },
   {
    "field": "health",
