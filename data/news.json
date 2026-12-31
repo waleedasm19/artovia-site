@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-31T06:39:14Z",
+ "updated": "2026-12-31T19:56:28Z",
  "items": [
+  {
+   "field": "space",
+   "title": "ما الأمر: نصائح مراقبة السماء لشهر يناير 2027 من وكالة ناسا",
+   "summary": "القمر العملاق، وزخة الشهب، والمذنب ابحث عن كوكب الزهرة بالقرب من هلال القمر، والتقط زخة الشهب الرباعية، واستكشف حفرتين على أقرب قمر مكتمل لهذا العام. ثم ابحث عن المذنب Encke! يسلط الضوء على مراقبة السماء - نص - يضيء كوكب الزهرة بالقرب من ...",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-31",
+   "orig": "What’s Up: January 2027 Skywatching Tips from NASA"
+  },
+  {
+   "field": "space",
+   "title": "تم إطلاق مجموعة Artemis III SLS القصيرة",
+   "summary": "يظهر صاروخ Artemis III SLS (نظام الإطلاق الفضائي) التابع لناسا في هذه الصورة الملتقطة في 28 ديسمبر 2026 في تكوينه القصير أثناء خروجه من مبنى تجميع المركبات لإطلاق المجمع 39B في مركز كينيدي للفضاء التابع لناسا في فلوريدا. المكدس القصير،…",
+   "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2026-12-31",
+   "orig": "Artemis III SLS Short Stack Rolls Out"
+  },
+  {
+   "field": "physics",
+   "title": "وجدت التجربة أول دليل على امتصاص النيوترينو الشمسي على الأرجون",
+   "summary": "النيوترينوات هي جسيمات أولية لا تحتوي على شحنة كهربائية، وتتفاعل بشكل ضعيف جدًا مع المواد الأخرى. في حين أن تفاعلات الاندماج في الشمس تنتج عددًا كبيرًا من النيوترينوات، فإن اكتشاف تفاعلاتها مع مادة أخرى قد يكون أمرًا صعبًا ويتطلب…",
+   "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-31",
+   "orig": "Experiment finds first evidence of solar neutrino absorption on argon"
+  },
+  {
+   "field": "biology",
+   "title": "تماسيح غريبة حكمت أستراليا لمدة 50 مليون سنة ماذا حدث لهم؟",
+   "summary": "كانت أستراليا في يوم من الأيام خاضعة لسيطرة عائلة غريبة من التمساحيات التي ضمت الحيوانات المفترسة المائية العملاقة، وأنواع الجزر القزمة، والصيادين الهائلين الذين يطاردون الفرائس على الأرض. تشير الأدلة الأحفورية والأثرية إلى أن البشر ربما لعبوا دورًا في…",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-31",
+   "orig": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?"
+  },
+  {
+   "field": "health",
+   "title": "شريحة صغيرة تكشف عن ضعف خفي في سرطان الكلى النادر",
+   "summary": "كشفت نماذج صغيرة من الورم على شريحة أن نوعين من السرطان المتشابهين وراثيا يستخدمان استراتيجيات مختلفة بشكل مدهش لتأمين إمدادات الدم. ويكشف هذا الاكتشاف عن الاعتماد الخفي في سرطان الكلى النادر الذي يمكن أن يشير إلى علاج جديد...",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
+   "source": "ScienceDaily",
+   "lang": "ar",
+   "date": "2026-12-31",
+   "orig": "A tiny chip reveals a hidden weakness in a rare kidney cancer"
+  },
+  {
+   "field": "tech",
+   "title": "كيف ترسم كوبنهاجن مسارًا للأمام للشحن النظيف",
+   "summary": "تُصنف الدنمارك من بين الدول الخمس الأولى في مؤشر أداء تغير المناخ، الذي يتتبع جهود الدول للتخفيف من ظاهرة الاحتباس الحراري. لكن النقل الدولي - بما في ذلك الشحن - يعد واحدًا من أكبر الصناعات في الدولة الإسكندنافية، وهو...",
+   "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+   "source": "MIT Technology Review",
+   "lang": "ar",
+   "date": "2026-12-31",
+   "orig": "How Copenhagen charts a path forward for clean shipping"
+  },
+  {
+   "field": "space",
+   "title": "مجرة عملاقة في الفجر الكوني تبني نجومًا في حلقة غير متوقعة",
+   "summary": "اكتشف علماء الفلك بنية غير عادية تشبه الحلقة في RUBIES-166691، وهي مجرة ضخمة محجوبة بالغبار شوهدت عندما كان عمر الكون حوالي 1.5 مليار سنة. تكشف ملاحظات تلسكوب جيمس ويب الفضائي أنه على الرغم من أن معظم كتلة المجرة…",
+   "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+   "source": "Phys.org",
+   "lang": "ar",
+   "date": "2026-12-31",
+   "orig": "Giant galaxy at cosmic dawn is building stars in an unexpected ring"
+  },
   {
    "field": "space",
    "title": "جوائز الشرف لمركز الهندسة والسلامة التابع لناسا لعام 2026",
@@ -2330,76 +2400,6 @@
    "lang": "ar",
    "date": "2026-12-14",
    "orig": "Diamonds aren’t forever at eight times the speed of sound"
-  },
-  {
-   "field": "tech",
-   "title": "يمكن للأسلاك الصغيرة التي تتفوق على النحاس أن تحدث ثورة في رقائق الكمبيوتر",
-   "summary": "اكتشف باحثون في جامعة ستانفورد أن فوسفيد النيوبيوم يصبح أفضل في توصيل الكهرباء عندما ينكمش، متحديًا قيود الأسلاك النحاسية التقليدية. يمكن أن يؤدي هذا الاختراق إلى إطلاق العنان لجيل جديد من الطائرات الأصغر والأقوى والأكثر…",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-14",
-   "orig": "Tiny wires that outperform copper could revolutionize computer chips"
-  },
-  {
-   "field": "space",
-   "title": "ناسا تدعو وسائل الإعلام إلى إطلاق بوينغ ستارلاينر",
-   "summary": "أصبح اعتماد وسائل الإعلام مفتوحًا الآن لإطلاق مهمة Boeing Starliner-1 التابعة لناسا إلى محطة الفضاء الدولية. تستعد وكالة ناسا وبوينغ لإطلاق مركبة فضائية غير مأهولة من طراز CST-100 Starliner في وقت مبكر من يناير 2027 في مهمة هندسية تسمى ...",
-   "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-   "source": "NASA",
-   "lang": "ar",
-   "date": "2026-12-14",
-   "orig": "NASA Invites Media to Boeing’s Starliner Launch"
-  },
-  {
-   "field": "physics",
-   "title": "علم السترة: تعليم الألياف القديمة حيلًا جديدة",
-   "summary": "إنه موسم السترات القبيحة، ومهندسو جامعة نورث وسترن يفكرون في الأمر. في حين أن الصوف مشهور بدفئه ومتانته وقدرته الطبيعية على التحلل الحيوي، فإن جعله متوافقًا مع الحياة الحديثة غالبًا ما يتطلب إضافات غير طبيعية بالتأكيد.",
-   "url": "https://phys.org/news/2026-12-sweater-science-fiber.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-14",
-   "orig": "Sweater science: Teaching an old fiber new tricks"
-  },
-  {
-   "field": "health",
-   "title": "5 أشياء يقول علماء جامعة ستانفورد أنك مخطئ بشأن البروتين",
-   "summary": "من رقائق البطاطس المعبأة بالبروتين إلى المياه المعبأة في زجاجات، وصل هوس أمريكا بالبروتين إلى مستويات غير عادية. لكن خبراء الطب بجامعة ستانفورد يقولون إن العلم قد لا يبرر هذه الضجة، خاصة وأن معظم الأمريكيين يستهلكون بالفعل الكثير من…",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214013840.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-14",
-   "orig": "5 things Stanford scientists say you’re getting wrong about protein"
-  },
-  {
-   "field": "health",
-   "title": "عقار شائع لمرض السكري يحارب الالتهاب المدمر للقلب في أسبوعين فقط",
-   "summary": "هناك فئة شائعة من أدوية مرض السكري قد تحمي القلب بطرق تتجاوز خفض نسبة السكر في الدم وتعزيز فقدان الوزن. أثبت الباحثون لأول مرة لدى البشر أن مثبط SGLT2 يمكن أن يقلل بشكل كبير من الالتهابات.",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-14",
-   "orig": "Common diabetes drug fights heart-damaging inflammation in just two weeks"
-  },
-  {
-   "field": "health",
-   "title": "تشير تقديرات الدراسة إلى أن ما يقرب من 3 من كل 4 من لاعبي اتحاد كرة القدم الأميركي المتوفين كانوا يعانون من مرض تنكسي في الدماغ",
-   "summary": "يقدر الباحثون أن ما يقرب من ثلاثة أرباع لاعبي اتحاد كرة القدم الأميركي السابقين الذين ماتوا بين عامي 2008 و2023 كانوا مصابين بالاعتلال الدماغي المزمن، وهو مرض تنكسي في الدماغ يرتبط بتأثيرات الرأس المتكررة. وتكشف النتائج المذهلة المدى المحتمل لتطور كرة القدم على المدى الطويل.",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213035430.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-14",
-   "orig": "Nearly 3 in 4 deceased NFL players had a degenerative brain disease, study estimates"
-  },
-  {
-   "field": "tech",
-   "title": "قد يكون استنساخنا أسهل مما نعتقد",
-   "summary": "ظهرت هذه القصة في الأصل في The Algorithm، رسالتنا الإخبارية الأسبوعية حول الذكاء الاصطناعي. للحصول على قصص مثل هذه في بريدك الوارد أولاً، قم بالتسجيل هنا. في أكتوبر/تشرين الأول، أجريت مكالمة هاتفية جميلة ولكنها مزعجة مع بريان ميشيل، طبيب الكلى شبه المتقاعد (أي طبيب...",
-   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-   "source": "MIT Technology Review",
-   "lang": "ar",
-   "date": "2026-12-14",
-   "orig": "We might be easier to clone than we think"
   },
   {
    "field": "health",
