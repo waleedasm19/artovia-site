@@ -1,6 +1,26 @@
 {
- "updated": "2027-01-01T07:06:24Z",
+ "updated": "2027-01-01T19:57:03Z",
  "items": [
+  {
+   "field": "space",
+   "title": "APOD – 2027، 1 يناير: أطلس سماء الصيف الجنوبي",
+   "summary": "APOD Science APOD APOD - 2027 1 يناير:... التقديمات في أرشيف APOD اليوم البحث عن تقويم APOD RSS التعليم حول مناقشة APOD علم الفلك صورة اليوم اكتشف الكون! كل يوم يتم عرض صورة أو صورة مختلفة لعالمنا الرائع...",
+   "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2027-01-01",
+   "orig": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky"
+  },
+  {
+   "field": "space",
+   "title": "2027 وما زال العد",
+   "summary": "الأعاصير والصخور والرواسب والثلوج تتنبأ بالعام الجديد، والذي يجلب بعض الأرقام المميزة الخاصة به.",
+   "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+   "source": "NASA",
+   "lang": "ar",
+   "date": "2027-01-01",
+   "orig": "2027 and Still Counting"
+  },
   {
    "field": "space",
    "title": "ما الأمر: نصائح مراقبة السماء لشهر يناير 2027 من وكالة ناسا",
@@ -2380,26 +2400,6 @@
    "lang": "ar",
    "date": "2026-12-15",
    "orig": "A cosmology contest shows how multi-agent AI can help scientists find new ways to model the universe"
-  },
-  {
-   "field": "space",
-   "title": "نقطة انطلاق للأحماض الأمينية المكتشفة على تيتان",
-   "summary": "لأول مرة، اكتشف علماء الفلك جزيء الميثانيمين البريبايوتيك في الغلاف الجوي لتيتان باستخدام مصفوفة أتاكاما الكبيرة المليمترية/تحت المليمترية (ALMA). تم نشر النتائج في مجلة The Astrophysical Journal Letters. جزيئات مثل…",
-   "url": "https://phys.org/news/2026-12-stone-amino-acids-titan.html",
-   "source": "Phys.org",
-   "lang": "ar",
-   "date": "2026-12-15",
-   "orig": "Stepping stone to amino acids discovered on Titan"
-  },
-  {
-   "field": "physics",
-   "title": "الماس ليس إلى الأبد بسرعة تبلغ ثمانية أضعاف سرعة الصوت",
-   "summary": "قام العلماء بتفجير مركب من الألماس بمقذوفات من الألومنيوم تسير بسرعة 6500 ميل في الساعة تقريبًا واكتشفوا تحولًا مذهلاً. وفي غضون ميكروثانية، تتحول أجزاء من الألماس إلى جرافيت، مما يساعد على امتصاص وتبديد…",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-   "source": "ScienceDaily",
-   "lang": "ar",
-   "date": "2026-12-14",
-   "orig": "Diamonds aren’t forever at eight times the speed of sound"
   },
   {
    "field": "health",
