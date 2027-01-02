@@ -1,15 +1,6 @@
 [
  {
   "field": "space",
-  "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-  "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
-  "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-  "source": "NASA",
-  "lang": "en",
-  "date": "2026-12-26"
- },
- {
-  "field": "space",
   "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
   "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
   "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
@@ -97,5 +88,14 @@
   "source": "NASA",
   "lang": "en",
   "date": "2026-12-31"
+ },
+ {
+  "field": "space",
+  "title": "APOD: 2027 January 2 – Galaxies in Space",
+  "summary": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is…",
+  "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+  "source": "NASA",
+  "lang": "en",
+  "date": "2027-01-02"
  }
 ]
